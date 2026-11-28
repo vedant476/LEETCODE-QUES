@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-456-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-457-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-213-success)]()
-[![Medium](https://img.shields.io/badge/Medium-170-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-171-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-56-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 456 |
+| Problems Solved | 457 |
 | Easy | 213 |
-| Medium | 170 |
+| Medium | 171 |
 | Hard | 56 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 19 Nov 2026 |
+| Last Sync | 29 Nov 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (239)
+## Array (240)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -268,6 +268,7 @@
 | 1710 | Find Servers That Handled Most Number of Requests | 🔴 Hard | [View](./1710-find-servers-that-handled-most-number-of-requests/) |
 | 2706 | Minimum Score by Changing Two Elements | 🟡 Medium | [View](./2706-minimum-score-by-changing-two-elements/) |
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
+| 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
 
 ---
 
@@ -820,7 +821,7 @@
 
 ---
 
-## Greedy (41)
+## Greedy (42)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -865,6 +866,7 @@
 | 0605 | Can Place Flowers | 🟢 Easy | [View](./0605-can-place-flowers/) |
 | 4147 | Minimum Cost to Acquire Required Items | 🟡 Medium | [View](./4147-minimum-cost-to-acquire-required-items/) |
 | 2706 | Minimum Score by Changing Two Elements | 🟡 Medium | [View](./2706-minimum-score-by-changing-two-elements/) |
+| 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
 
 ---
 
@@ -969,7 +971,7 @@
 
 ---
 
-## Heap (Priority Queue) (18)
+## Heap (Priority Queue) (19)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -991,6 +993,7 @@
 | 0239 | Sliding Window Maximum | 🔴 Hard | [View](./0239-sliding-window-maximum/) |
 | 2422 | Query Kth Smallest Trimmed Number | 🟡 Medium | [View](./2422-query-kth-smallest-trimmed-number/) |
 | 1710 | Find Servers That Handled Most Number of Requests | 🔴 Hard | [View](./1710-find-servers-that-handled-most-number-of-requests/) |
+| 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
 
 ---
 
@@ -1601,7 +1604,7 @@
 
 ---
 
-## Sorting (77)
+## Sorting (78)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1682,6 +1685,7 @@
 | 1626 | Can Make Arithmetic Progression From Sequence | 🟢 Easy | [View](./1626-can-make-arithmetic-progression-from-sequence/) |
 | 2706 | Minimum Score by Changing Two Elements | 🟡 Medium | [View](./2706-minimum-score-by-changing-two-elements/) |
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
+| 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
 
 ---
 
@@ -2004,6 +2008,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
 | 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
 | 19 Nov 2026 | Minimum Score by Changing Two Elements | 🟡 Medium | C++ |
 | 18 Nov 2026 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | C++ |
@@ -2013,7 +2018,6 @@
 | 09 Nov 2026 | Count Servers that Communicate | 🟡 Medium | C++ |
 | 08 Nov 2026 | Process Tasks Using Servers | 🟡 Medium | C++ |
 | 07 Nov 2026 | Count Zero Request Servers | 🟡 Medium | C++ |
-| 06 Nov 2026 | Find the Distance Value Between Two Arrays | 🟢 Easy | C++ |
 
 ---
 
