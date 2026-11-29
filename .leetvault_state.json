@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total": 457,
+    "total": 458,
     "easy": 213,
     "medium": 171,
-    "hard": 56,
+    "hard": 57,
     "languages": [
       "Bash",
       "C",
@@ -25186,10 +25186,34 @@
       "url": "https://leetcode.com/problems/check-if-array-is-good/"
     },
     {
-      "title": "Maximum Number of Items From Sale II",
-      "slug": "maximum-number-of-items-from-sale-ii",
-      "qid": "3745",
+      "acceptanceRate": "30.2%",
+      "content": "<p>You are given a 2D integer array <code>items</code>, where <code>items[i] = [factor<sub>i</sub>, price<sub>i</sub>]</code> represents the <code>i<sup>th</sup></code> item. You are also given an integer <code>budget</code>.</p>\n\n<p>There are unlimited copies of each item available for purchase. You may buy any number of copies of any items such that the total cost of the purchased copies is at most <code>budget</code>.</p>\n\n<p>After buying items, you may receive free copies according to the following rules:</p>\n\n<ul>\n\t<li>Each purchased copy of item <code>i</code> can give you <strong>at most one</strong> free copy of another item <code>j</code>.</li>\n\t<li>The free item must satisfy <code>i != j</code> and <code>factor<sub>i</sub></code> divides <code>factor<sub>j</sub></code>.</li>\n\t<li>For each ordered pair <code>(i, j)</code>, you can receive a free copy of item <code>j</code> from purchases of item <code>i</code> <strong>at most once</strong>, regardless of how many copies of item <code>i</code> you buy.</li>\n\t<li>The same item <code>j</code> can be received multiple times for free if it is received from purchases of different item types.</li>\n</ul>\n\n<p>Return the <strong>maximum total number of item copies</strong> you can obtain, including both purchased copies and free copies, while spending at most <code>budget</code> on purchased items.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">items = [[1,6],[2,4],[3,5]], budget = 19</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">5</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>You can buy 2 copies of item 0 and 1 copy of item 1 for a total cost of <code>2 * 6 + 4 = 16</code>, which is not greater than <code>budget = 19</code>.</li>\n\t<li>One purchased copy of item 0 gives 1 free copy of item 1, because <code>factor<sub>0</sub> = 1</code> divides <code>factor<sub>1</sub> = 2</code>.</li>\n\t<li>The other purchased copy of item 0 gives 1 free copy of item 2, because <code>factor<sub>0</sub> = 1</code> divides <code>factor<sub>2</sub> = 3</code>.</li>\n\t<li>You leave with 3 purchased copies and 2 free copies, for a total of 5 item copies.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">items = [[2,8],[1,10],[6,6],[4,12],[5,20],[5,17]], budget = 35</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">7</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>You can buy 2 copies of item 0, 1 copy of item 1, and 1 copy of item 2 for a total cost of <code>2 * 8 + 10 + 6 = 32</code>, which is not greater than <code>budget = 35</code>.</li>\n\t<li>One purchased copy of item 0 gives 1 free copy of item 2, because <code>factor<sub>0</sub> = 2</code> divides <code>factor<sub>2</sub> = 6</code>.</li>\n\t<li>The other purchased copy of item 0 gives 1 free copy of item 3, because <code>factor<sub>0</sub> = 2</code> divides <code>factor<sub>3</sub> = 4</code>.</li>\n\t<li>The purchased copy of item 1 gives 1 free copy of item 2, because <code>factor<sub>1</sub> = 1</code> divides <code>factor<sub>2</sub> = 6</code>.</li>\n\t<li>Buying item 2 gives no free copy, because <code>factor<sub>2</sub> = 6</code> does not divide the factor of any other item.</li>\n\t<li>You leave with 4 purchased copies and 3 free copies, for a total of 7 item copies.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= items.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>items[i] = [factor<sub>i</sub>, price<sub>i</sub>]</code></li>\n\t<li><code>1 &lt;= factor<sub>i</sub> &lt;= items.length</code></li>\n\t<li><code>1 &lt;= price<sub>i</sub> &lt;= 10<sup>9</sup></code></li>\n\t<li><code>1 &lt;= budget &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
       "difficulty": "Medium",
+      "dislikes": 9,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    int maximumSaleItems(vector<vector<int>>& items, int budget) {\n        int n = items.size(), cheapest = INT_MAX;\n        vector<int> have(n + 1); \n        for (auto& item : items) {\n            have[item[0]]++;\n            cheapest = min(cheapest, item[1]);\n        }\n        vector<int> deals(n + 1, -1);  \n\n        vector<pair<int, int>> worth;\n        for (auto& item : items)\n            if (item[1] < 2 * cheapest) worth.emplace_back(item[1], item[0]);\n        priority_queue heap(greater<>(), std::move(worth));  \n        int copies = 0;\n        while (!heap.empty() && heap.top().first <= budget) {  \n            auto [price, factor] = heap.top();\n            heap.pop();\n            if (deals[factor] < 0) \n                for (int multiple = factor; multiple <= n; multiple += factor)\n                    deals[factor] += have[multiple];\n            int pairs = min(deals[factor], budget / price);\n            copies += 2 * pairs;\n            budget -= pairs * price;\n        }\n        return copies + budget / cheapest;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2205353481,
+          "language": "cpp",
+          "memory": "320.8 MB",
+          "runtime": "62 ms",
+          "status": "Accepted",
+          "timestamp": 1795893499
+        }
+      ],
+      "hints": [
+        "For each item <code>i</code>, compute <code>gain[i]</code> = number of other items <code>j</code> such that <code>factor[i]</code> divides <code>factor[j]</code>. This can be done by counting factors and iterating over multiples.",
+        "If you buy <code>c</code> copies of item <code>i</code>, it contributes\r\n<code>c + min(c, gain[i])</code> total copies, because only the first <code>gain[i]</code> purchased copies can be matched to distinct free items.",
+        "View purchases as marginal units: for item <code>i</code>, the first <code>gain[i]</code> copies have value <code>2</code> each, and all later copies have value <code>1</code> each.",
+        "Since extra value-1 copies should always be bought from the cheapest item, the main task is to choose the cheapest useful value-2 marginal units. Sort item types by price and process their <code>gain[i]</code> boosted copies in batches rather than expanding them one by one."
+      ],
+      "likes": 48,
+      "paidOnly": false,
+      "qid": "3745",
+      "questionId": "3745",
+      "similarQuestions": [],
+      "slug": "maximum-number-of-items-from-sale-ii",
       "tags": [
         {
           "name": "Array",
@@ -25208,32 +25232,64 @@
           "slug": "heap-priority-queue"
         }
       ],
+      "title": "Maximum Number of Items From Sale II",
+      "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/"
+    },
+    {
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "qid": "2198",
+      "difficulty": "Hard",
+      "tags": [
+        {
+          "name": "Union-Find",
+          "slug": "union-find"
+        },
+        {
+          "name": "Graph Theory",
+          "slug": "graph"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    int maximumSaleItems(vector<vector<int>>& items, int budget) {\n        int n = items.size(), cheapest = INT_MAX;\n        vector<int> have(n + 1); \n        for (auto& item : items) {\n            have[item[0]]++;\n            cheapest = min(cheapest, item[1]);\n        }\n        vector<int> deals(n + 1, -1);  \n\n        vector<pair<int, int>> worth;\n        for (auto& item : items)\n            if (item[1] < 2 * cheapest) worth.emplace_back(item[1], item[0]);\n        priority_queue heap(greater<>(), std::move(worth));  \n        int copies = 0;\n        while (!heap.empty() && heap.top().first <= budget) {  \n            auto [price, factor] = heap.top();\n            heap.pop();\n            if (deals[factor] < 0) \n                for (int multiple = factor; multiple <= n; multiple += factor)\n                    deals[factor] += have[multiple];\n            int pairs = min(deals[factor], budget / price);\n            copies += 2 * pairs;\n            budget -= pairs * price;\n        }\n        return copies + budget / cheapest;\n    }\n};",
-          "runtime": "62 ms",
-          "memory": "320.8 MB",
+          "code": "class Solution {\nprivate:\n    int find(vector<int>& parent, int i) {\n        if (parent[i] == i) {\n            return i;\n        }\n        return parent[i] = find(parent, parent[i]);\n    }\n\n    void unite(vector<int>& parent, int i, int j) {\n        int rootI = find(parent, i);\n        int rootJ = find(parent, j);\n        if (rootI != rootJ) {\n            parent[rootI] = rootJ;\n        }\n    }\n\npublic:\n    vector<bool> friendRequests(int n, vector<vector<int>>& restrictions, vector<vector<int>>& requests) {\n        vector<int> parent(n);\n        for (int i = 0; i < n; i++) {\n            parent[i] = i;\n        }\n\n        vector<bool> result;\n        result.reserve(requests.size());\n\n        for (const auto& req : requests) {\n            int rootU = find(parent, req[0]);\n            int rootV = find(parent, req[1]);\n\n            if (rootU == rootV) {\n                result.push_back(true);\n                continue;\n            }\n\n            bool canConnect = true;\n            for (const auto& res : restrictions) {\n                int rootX = find(parent, res[0]);\n                int rootY = find(parent, res[1]);\n                if ((rootU == rootX && rootV == rootY) || (rootU == rootY && rootV == rootX)) {\n                    canConnect = false;\n                    break;\n                }\n            }\n\n            if (canConnect) {\n                unite(parent, rootU, rootV);\n                result.push_back(true);\n            } else {\n                result.push_back(false);\n            }\n        }\n\n        return result;\n    }\n};",
+          "runtime": "115 ms",
+          "memory": "26.1 MB",
           "status": "Accepted",
-          "timestamp": 1795893499,
-          "id": 2205353481
+          "timestamp": 1795970499,
+          "id": 2205932804
         }
       ],
-      "questionId": "3745",
+      "questionId": "2198",
       "paidOnly": false,
-      "likes": 48,
-      "dislikes": 9,
-      "acceptanceRate": "30.2%",
-      "content": "<p>You are given a 2D integer array <code>items</code>, where <code>items[i] = [factor<sub>i</sub>, price<sub>i</sub>]</code> represents the <code>i<sup>th</sup></code> item. You are also given an integer <code>budget</code>.</p>\n\n<p>There are unlimited copies of each item available for purchase. You may buy any number of copies of any items such that the total cost of the purchased copies is at most <code>budget</code>.</p>\n\n<p>After buying items, you may receive free copies according to the following rules:</p>\n\n<ul>\n\t<li>Each purchased copy of item <code>i</code> can give you <strong>at most one</strong> free copy of another item <code>j</code>.</li>\n\t<li>The free item must satisfy <code>i != j</code> and <code>factor<sub>i</sub></code> divides <code>factor<sub>j</sub></code>.</li>\n\t<li>For each ordered pair <code>(i, j)</code>, you can receive a free copy of item <code>j</code> from purchases of item <code>i</code> <strong>at most once</strong>, regardless of how many copies of item <code>i</code> you buy.</li>\n\t<li>The same item <code>j</code> can be received multiple times for free if it is received from purchases of different item types.</li>\n</ul>\n\n<p>Return the <strong>maximum total number of item copies</strong> you can obtain, including both purchased copies and free copies, while spending at most <code>budget</code> on purchased items.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">items = [[1,6],[2,4],[3,5]], budget = 19</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">5</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>You can buy 2 copies of item 0 and 1 copy of item 1 for a total cost of <code>2 * 6 + 4 = 16</code>, which is not greater than <code>budget = 19</code>.</li>\n\t<li>One purchased copy of item 0 gives 1 free copy of item 1, because <code>factor<sub>0</sub> = 1</code> divides <code>factor<sub>1</sub> = 2</code>.</li>\n\t<li>The other purchased copy of item 0 gives 1 free copy of item 2, because <code>factor<sub>0</sub> = 1</code> divides <code>factor<sub>2</sub> = 3</code>.</li>\n\t<li>You leave with 3 purchased copies and 2 free copies, for a total of 5 item copies.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">items = [[2,8],[1,10],[6,6],[4,12],[5,20],[5,17]], budget = 35</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">7</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>You can buy 2 copies of item 0, 1 copy of item 1, and 1 copy of item 2 for a total cost of <code>2 * 8 + 10 + 6 = 32</code>, which is not greater than <code>budget = 35</code>.</li>\n\t<li>One purchased copy of item 0 gives 1 free copy of item 2, because <code>factor<sub>0</sub> = 2</code> divides <code>factor<sub>2</sub> = 6</code>.</li>\n\t<li>The other purchased copy of item 0 gives 1 free copy of item 3, because <code>factor<sub>0</sub> = 2</code> divides <code>factor<sub>3</sub> = 4</code>.</li>\n\t<li>The purchased copy of item 1 gives 1 free copy of item 2, because <code>factor<sub>1</sub> = 1</code> divides <code>factor<sub>2</sub> = 6</code>.</li>\n\t<li>Buying item 2 gives no free copy, because <code>factor<sub>2</sub> = 6</code> does not divide the factor of any other item.</li>\n\t<li>You leave with 4 purchased copies and 3 free copies, for a total of 7 item copies.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= items.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>items[i] = [factor<sub>i</sub>, price<sub>i</sub>]</code></li>\n\t<li><code>1 &lt;= factor<sub>i</sub> &lt;= items.length</code></li>\n\t<li><code>1 &lt;= price<sub>i</sub> &lt;= 10<sup>9</sup></code></li>\n\t<li><code>1 &lt;= budget &lt;= 10<sup>9</sup></code></li>\n</ul>\n",
+      "likes": 682,
+      "dislikes": 16,
+      "acceptanceRate": "61.7%",
+      "content": "<p>You are given an integer <code>n</code> indicating the number of people in a network. Each person is labeled from <code>0</code> to <code>n - 1</code>.</p>\n\n<p>You are also given a <strong>0-indexed</strong> 2D integer array <code>restrictions</code>, where <code>restrictions[i] = [x<sub>i</sub>, y<sub>i</sub>]</code> means that person <code>x<sub>i</sub></code> and person <code>y<sub>i</sub></code> <strong>cannot </strong>become <strong>friends</strong>,<strong> </strong>either <strong>directly</strong> or <strong>indirectly</strong> through other people.</p>\n\n<p>Initially, no one is friends with each other. You are given a list of friend requests as a <strong>0-indexed</strong> 2D integer array <code>requests</code>, where <code>requests[j] = [u<sub>j</sub>, v<sub>j</sub>]</code> is a friend request between person <code>u<sub>j</sub></code> and person <code>v<sub>j</sub></code>.</p>\n\n<p>A friend request is <strong>successful </strong>if <code>u<sub>j</sub></code> and <code>v<sub>j</sub></code> can be <strong>friends</strong>. Each friend request is processed in the given order (i.e., <code>requests[j]</code> occurs before <code>requests[j + 1]</code>), and upon a successful request, <code>u<sub>j</sub></code> and <code>v<sub>j</sub></code> <strong>become direct friends</strong> for all future friend requests.</p>\n\n<p>Return <em>a <strong>boolean array</strong> </em><code>result</code>,<em> where each </em><code>result[j]</code><em> is </em><code>true</code><em> if the </em><code>j<sup>th</sup></code><em> friend request is <strong>successful</strong> or </em><code>false</code><em> if it is not</em>.</p>\n\n<p><strong>Note:</strong> If <code>u<sub>j</sub></code> and <code>v<sub>j</sub></code> are already direct friends, the request is still <strong>successful</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 3, restrictions = [[0,1]], requests = [[0,2],[2,1]]\n<strong>Output:</strong> [true,false]\n<strong>Explanation:\n</strong>Request 0: Person 0 and person 2 can be friends, so they become direct friends. \nRequest 1: Person 2 and person 1 cannot be friends since person 0 and person 1 would be indirect friends (1--2--0).\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 3, restrictions = [[0,1]], requests = [[1,2],[0,2]]\n<strong>Output:</strong> [true,false]\n<strong>Explanation:\n</strong>Request 0: Person 1 and person 2 can be friends, so they become direct friends.\nRequest 1: Person 0 and person 2 cannot be friends since person 0 and person 1 would be indirect friends (0--2--1).\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 5, restrictions = [[0,1],[1,2],[2,3]], requests = [[0,4],[1,2],[3,1],[3,4]]\n<strong>Output:</strong> [true,false,true,false]\n<strong>Explanation:\n</strong>Request 0: Person 0 and person 4 can be friends, so they become direct friends.\nRequest 1: Person 1 and person 2 cannot be friends since they are directly restricted.\nRequest 2: Person 3 and person 1 can be friends, so they become direct friends.\nRequest 3: Person 3 and person 4 cannot be friends since person 0 and person 1 would be indirect friends (0--4--3--1).\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>2 &lt;= n &lt;= 1000</code></li>\n\t<li><code>0 &lt;= restrictions.length &lt;= 1000</code></li>\n\t<li><code>restrictions[i].length == 2</code></li>\n\t<li><code>0 &lt;= x<sub>i</sub>, y<sub>i</sub> &lt;= n - 1</code></li>\n\t<li><code>x<sub>i</sub> != y<sub>i</sub></code></li>\n\t<li><code>1 &lt;= requests.length &lt;= 1000</code></li>\n\t<li><code>requests[j].length == 2</code></li>\n\t<li><code>0 &lt;= u<sub>j</sub>, v<sub>j</sub> &lt;= n - 1</code></li>\n\t<li><code>u<sub>j</sub> != v<sub>j</sub></code></li>\n</ul>\n",
       "hints": [
-        "For each item <code>i</code>, compute <code>gain[i]</code> = number of other items <code>j</code> such that <code>factor[i]</code> divides <code>factor[j]</code>. This can be done by counting factors and iterating over multiples.",
-        "If you buy <code>c</code> copies of item <code>i</code>, it contributes\r\n<code>c + min(c, gain[i])</code> total copies, because only the first <code>gain[i]</code> purchased copies can be matched to distinct free items.",
-        "View purchases as marginal units: for item <code>i</code>, the first <code>gain[i]</code> copies have value <code>2</code> each, and all later copies have value <code>1</code> each.",
-        "Since extra value-1 copies should always be bought from the cheapest item, the main task is to choose the cheapest useful value-2 marginal units. Sort item types by price and process their <code>gain[i]</code> boosted copies in batches rather than expanding them one by one."
+        "For each request, we could loop through all restrictions. Can you think of doing a check-in close to O(1)?",
+        "Could you use Union Find?"
       ],
-      "similarQuestions": [],
-      "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/"
+      "similarQuestions": [
+        {
+          "difficulty": "Hard",
+          "title": "Number of Islands II",
+          "titleSlug": "number-of-islands-ii"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Smallest String With Swaps",
+          "titleSlug": "smallest-string-with-swaps"
+        },
+        {
+          "difficulty": "Hard",
+          "title": "Maximum Employees to Be Invited to a Meeting",
+          "titleSlug": "maximum-employees-to-be-invited-to-a-meeting"
+        }
+      ],
+      "url": "https://leetcode.com/problems/process-restricted-friend-requests/"
     }
   ]
 }

@@ -2,10 +2,10 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-457-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-458-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-213-success)]()
 [![Medium](https://img.shields.io/badge/Medium-171-orange)]()
-[![Hard](https://img.shields.io/badge/Hard-56-red)]()
+[![Hard](https://img.shields.io/badge/Hard-57-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
 ---
@@ -14,10 +14,10 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 457 |
+| Problems Solved | 458 |
 | Easy | 213 |
 | Medium | 171 |
-| Hard | 56 |
+| Hard | 57 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
 | Last Sync | 29 Nov 2026 |
 
@@ -788,7 +788,7 @@
 
 ---
 
-## Graph Theory (12)
+## Graph Theory (13)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -804,6 +804,7 @@
 | 2582 | Minimum Score of a Path Between Two Cities | 🟡 Medium | [View](./2582-minimum-score-of-a-path-between-two-cities/) |
 | 3919 | Network Recovery Pathways | 🔴 Hard | [View](./3919-network-recovery-pathways/) |
 | 3558 | Find a Safe Walk Through a Grid | 🟡 Medium | [View](./3558-find-a-safe-walk-through-a-grid/) |
+| 2198 | Process Restricted Friend Requests | 🔴 Hard | [View](./2198-process-restricted-friend-requests/) |
 
 ---
 
@@ -1964,7 +1965,7 @@
 
 ---
 
-## Union-Find (10)
+## Union-Find (11)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1978,6 +1979,7 @@
 | 3838 | Path Existence Queries in a Graph I | 🟡 Medium | [View](./3838-path-existence-queries-in-a-graph-i/) |
 | 2582 | Minimum Score of a Path Between Two Cities | 🟡 Medium | [View](./2582-minimum-score-of-a-path-between-two-cities/) |
 | 2914 | Find the Safest Path in a Grid | 🟡 Medium | [View](./2914-find-the-safest-path-in-a-grid/) |
+| 2198 | Process Restricted Friend Requests | 🔴 Hard | [View](./2198-process-restricted-friend-requests/) |
 
 ---
 
@@ -2008,6 +2010,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
 | 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
 | 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
 | 19 Nov 2026 | Minimum Score by Changing Two Elements | 🟡 Medium | C++ |
@@ -2017,7 +2020,6 @@
 | 09 Nov 2026 | Jump Game IV | 🔴 Hard | C++ |
 | 09 Nov 2026 | Count Servers that Communicate | 🟡 Medium | C++ |
 | 08 Nov 2026 | Process Tasks Using Servers | 🟡 Medium | C++ |
-| 07 Nov 2026 | Count Zero Request Servers | 🟡 Medium | C++ |
 
 ---
 
