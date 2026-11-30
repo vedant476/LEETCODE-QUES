@@ -2,8 +2,8 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-458-blue)]()
-[![Easy](https://img.shields.io/badge/Easy-213-success)]()
+[![Problems](https://img.shields.io/badge/Problems-459-blue)]()
+[![Easy](https://img.shields.io/badge/Easy-214-success)]()
 [![Medium](https://img.shields.io/badge/Medium-171-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-57-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
@@ -14,12 +14,12 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 458 |
-| Easy | 213 |
+| Problems Solved | 459 |
+| Easy | 214 |
 | Medium | 171 |
 | Hard | 57 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 29 Nov 2026 |
+| Last Sync | 01 Dec 2026 |
 
 ---
 
@@ -1047,7 +1047,7 @@
 
 ---
 
-## Math (152)
+## Math (153)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1203,6 +1203,7 @@
 | 0029 | Divide Two Integers | 🟡 Medium | [View](./0029-divide-two-integers/) |
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 4147 | Minimum Cost to Acquire Required Items | 🟡 Medium | [View](./4147-minimum-cost-to-acquire-required-items/) |
+| 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
 
 ---
 
@@ -1556,7 +1557,7 @@
 
 ---
 
-## Simulation (21)
+## Simulation (22)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1581,6 +1582,7 @@
 | 0258 | Add Digits | 🟢 Easy | [View](./0258-add-digits/) |
 | 0067 | Add Binary | 🟢 Easy | [View](./0067-add-binary/) |
 | 1710 | Find Servers That Handled Most Number of Requests | 🔴 Hard | [View](./1710-find-servers-that-handled-most-number-of-requests/) |
+| 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
 
 ---
 
@@ -1725,7 +1727,7 @@
 
 ---
 
-## String (99)
+## String (100)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1828,6 +1830,7 @@
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0344 | Reverse String | 🟢 Easy | [View](./0344-reverse-string/) |
 | 3174 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | [View](./3174-minimum-number-of-changes-to-make-binary-string-beautiful/) |
+| 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
 
 ---
 
@@ -2010,6 +2013,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
 | 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
 | 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
 | 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
@@ -2019,7 +2023,6 @@
 | 10 Nov 2026 | Find Servers That Handled Most Number of Requests | 🔴 Hard | C++ |
 | 09 Nov 2026 | Jump Game IV | 🔴 Hard | C++ |
 | 09 Nov 2026 | Count Servers that Communicate | 🟡 Medium | C++ |
-| 08 Nov 2026 | Process Tasks Using Servers | 🟡 Medium | C++ |
 
 ---
 
