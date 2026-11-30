@@ -1,7 +1,7 @@
 {
   "stats": {
-    "total": 459,
-    "easy": 214,
+    "total": 460,
+    "easy": 215,
     "medium": 171,
     "hard": 57,
     "languages": [
@@ -25292,43 +25292,27 @@
       "url": "https://leetcode.com/problems/process-restricted-friend-requests/"
     },
     {
-      "title": "Add Strings",
-      "slug": "add-strings",
-      "qid": "415",
-      "difficulty": "Easy",
-      "tags": [
-        {
-          "name": "Math",
-          "slug": "math"
-        },
-        {
-          "name": "String",
-          "slug": "string"
-        },
-        {
-          "name": "Simulation",
-          "slug": "simulation"
-        }
-      ],
-      "files": [
-        {
-          "filename": "solution.cpp",
-          "language": "cpp",
-          "code": "class Solution {\npublic:\n    string addStrings(string num1, string num2) {\n        string ans =\"\";\n        int i = num1.size() - 1;\n        int j = num2.size() - 1;\n        int c = 0;\n\n        while(i >= 0 || j >= 0 || c>0 ) {\n            int sum = c;\n            if(i >= 0) sum += num1[i--] - '0';\n            if(j >= 0) sum += num2[j--] - '0';\n            ans += sum%10 + '0';\n            c = sum/10;\n        }\n        reverse(ans.begin(), ans.end());\n        return ans;\n    }\n};",
-          "runtime": "0 ms",
-          "memory": "9.1 MB",
-          "status": "Accepted",
-          "timestamp": 1796063739,
-          "id": 2206688931
-        }
-      ],
-      "questionId": "415",
-      "paidOnly": false,
-      "likes": 5517,
-      "dislikes": 836,
       "acceptanceRate": "52.2%",
       "content": "<p>Given two non-negative integers, <code>num1</code> and <code>num2</code> represented as string, return <em>the sum of</em> <code>num1</code> <em>and</em> <code>num2</code> <em>as a string</em>.</p>\n\n<p>You must solve the problem without using any built-in library for handling large integers (such as <code>BigInteger</code>). You must also not convert the inputs to integers directly.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> num1 = &quot;11&quot;, num2 = &quot;123&quot;\n<strong>Output:</strong> &quot;134&quot;\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> num1 = &quot;456&quot;, num2 = &quot;77&quot;\n<strong>Output:</strong> &quot;533&quot;\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> num1 = &quot;0&quot;, num2 = &quot;0&quot;\n<strong>Output:</strong> &quot;0&quot;\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= num1.length, num2.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>num1</code> and <code>num2</code> consist of only digits.</li>\n\t<li><code>num1</code> and <code>num2</code> don&#39;t have any leading zeros except for the zero itself.</li>\n</ul>\n",
+      "difficulty": "Easy",
+      "dislikes": 836,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    string addStrings(string num1, string num2) {\n        string ans =\"\";\n        int i = num1.size() - 1;\n        int j = num2.size() - 1;\n        int c = 0;\n\n        while(i >= 0 || j >= 0 || c>0 ) {\n            int sum = c;\n            if(i >= 0) sum += num1[i--] - '0';\n            if(j >= 0) sum += num2[j--] - '0';\n            ans += sum%10 + '0';\n            c = sum/10;\n        }\n        reverse(ans.begin(), ans.end());\n        return ans;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2206688931,
+          "language": "cpp",
+          "memory": "9.1 MB",
+          "runtime": "0 ms",
+          "status": "Accepted",
+          "timestamp": 1796063739
+        }
+      ],
       "hints": [],
+      "likes": 5517,
+      "paidOnly": false,
+      "qid": "415",
+      "questionId": "415",
       "similarQuestions": [
         {
           "difficulty": "Medium",
@@ -25346,7 +25330,76 @@
           "titleSlug": "add-to-array-form-of-integer"
         }
       ],
+      "slug": "add-strings",
+      "tags": [
+        {
+          "name": "Math",
+          "slug": "math"
+        },
+        {
+          "name": "String",
+          "slug": "string"
+        },
+        {
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ],
+      "title": "Add Strings",
       "url": "https://leetcode.com/problems/add-strings/"
+    },
+    {
+      "title": "Teemo Attacking",
+      "slug": "teemo-attacking",
+      "qid": "495",
+      "difficulty": "Easy",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ],
+      "files": [
+        {
+          "filename": "solution.cpp",
+          "language": "cpp",
+          "code": "class Solution {\npublic:\n    int findPoisonedDuration(vector<int>& t, int d) {\n        int ans = 0;\n        int n = t.size();\n        if(n == 0 ) return 0;\n\n        for( int i ; i< n-1;i++){\n            int df = t[i+1]-t[i];\n            ans += min(df,d);\n        }\n        return ans+=d;\n    }\n};",
+          "runtime": "0 ms",
+          "memory": "29.7 MB",
+          "status": "Accepted",
+          "timestamp": 1796064509,
+          "id": 2206695597
+        }
+      ],
+      "questionId": "495",
+      "paidOnly": false,
+      "likes": 1388,
+      "dislikes": 165,
+      "acceptanceRate": "58.1%",
+      "content": "<p>Our hero Teemo is attacking an enemy Ashe with poison attacks! When Teemo attacks Ashe, Ashe gets poisoned for a exactly <code>duration</code> seconds. More formally, an attack at second <code>t</code> will mean Ashe is poisoned during the <strong>inclusive</strong> time interval <code>[t, t + duration - 1]</code>. If Teemo attacks again <strong>before</strong> the poison effect ends, the timer for it is <strong>reset</strong>, and the poison effect will end <code>duration</code> seconds after the new attack.</p>\n\n<p>You are given a <strong>non-decreasing</strong> integer array <code>timeSeries</code>, where <code>timeSeries[i]</code> denotes that Teemo attacks Ashe at second <code>timeSeries[i]</code>, and an integer <code>duration</code>.</p>\n\n<p>Return <em>the <strong>total</strong> number of seconds that Ashe is poisoned</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> timeSeries = [1,4], duration = 2\n<strong>Output:</strong> 4\n<strong>Explanation:</strong> Teemo&#39;s attacks on Ashe go as follows:\n- At second 1, Teemo attacks, and Ashe is poisoned for seconds 1 and 2.\n- At second 4, Teemo attacks, and Ashe is poisoned for seconds 4 and 5.\nAshe is poisoned for seconds 1, 2, 4, and 5, which is 4 seconds in total.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> timeSeries = [1,2], duration = 2\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> Teemo&#39;s attacks on Ashe go as follows:\n- At second 1, Teemo attacks, and Ashe is poisoned for seconds 1 and 2.\n- At second 2 however, Teemo attacks again and resets the poison timer. Ashe is poisoned for seconds 2 and 3.\nAshe is poisoned for seconds 1, 2, and 3, which is 3 seconds in total.</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= timeSeries.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>0 &lt;= timeSeries[i], duration &lt;= 10<sup>7</sup></code></li>\n\t<li><code>timeSeries</code> is sorted in <strong>non-decreasing</strong> order.</li>\n</ul>\n",
+      "hints": [],
+      "similarQuestions": [
+        {
+          "difficulty": "Medium",
+          "title": "Merge Intervals",
+          "titleSlug": "merge-intervals"
+        },
+        {
+          "difficulty": "Easy",
+          "title": "Can Place Flowers",
+          "titleSlug": "can-place-flowers"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Dota2 Senate",
+          "titleSlug": "dota2-senate"
+        }
+      ],
+      "url": "https://leetcode.com/problems/teemo-attacking/"
     }
   ]
 }

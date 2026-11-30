@@ -2,8 +2,8 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-459-blue)]()
-[![Easy](https://img.shields.io/badge/Easy-214-success)]()
+[![Problems](https://img.shields.io/badge/Problems-460-blue)]()
+[![Easy](https://img.shields.io/badge/Easy-215-success)]()
 [![Medium](https://img.shields.io/badge/Medium-171-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-57-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
@@ -14,8 +14,8 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 459 |
-| Easy | 214 |
+| Problems Solved | 460 |
+| Easy | 215 |
 | Medium | 171 |
 | Hard | 57 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
@@ -25,7 +25,7 @@
 
 # 📂 Browse by Topic
 
-## Array (240)
+## Array (241)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -269,6 +269,7 @@
 | 2706 | Minimum Score by Changing Two Elements | 🟡 Medium | [View](./2706-minimum-score-by-changing-two-elements/) |
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
 | 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
+| 0495 | Teemo Attacking | 🟢 Easy | [View](./0495-teemo-attacking/) |
 
 ---
 
@@ -1557,7 +1558,7 @@
 
 ---
 
-## Simulation (22)
+## Simulation (23)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1583,6 +1584,7 @@
 | 0067 | Add Binary | 🟢 Easy | [View](./0067-add-binary/) |
 | 1710 | Find Servers That Handled Most Number of Requests | 🔴 Hard | [View](./1710-find-servers-that-handled-most-number-of-requests/) |
 | 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
+| 0495 | Teemo Attacking | 🟢 Easy | [View](./0495-teemo-attacking/) |
 
 ---
 
@@ -2013,6 +2015,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
 | 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
 | 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
 | 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
@@ -2022,7 +2025,6 @@
 | 12 Nov 2026 | Minimum Cost to Acquire Required Items | 🟡 Medium | C++ |
 | 10 Nov 2026 | Find Servers That Handled Most Number of Requests | 🔴 Hard | C++ |
 | 09 Nov 2026 | Jump Game IV | 🔴 Hard | C++ |
-| 09 Nov 2026 | Count Servers that Communicate | 🟡 Medium | C++ |
 
 ---
 
