@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 460,
+    "total": 461,
     "easy": 215,
-    "medium": 171,
+    "medium": 172,
     "hard": 57,
     "languages": [
       "Bash",
@@ -25349,39 +25349,27 @@
       "url": "https://leetcode.com/problems/add-strings/"
     },
     {
-      "title": "Teemo Attacking",
-      "slug": "teemo-attacking",
-      "qid": "495",
-      "difficulty": "Easy",
-      "tags": [
-        {
-          "name": "Array",
-          "slug": "array"
-        },
-        {
-          "name": "Simulation",
-          "slug": "simulation"
-        }
-      ],
-      "files": [
-        {
-          "filename": "solution.cpp",
-          "language": "cpp",
-          "code": "class Solution {\npublic:\n    int findPoisonedDuration(vector<int>& t, int d) {\n        int ans = 0;\n        int n = t.size();\n        if(n == 0 ) return 0;\n\n        for( int i ; i< n-1;i++){\n            int df = t[i+1]-t[i];\n            ans += min(df,d);\n        }\n        return ans+=d;\n    }\n};",
-          "runtime": "0 ms",
-          "memory": "29.7 MB",
-          "status": "Accepted",
-          "timestamp": 1796064509,
-          "id": 2206695597
-        }
-      ],
-      "questionId": "495",
-      "paidOnly": false,
-      "likes": 1388,
-      "dislikes": 165,
       "acceptanceRate": "58.1%",
       "content": "<p>Our hero Teemo is attacking an enemy Ashe with poison attacks! When Teemo attacks Ashe, Ashe gets poisoned for a exactly <code>duration</code> seconds. More formally, an attack at second <code>t</code> will mean Ashe is poisoned during the <strong>inclusive</strong> time interval <code>[t, t + duration - 1]</code>. If Teemo attacks again <strong>before</strong> the poison effect ends, the timer for it is <strong>reset</strong>, and the poison effect will end <code>duration</code> seconds after the new attack.</p>\n\n<p>You are given a <strong>non-decreasing</strong> integer array <code>timeSeries</code>, where <code>timeSeries[i]</code> denotes that Teemo attacks Ashe at second <code>timeSeries[i]</code>, and an integer <code>duration</code>.</p>\n\n<p>Return <em>the <strong>total</strong> number of seconds that Ashe is poisoned</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> timeSeries = [1,4], duration = 2\n<strong>Output:</strong> 4\n<strong>Explanation:</strong> Teemo&#39;s attacks on Ashe go as follows:\n- At second 1, Teemo attacks, and Ashe is poisoned for seconds 1 and 2.\n- At second 4, Teemo attacks, and Ashe is poisoned for seconds 4 and 5.\nAshe is poisoned for seconds 1, 2, 4, and 5, which is 4 seconds in total.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> timeSeries = [1,2], duration = 2\n<strong>Output:</strong> 3\n<strong>Explanation:</strong> Teemo&#39;s attacks on Ashe go as follows:\n- At second 1, Teemo attacks, and Ashe is poisoned for seconds 1 and 2.\n- At second 2 however, Teemo attacks again and resets the poison timer. Ashe is poisoned for seconds 2 and 3.\nAshe is poisoned for seconds 1, 2, and 3, which is 3 seconds in total.</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= timeSeries.length &lt;= 10<sup>4</sup></code></li>\n\t<li><code>0 &lt;= timeSeries[i], duration &lt;= 10<sup>7</sup></code></li>\n\t<li><code>timeSeries</code> is sorted in <strong>non-decreasing</strong> order.</li>\n</ul>\n",
+      "difficulty": "Easy",
+      "dislikes": 165,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    int findPoisonedDuration(vector<int>& t, int d) {\n        int ans = 0;\n        int n = t.size();\n        if(n == 0 ) return 0;\n\n        for( int i ; i< n-1;i++){\n            int df = t[i+1]-t[i];\n            ans += min(df,d);\n        }\n        return ans+=d;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2206695597,
+          "language": "cpp",
+          "memory": "29.7 MB",
+          "runtime": "0 ms",
+          "status": "Accepted",
+          "timestamp": 1796064509
+        }
+      ],
       "hints": [],
+      "likes": 1388,
+      "paidOnly": false,
+      "qid": "495",
+      "questionId": "495",
       "similarQuestions": [
         {
           "difficulty": "Medium",
@@ -25399,7 +25387,69 @@
           "titleSlug": "dota2-senate"
         }
       ],
+      "slug": "teemo-attacking",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ],
+      "title": "Teemo Attacking",
       "url": "https://leetcode.com/problems/teemo-attacking/"
+    },
+    {
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "qid": "1459",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Hash Table",
+          "slug": "hash-table"
+        },
+        {
+          "name": "Design",
+          "slug": "design"
+        }
+      ],
+      "files": [
+        {
+          "filename": "solution.cpp",
+          "language": "cpp",
+          "code": "class Cashier {\nprivate:\n    int n, discount, count = 0;\n    int PM[201] = {0};\n\npublic:\n    Cashier(int n, int discount, vector<int>& products, vector<int>& prices) \n        : n(n),discount(discount){\n        for( int i =0 ;i<products.size();++i){\n            PM[products[i]] = prices[i];\n        }\n        \n    }\n    \n    double getBill(vector<int> product, vector<int> amount) {\n        ++count;\n        double total = 0.0;\n        for(int i = 0 ; i<product.size();++i){\n            total += PM[product[i]]* amount[i];\n            }\n        if(count % n == 0){\n            total *= (100.0 - discount)/100.0;\n        }\n        return total;\n    }\n};\n",
+          "runtime": "7 ms",
+          "memory": "132.1 MB",
+          "status": "Accepted",
+          "timestamp": 1796065613,
+          "id": 2206704667
+        }
+      ],
+      "questionId": "1459",
+      "paidOnly": false,
+      "likes": 220,
+      "dislikes": 234,
+      "acceptanceRate": "66.0%",
+      "content": "<p>There is a supermarket that is frequented by many customers. The products sold at the supermarket are represented as two parallel integer arrays <code>products</code> and <code>prices</code>, where the <code>i<sup>th</sup></code> product has an ID of <code>products[i]</code> and a price of <code>prices[i]</code>.</p>\n\n<p>When a customer is paying, their bill is represented as two parallel integer arrays <code>product</code> and <code>amount</code>, where the <code>j<sup>th</sup></code> product they purchased has an ID of <code>product[j]</code>, and <code>amount[j]</code> is how much of the product they bought. Their subtotal is calculated as the sum of each <code>amount[j] * (price of the j<sup>th</sup> product)</code>.</p>\n\n<p>The supermarket decided to have a sale. Every <code>n<sup>th</sup></code> customer paying for their groceries will be given a <strong>percentage discount</strong>. The discount amount is given by <code>discount</code>, where they will be given <code>discount</code> percent off their subtotal. More formally, if their subtotal is <code>bill</code>, then they would actually pay <code>bill * ((100 - discount) / 100)</code>.</p>\n\n<p>Implement the <code>Cashier</code> class:</p>\n\n<ul>\n\t<li><code>Cashier(int n, int discount, int[] products, int[] prices)</code> Initializes the object with <code>n</code>, the <code>discount</code>, and the <code>products</code> and their <code>prices</code>.</li>\n\t<li><code>double getBill(int[] product, int[] amount)</code> Returns the final total of the bill with the discount applied (if any). Answers within <code>10<sup>-5</sup></code> of the actual value will be accepted.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input</strong>\n[&quot;Cashier&quot;,&quot;getBill&quot;,&quot;getBill&quot;,&quot;getBill&quot;,&quot;getBill&quot;,&quot;getBill&quot;,&quot;getBill&quot;,&quot;getBill&quot;]\n[[3,50,[1,2,3,4,5,6,7],[100,200,300,400,300,200,100]],[[1,2],[1,2]],[[3,7],[10,10]],[[1,2,3,4,5,6,7],[1,1,1,1,1,1,1]],[[4],[10]],[[7,3],[10,10]],[[7,5,3,1,6,4,2],[10,10,10,9,9,9,7]],[[2,3,5],[5,3,2]]]\n<strong>Output</strong>\n[null,500.0,4000.0,800.0,4000.0,4000.0,7350.0,2500.0]\n<strong>Explanation</strong>\nCashier cashier = new Cashier(3,50,[1,2,3,4,5,6,7],[100,200,300,400,300,200,100]);\ncashier.getBill([1,2],[1,2]);                        // return 500.0. 1<sup>st</sup> customer, no discount.\n                                                     // bill = 1 * 100 + 2 * 200 = 500.\ncashier.getBill([3,7],[10,10]);                      // return 4000.0. 2<sup>nd</sup> customer, no discount.\n                                                     // bill = 10 * 300 + 10 * 100 = 4000.\ncashier.getBill([1,2,3,4,5,6,7],[1,1,1,1,1,1,1]);    // return 800.0. 3<sup>rd</sup> customer, 50% discount.\n                                                     // Original bill = 1600\n                                                     // Actual bill = 1600 * ((100 - 50) / 100) = 800.\ncashier.getBill([4],[10]);                           // return 4000.0. 4<sup>th</sup> customer, no discount.\ncashier.getBill([7,3],[10,10]);                      // return 4000.0. 5<sup>th</sup> customer, no discount.\ncashier.getBill([7,5,3,1,6,4,2],[10,10,10,9,9,9,7]); // return 7350.0. 6<sup>th</sup> customer, 50% discount.\n                                                     // Original bill = 14700, but with\n                                                     // Actual bill = 14700 * ((100 - 50) / 100) = 7350.\ncashier.getBill([2,3,5],[5,3,2]);                    // return 2500.0.  7<sup>th</sup> customer, no discount.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>4</sup></code></li>\n\t<li><code>0 &lt;= discount &lt;= 100</code></li>\n\t<li><code>1 &lt;= products.length &lt;= 200</code></li>\n\t<li><code>prices.length == products.length</code></li>\n\t<li><code>1 &lt;= products[i] &lt;= 200</code></li>\n\t<li><code>1 &lt;= prices[i] &lt;= 1000</code></li>\n\t<li>The elements in <code>products</code> are <strong>unique</strong>.</li>\n\t<li><code>1 &lt;= product.length &lt;= products.length</code></li>\n\t<li><code>amount.length == product.length</code></li>\n\t<li><code>product[j]</code> exists in <code>products</code>.</li>\n\t<li><code>1 &lt;= amount[j] &lt;= 1000</code></li>\n\t<li>The elements of <code>product</code> are <strong>unique</strong>.</li>\n\t<li>At most <code>1000</code> calls will be made to <code>getBill</code>.</li>\n\t<li>Answers within <code>10<sup>-5</sup></code> of the actual value will be accepted.</li>\n</ul>\n",
+      "hints": [
+        "Keep track of the count of the customers.",
+        "Check if the count of the customers is divisible by n then apply the discount formula."
+      ],
+      "similarQuestions": [
+        {
+          "difficulty": "Medium",
+          "title": "Apply Discount to Prices",
+          "titleSlug": "apply-discount-to-prices"
+        }
+      ],
+      "url": "https://leetcode.com/problems/apply-discount-every-n-orders/"
     }
   ]
 }

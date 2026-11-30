@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-460-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-461-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-215-success)]()
-[![Medium](https://img.shields.io/badge/Medium-171-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-172-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-57-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,9 +14,9 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 460 |
+| Problems Solved | 461 |
 | Easy | 215 |
-| Medium | 171 |
+| Medium | 172 |
 | Hard | 57 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
 | Last Sync | 01 Dec 2026 |
@@ -25,7 +25,7 @@
 
 # 📂 Browse by Topic
 
-## Array (241)
+## Array (242)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -270,6 +270,7 @@
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
 | 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
 | 0495 | Teemo Attacking | 🟢 Easy | [View](./0495-teemo-attacking/) |
+| 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
 
 ---
 
@@ -612,11 +613,12 @@
 
 ---
 
-## Design (1)
+## Design (2)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 0155 | Min Stack | 🟡 Medium | [View](./0155-min-stack/) |
+| 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
 
 ---
 
@@ -872,7 +874,7 @@
 
 ---
 
-## Hash Table (94)
+## Hash Table (95)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -970,6 +972,7 @@
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
+| 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
 
 ---
 
@@ -2015,6 +2018,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 01 Dec 2026 | Apply Discount Every n Orders | 🟡 Medium | C++ |
 | 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
 | 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
 | 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
@@ -2024,7 +2028,6 @@
 | 18 Nov 2026 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | C++ |
 | 12 Nov 2026 | Minimum Cost to Acquire Required Items | 🟡 Medium | C++ |
 | 10 Nov 2026 | Find Servers That Handled Most Number of Requests | 🔴 Hard | C++ |
-| 09 Nov 2026 | Jump Game IV | 🔴 Hard | C++ |
 
 ---
 
