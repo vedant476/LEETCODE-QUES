@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-461-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-462-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-215-success)]()
-[![Medium](https://img.shields.io/badge/Medium-172-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-173-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-57-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 461 |
+| Problems Solved | 462 |
 | Easy | 215 |
-| Medium | 172 |
+| Medium | 173 |
 | Hard | 57 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 01 Dec 2026 |
+| Last Sync | 09 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (242)
+## Array (243)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -271,6 +271,7 @@
 | 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
 | 0495 | Teemo Attacking | 🟢 Easy | [View](./0495-teemo-attacking/) |
 | 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
+| 2342 | Minimum Average Difference | 🟡 Medium | [View](./2342-minimum-average-difference/) |
 
 ---
 
@@ -1362,7 +1363,7 @@
 
 ---
 
-## Prefix Sum (18)
+## Prefix Sum (19)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1384,6 +1385,7 @@
 | 2571 | Find the Pivot Integer | 🟢 Easy | [View](./2571-find-the-pivot-integer/) |
 | 2787 | Movement of Robots | 🟡 Medium | [View](./2787-movement-of-robots/) |
 | 2001 | Jump Game VII | 🟡 Medium | [View](./2001-jump-game-vii/) |
+| 2342 | Minimum Average Difference | 🟡 Medium | [View](./2342-minimum-average-difference/) |
 
 ---
 
@@ -2018,6 +2020,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 09 Dec 2026 | Minimum Average Difference | 🟡 Medium | C++ |
 | 01 Dec 2026 | Apply Discount Every n Orders | 🟡 Medium | C++ |
 | 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
 | 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
@@ -2027,7 +2030,6 @@
 | 19 Nov 2026 | Minimum Score by Changing Two Elements | 🟡 Medium | C++ |
 | 18 Nov 2026 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | C++ |
 | 12 Nov 2026 | Minimum Cost to Acquire Required Items | 🟡 Medium | C++ |
-| 10 Nov 2026 | Find Servers That Handled Most Number of Requests | 🔴 Hard | C++ |
 
 ---
 
