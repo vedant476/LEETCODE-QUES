@@ -2,10 +2,10 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-462-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-463-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-215-success)]()
 [![Medium](https://img.shields.io/badge/Medium-173-orange)]()
-[![Hard](https://img.shields.io/badge/Hard-57-red)]()
+[![Hard](https://img.shields.io/badge/Hard-58-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
 ---
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 462 |
+| Problems Solved | 463 |
 | Easy | 215 |
 | Medium | 173 |
-| Hard | 57 |
+| Hard | 58 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 09 Dec 2026 |
+| Last Sync | 10 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (243)
+## Array (244)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -272,6 +272,7 @@
 | 0495 | Teemo Attacking | 🟢 Easy | [View](./0495-teemo-attacking/) |
 | 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
 | 2342 | Minimum Average Difference | 🟡 Medium | [View](./2342-minimum-average-difference/) |
+| 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
 
 ---
 
@@ -875,7 +876,7 @@
 
 ---
 
-## Hash Table (95)
+## Hash Table (96)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -974,6 +975,7 @@
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
 | 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
+| 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
 
 ---
 
@@ -1734,7 +1736,7 @@
 
 ---
 
-## String (100)
+## String (101)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1838,16 +1840,18 @@
 | 0344 | Reverse String | 🟢 Easy | [View](./0344-reverse-string/) |
 | 3174 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | [View](./3174-minimum-number-of-changes-to-make-binary-string-beautiful/) |
 | 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
+| 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
 
 ---
 
-## String Matching (3)
+## String Matching (4)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1524 | String Matching in an Array | 🟢 Easy | [View](./1524-string-matching-in-an-array/) |
 | 0812 | Rotate String | 🟢 Easy | [View](./0812-rotate-string/) |
 | 0028 | Find the Index of the First Occurrence in a String | 🟢 Easy | [View](./0028-find-the-index-of-the-first-occurrence-in-a-string/) |
+| 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
 
 ---
 
@@ -2020,6 +2024,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 10 Dec 2026 | Match Substring After Replacement | 🔴 Hard | C++ |
 | 09 Dec 2026 | Minimum Average Difference | 🟡 Medium | C++ |
 | 01 Dec 2026 | Apply Discount Every n Orders | 🟡 Medium | C++ |
 | 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
@@ -2029,7 +2034,6 @@
 | 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
 | 19 Nov 2026 | Minimum Score by Changing Two Elements | 🟡 Medium | C++ |
 | 18 Nov 2026 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | C++ |
-| 12 Nov 2026 | Minimum Cost to Acquire Required Items | 🟡 Medium | C++ |
 
 ---
 

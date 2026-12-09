@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total": 462,
+    "total": 463,
     "easy": 215,
     "medium": 173,
-    "hard": 57,
+    "hard": 58,
     "languages": [
       "Bash",
       "C",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "09 Dec 2026"
+    "lastSync": "10 Dec 2026"
   },
   "problems": [
     {
@@ -25452,10 +25452,43 @@
       "url": "https://leetcode.com/problems/apply-discount-every-n-orders/"
     },
     {
-      "title": "Minimum Average Difference",
-      "slug": "minimum-average-difference",
-      "qid": "2342",
+      "acceptanceRate": "44.0%",
+      "content": "<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of length <code>n</code>.</p>\n\n<p>The <strong>average difference</strong> of the index <code>i</code> is the <strong>absolute</strong> <strong>difference</strong> between the average of the <strong>first</strong> <code>i + 1</code> elements of <code>nums</code> and the average of the <strong>last</strong> <code>n - i - 1</code> elements. Both averages should be <strong>rounded down</strong> to the nearest integer.</p>\n\n<p>Return<em> the index with the <strong>minimum average difference</strong></em>. If there are multiple such indices, return the <strong>smallest</strong> one.</p>\n\n<p><strong>Note:</strong></p>\n\n<ul>\n\t<li>The <strong>absolute difference</strong> of two numbers is the absolute value of their difference.</li>\n\t<li>The <strong>average</strong> of <code>n</code> elements is the <strong>sum</strong> of the <code>n</code> elements divided (<strong>integer division</strong>) by <code>n</code>.</li>\n\t<li>The average of <code>0</code> elements is considered to be <code>0</code>.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,5,3,9,5,3]\n<strong>Output:</strong> 3\n<strong>Explanation:</strong>\n- The average difference of index 0 is: |2 / 1 - (5 + 3 + 9 + 5 + 3) / 5| = |2 / 1 - 25 / 5| = |2 - 5| = 3.\n- The average difference of index 1 is: |(2 + 5) / 2 - (3 + 9 + 5 + 3) / 4| = |7 / 2 - 20 / 4| = |3 - 5| = 2.\n- The average difference of index 2 is: |(2 + 5 + 3) / 3 - (9 + 5 + 3) / 3| = |10 / 3 - 17 / 3| = |3 - 5| = 2.\n- The average difference of index 3 is: |(2 + 5 + 3 + 9) / 4 - (5 + 3) / 2| = |19 / 4 - 8 / 2| = |4 - 4| = 0.\n- The average difference of index 4 is: |(2 + 5 + 3 + 9 + 5) / 5 - 3 / 1| = |24 / 5 - 3 / 1| = |4 - 3| = 1.\n- The average difference of index 5 is: |(2 + 5 + 3 + 9 + 5 + 3) / 6 - 0| = |27 / 6 - 0| = |4 - 0| = 4.\nThe average difference of index 3 is the minimum average difference so return 3.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [0]\n<strong>Output:</strong> 0\n<strong>Explanation:</strong>\nThe only index is 0 so return 0.\nThe average difference of index 0 is: |0 / 1 - 0| = |0 - 0| = 0.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
       "difficulty": "Medium",
+      "dislikes": 182,
+      "files": [
+        {
+          "code": "\nclass Solution {\npublic:\n    int minimumAverageDifference(vector<int>& arr) {\n        int n = arr.size();\n        long long sum = accumulate(arr.begin(), arr.end(), 0LL);\n\n        long long cs = 0;\n        long long mn = LLONG_MAX;\n        int in = 0;\n\n        for (int i = 0; i < n; i++) {\n            cs += arr[i];\n\n            long long left = cs / (i + 1);\n            long long right = (i == n - 1) ? 0 : (sum - cs) / (n - i - 1);\n\n            long long diff = abs(left - right);\n\n            if (diff < mn) {\n                mn = diff;\n                in = i;\n            }\n        }\n\n        return in;\n    }\n};\n",
+          "filename": "solution.cpp",
+          "id": 2212666550,
+          "language": "cpp",
+          "memory": "82.3 MB",
+          "runtime": "4 ms",
+          "status": "Accepted",
+          "timestamp": 1796760477
+        }
+      ],
+      "hints": [
+        "How can we use precalculation to efficiently calculate the average difference at an index?",
+        "Create a prefix and/or suffix sum array."
+      ],
+      "likes": 1583,
+      "paidOnly": false,
+      "qid": "2342",
+      "questionId": "2342",
+      "similarQuestions": [
+        {
+          "difficulty": "Hard",
+          "title": "Split Array With Same Average",
+          "titleSlug": "split-array-with-same-average"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Number of Ways to Split Array",
+          "titleSlug": "number-of-ways-to-split-array"
+        }
+      ],
+      "slug": "minimum-average-difference",
       "tags": [
         {
           "name": "Array",
@@ -25466,41 +25499,67 @@
           "slug": "prefix-sum"
         }
       ],
+      "title": "Minimum Average Difference",
+      "url": "https://leetcode.com/problems/minimum-average-difference/"
+    },
+    {
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "qid": "2393",
+      "difficulty": "Hard",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Hash Table",
+          "slug": "hash-table"
+        },
+        {
+          "name": "String",
+          "slug": "string"
+        },
+        {
+          "name": "String Matching",
+          "slug": "string-matching"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "\nclass Solution {\npublic:\n    int minimumAverageDifference(vector<int>& arr) {\n        int n = arr.size();\n        long long sum = accumulate(arr.begin(), arr.end(), 0LL);\n\n        long long cs = 0;\n        long long mn = LLONG_MAX;\n        int in = 0;\n\n        for (int i = 0; i < n; i++) {\n            cs += arr[i];\n\n            long long left = cs / (i + 1);\n            long long right = (i == n - 1) ? 0 : (sum - cs) / (n - i - 1);\n\n            long long diff = abs(left - right);\n\n            if (diff < mn) {\n                mn = diff;\n                in = i;\n            }\n        }\n\n        return in;\n    }\n};\n",
-          "runtime": "4 ms",
-          "memory": "82.3 MB",
+          "code": "class Solution {\npublic:\n    bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {\n        array<bitset<128>, 128> ok{}; \n\n        for (int c = 0; c < 128; ++c)\n            ok[c][c] = true;\n        \n        for (auto& m : mappings)\n            ok[m[0]][m[1]] = true;\n        \n        for (size_t i = 0; i + sub.size() <= s.size(); ++i)\n            if (equal(sub.begin(), sub.end(), s.begin() + i, [&](char a, char b) { return ok[a][b]; }))\n                return true;\n        return false;\n    }\n};",
+          "runtime": "73 ms",
+          "memory": "20.9 MB",
           "status": "Accepted",
-          "timestamp": 1796760477,
-          "id": 2212666550
+          "timestamp": 1796843603,
+          "id": 2213444466
         }
       ],
-      "questionId": "2342",
+      "questionId": "2393",
       "paidOnly": false,
-      "likes": 1583,
-      "dislikes": 182,
-      "acceptanceRate": "44.0%",
-      "content": "<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of length <code>n</code>.</p>\n\n<p>The <strong>average difference</strong> of the index <code>i</code> is the <strong>absolute</strong> <strong>difference</strong> between the average of the <strong>first</strong> <code>i + 1</code> elements of <code>nums</code> and the average of the <strong>last</strong> <code>n - i - 1</code> elements. Both averages should be <strong>rounded down</strong> to the nearest integer.</p>\n\n<p>Return<em> the index with the <strong>minimum average difference</strong></em>. If there are multiple such indices, return the <strong>smallest</strong> one.</p>\n\n<p><strong>Note:</strong></p>\n\n<ul>\n\t<li>The <strong>absolute difference</strong> of two numbers is the absolute value of their difference.</li>\n\t<li>The <strong>average</strong> of <code>n</code> elements is the <strong>sum</strong> of the <code>n</code> elements divided (<strong>integer division</strong>) by <code>n</code>.</li>\n\t<li>The average of <code>0</code> elements is considered to be <code>0</code>.</li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [2,5,3,9,5,3]\n<strong>Output:</strong> 3\n<strong>Explanation:</strong>\n- The average difference of index 0 is: |2 / 1 - (5 + 3 + 9 + 5 + 3) / 5| = |2 / 1 - 25 / 5| = |2 - 5| = 3.\n- The average difference of index 1 is: |(2 + 5) / 2 - (3 + 9 + 5 + 3) / 4| = |7 / 2 - 20 / 4| = |3 - 5| = 2.\n- The average difference of index 2 is: |(2 + 5 + 3) / 3 - (9 + 5 + 3) / 3| = |10 / 3 - 17 / 3| = |3 - 5| = 2.\n- The average difference of index 3 is: |(2 + 5 + 3 + 9) / 4 - (5 + 3) / 2| = |19 / 4 - 8 / 2| = |4 - 4| = 0.\n- The average difference of index 4 is: |(2 + 5 + 3 + 9 + 5) / 5 - 3 / 1| = |24 / 5 - 3 / 1| = |4 - 3| = 1.\n- The average difference of index 5 is: |(2 + 5 + 3 + 9 + 5 + 3) / 6 - 0| = |27 / 6 - 0| = |4 - 0| = 4.\nThe average difference of index 3 is the minimum average difference so return 3.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [0]\n<strong>Output:</strong> 0\n<strong>Explanation:</strong>\nThe only index is 0 so return 0.\nThe average difference of index 0 is: |0 / 1 - 0| = |0 - 0| = 0.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
+      "likes": 397,
+      "dislikes": 81,
+      "acceptanceRate": "43.7%",
+      "content": "<p>You are given two strings <code>s</code> and <code>sub</code>. You are also given a 2D character array <code>mappings</code> where <code>mappings[i] = [old<sub>i</sub>, new<sub>i</sub>]</code> indicates that you may perform the following operation <strong>any</strong> number of times:</p>\n\n<ul>\n\t<li><strong>Replace</strong> a character <code>old<sub>i</sub></code> of <code>sub</code> with <code>new<sub>i</sub></code>.</li>\n</ul>\n\n<p>Each character in <code>sub</code> <strong>cannot</strong> be replaced more than once.</p>\n\n<p>Return <code>true</code><em> if it is possible to make </em><code>sub</code><em> a substring of </em><code>s</code><em> by replacing zero or more characters according to </em><code>mappings</code>. Otherwise, return <code>false</code>.</p>\n\n<p>A <strong>substring</strong> is a contiguous non-empty sequence of characters within a string.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;fool3e7bar&quot;, sub = &quot;leet&quot;, mappings = [[&quot;e&quot;,&quot;3&quot;],[&quot;t&quot;,&quot;7&quot;],[&quot;t&quot;,&quot;8&quot;]]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Replace the first &#39;e&#39; in sub with &#39;3&#39; and &#39;t&#39; in sub with &#39;7&#39;.\nNow sub = &quot;l3e7&quot; is a substring of s, so we return true.</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;fooleetbar&quot;, sub = &quot;f00l&quot;, mappings = [[&quot;o&quot;,&quot;0&quot;]]\n<strong>Output:</strong> false\n<strong>Explanation:</strong> The string &quot;f00l&quot; is not a substring of s and no replacements can be made.\nNote that we cannot replace &#39;0&#39; with &#39;o&#39;.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;Fool33tbaR&quot;, sub = &quot;leetd&quot;, mappings = [[&quot;e&quot;,&quot;3&quot;],[&quot;t&quot;,&quot;7&quot;],[&quot;t&quot;,&quot;8&quot;],[&quot;d&quot;,&quot;b&quot;],[&quot;p&quot;,&quot;b&quot;]]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Replace the first and second &#39;e&#39; in sub with &#39;3&#39; and &#39;d&#39; in sub with &#39;b&#39;.\nNow sub = &quot;l33tb&quot; is a substring of s, so we return true.\n\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= sub.length &lt;= s.length &lt;= 5000</code></li>\n\t<li><code>0 &lt;= mappings.length &lt;= 1000</code></li>\n\t<li><code>mappings[i].length == 2</code></li>\n\t<li><code>old<sub>i</sub> != new<sub>i</sub></code></li>\n\t<li><code>s</code> and <code>sub</code> consist of uppercase and lowercase English letters and digits.</li>\n\t<li><code>old<sub>i</sub></code> and <code>new<sub>i</sub></code> are either uppercase or lowercase English letters or digits.</li>\n</ul>\n",
       "hints": [
-        "How can we use precalculation to efficiently calculate the average difference at an index?",
-        "Create a prefix and/or suffix sum array."
+        "Enumerate all substrings of s with the same length as sub, and compare each substring to sub for equality.",
+        "How can you quickly tell if a character of s can result from replacing the corresponding character in sub?"
       ],
       "similarQuestions": [
         {
-          "title": "Split Array With Same Average",
-          "titleSlug": "split-array-with-same-average",
-          "difficulty": "Hard"
+          "difficulty": "Medium",
+          "title": "Design Add and Search Words Data Structure",
+          "titleSlug": "design-add-and-search-words-data-structure"
         },
         {
-          "title": "Number of Ways to Split Array",
-          "titleSlug": "number-of-ways-to-split-array",
-          "difficulty": "Medium"
+          "difficulty": "Hard",
+          "title": "Number of Subarrays That Match a Pattern II",
+          "titleSlug": "number-of-subarrays-that-match-a-pattern-ii"
         }
       ],
-      "url": "https://leetcode.com/problems/minimum-average-difference/"
+      "url": "https://leetcode.com/problems/match-substring-after-replacement/"
     }
   ]
 }
