@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 463,
+    "total": 464,
     "easy": 215,
-    "medium": 173,
+    "medium": 174,
     "hard": 58,
     "languages": [
       "Bash",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "10 Dec 2026"
+    "lastSync": "11 Dec 2026"
   },
   "problems": [
     {
@@ -25503,10 +25503,43 @@
       "url": "https://leetcode.com/problems/minimum-average-difference/"
     },
     {
-      "title": "Match Substring After Replacement",
-      "slug": "match-substring-after-replacement",
-      "qid": "2393",
+      "acceptanceRate": "43.7%",
+      "content": "<p>You are given two strings <code>s</code> and <code>sub</code>. You are also given a 2D character array <code>mappings</code> where <code>mappings[i] = [old<sub>i</sub>, new<sub>i</sub>]</code> indicates that you may perform the following operation <strong>any</strong> number of times:</p>\n\n<ul>\n\t<li><strong>Replace</strong> a character <code>old<sub>i</sub></code> of <code>sub</code> with <code>new<sub>i</sub></code>.</li>\n</ul>\n\n<p>Each character in <code>sub</code> <strong>cannot</strong> be replaced more than once.</p>\n\n<p>Return <code>true</code><em> if it is possible to make </em><code>sub</code><em> a substring of </em><code>s</code><em> by replacing zero or more characters according to </em><code>mappings</code>. Otherwise, return <code>false</code>.</p>\n\n<p>A <strong>substring</strong> is a contiguous non-empty sequence of characters within a string.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;fool3e7bar&quot;, sub = &quot;leet&quot;, mappings = [[&quot;e&quot;,&quot;3&quot;],[&quot;t&quot;,&quot;7&quot;],[&quot;t&quot;,&quot;8&quot;]]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Replace the first &#39;e&#39; in sub with &#39;3&#39; and &#39;t&#39; in sub with &#39;7&#39;.\nNow sub = &quot;l3e7&quot; is a substring of s, so we return true.</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;fooleetbar&quot;, sub = &quot;f00l&quot;, mappings = [[&quot;o&quot;,&quot;0&quot;]]\n<strong>Output:</strong> false\n<strong>Explanation:</strong> The string &quot;f00l&quot; is not a substring of s and no replacements can be made.\nNote that we cannot replace &#39;0&#39; with &#39;o&#39;.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;Fool33tbaR&quot;, sub = &quot;leetd&quot;, mappings = [[&quot;e&quot;,&quot;3&quot;],[&quot;t&quot;,&quot;7&quot;],[&quot;t&quot;,&quot;8&quot;],[&quot;d&quot;,&quot;b&quot;],[&quot;p&quot;,&quot;b&quot;]]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Replace the first and second &#39;e&#39; in sub with &#39;3&#39; and &#39;d&#39; in sub with &#39;b&#39;.\nNow sub = &quot;l33tb&quot; is a substring of s, so we return true.\n\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= sub.length &lt;= s.length &lt;= 5000</code></li>\n\t<li><code>0 &lt;= mappings.length &lt;= 1000</code></li>\n\t<li><code>mappings[i].length == 2</code></li>\n\t<li><code>old<sub>i</sub> != new<sub>i</sub></code></li>\n\t<li><code>s</code> and <code>sub</code> consist of uppercase and lowercase English letters and digits.</li>\n\t<li><code>old<sub>i</sub></code> and <code>new<sub>i</sub></code> are either uppercase or lowercase English letters or digits.</li>\n</ul>\n",
       "difficulty": "Hard",
+      "dislikes": 81,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {\n        array<bitset<128>, 128> ok{}; \n\n        for (int c = 0; c < 128; ++c)\n            ok[c][c] = true;\n        \n        for (auto& m : mappings)\n            ok[m[0]][m[1]] = true;\n        \n        for (size_t i = 0; i + sub.size() <= s.size(); ++i)\n            if (equal(sub.begin(), sub.end(), s.begin() + i, [&](char a, char b) { return ok[a][b]; }))\n                return true;\n        return false;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2213444466,
+          "language": "cpp",
+          "memory": "20.9 MB",
+          "runtime": "73 ms",
+          "status": "Accepted",
+          "timestamp": 1796843603
+        }
+      ],
+      "hints": [
+        "Enumerate all substrings of s with the same length as sub, and compare each substring to sub for equality.",
+        "How can you quickly tell if a character of s can result from replacing the corresponding character in sub?"
+      ],
+      "likes": 397,
+      "paidOnly": false,
+      "qid": "2393",
+      "questionId": "2393",
+      "similarQuestions": [
+        {
+          "difficulty": "Medium",
+          "title": "Design Add and Search Words Data Structure",
+          "titleSlug": "design-add-and-search-words-data-structure"
+        },
+        {
+          "difficulty": "Hard",
+          "title": "Number of Subarrays That Match a Pattern II",
+          "titleSlug": "number-of-subarrays-that-match-a-pattern-ii"
+        }
+      ],
+      "slug": "match-substring-after-replacement",
       "tags": [
         {
           "name": "Array",
@@ -25525,41 +25558,68 @@
           "slug": "string-matching"
         }
       ],
+      "title": "Match Substring After Replacement",
+      "url": "https://leetcode.com/problems/match-substring-after-replacement/"
+    },
+    {
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "qid": "2388",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Hash Table",
+          "slug": "hash-table"
+        },
+        {
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {\n        array<bitset<128>, 128> ok{}; \n\n        for (int c = 0; c < 128; ++c)\n            ok[c][c] = true;\n        \n        for (auto& m : mappings)\n            ok[m[0]][m[1]] = true;\n        \n        for (size_t i = 0; i + sub.size() <= s.size(); ++i)\n            if (equal(sub.begin(), sub.end(), s.begin() + i, [&](char a, char b) { return ok[a][b]; }))\n                return true;\n        return false;\n    }\n};",
-          "runtime": "73 ms",
-          "memory": "20.9 MB",
+          "code": "class Solution {\npublic:\n    vector<int> arrayChange(vector<int>& nums,\n                            vector<vector<int>>& operations) {\n        unordered_map<int, int> trans;\n        int m = operations.size();\n        for (int i = m - 1; i >= 0; --i) {\n            int x = operations[i][0], y = operations[i][1];\n            trans[x] = trans.count(y) ? trans[y] : y;\n        }\n\n        for (int& x : nums) {\n            if (trans.count(x)) {\n                x = trans[x];\n            }\n        }\n        return nums;\n    }\n};",
+          "runtime": "58 ms",
+          "memory": "124.1 MB",
           "status": "Accepted",
-          "timestamp": 1796843603,
-          "id": 2213444466
+          "timestamp": 1796929261,
+          "id": 2214231977
         }
       ],
-      "questionId": "2393",
+      "questionId": "2388",
       "paidOnly": false,
-      "likes": 397,
-      "dislikes": 81,
-      "acceptanceRate": "43.7%",
-      "content": "<p>You are given two strings <code>s</code> and <code>sub</code>. You are also given a 2D character array <code>mappings</code> where <code>mappings[i] = [old<sub>i</sub>, new<sub>i</sub>]</code> indicates that you may perform the following operation <strong>any</strong> number of times:</p>\n\n<ul>\n\t<li><strong>Replace</strong> a character <code>old<sub>i</sub></code> of <code>sub</code> with <code>new<sub>i</sub></code>.</li>\n</ul>\n\n<p>Each character in <code>sub</code> <strong>cannot</strong> be replaced more than once.</p>\n\n<p>Return <code>true</code><em> if it is possible to make </em><code>sub</code><em> a substring of </em><code>s</code><em> by replacing zero or more characters according to </em><code>mappings</code>. Otherwise, return <code>false</code>.</p>\n\n<p>A <strong>substring</strong> is a contiguous non-empty sequence of characters within a string.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;fool3e7bar&quot;, sub = &quot;leet&quot;, mappings = [[&quot;e&quot;,&quot;3&quot;],[&quot;t&quot;,&quot;7&quot;],[&quot;t&quot;,&quot;8&quot;]]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Replace the first &#39;e&#39; in sub with &#39;3&#39; and &#39;t&#39; in sub with &#39;7&#39;.\nNow sub = &quot;l3e7&quot; is a substring of s, so we return true.</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;fooleetbar&quot;, sub = &quot;f00l&quot;, mappings = [[&quot;o&quot;,&quot;0&quot;]]\n<strong>Output:</strong> false\n<strong>Explanation:</strong> The string &quot;f00l&quot; is not a substring of s and no replacements can be made.\nNote that we cannot replace &#39;0&#39; with &#39;o&#39;.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;Fool33tbaR&quot;, sub = &quot;leetd&quot;, mappings = [[&quot;e&quot;,&quot;3&quot;],[&quot;t&quot;,&quot;7&quot;],[&quot;t&quot;,&quot;8&quot;],[&quot;d&quot;,&quot;b&quot;],[&quot;p&quot;,&quot;b&quot;]]\n<strong>Output:</strong> true\n<strong>Explanation:</strong> Replace the first and second &#39;e&#39; in sub with &#39;3&#39; and &#39;d&#39; in sub with &#39;b&#39;.\nNow sub = &quot;l33tb&quot; is a substring of s, so we return true.\n\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= sub.length &lt;= s.length &lt;= 5000</code></li>\n\t<li><code>0 &lt;= mappings.length &lt;= 1000</code></li>\n\t<li><code>mappings[i].length == 2</code></li>\n\t<li><code>old<sub>i</sub> != new<sub>i</sub></code></li>\n\t<li><code>s</code> and <code>sub</code> consist of uppercase and lowercase English letters and digits.</li>\n\t<li><code>old<sub>i</sub></code> and <code>new<sub>i</sub></code> are either uppercase or lowercase English letters or digits.</li>\n</ul>\n",
+      "likes": 692,
+      "dislikes": 39,
+      "acceptanceRate": "60.0%",
+      "content": "<p>You are given a <strong>0-indexed</strong> array <code>nums</code> that consists of <code>n</code> <strong>distinct</strong> positive integers. Apply <code>m</code> operations to this array, where in the <code>i<sup>th</sup></code> operation you replace the number <code>operations[i][0]</code> with <code>operations[i][1]</code>.</p>\n\n<p>It is guaranteed that in the <code>i<sup>th</sup></code> operation:</p>\n\n<ul>\n\t<li><code>operations[i][0]</code> <strong>exists</strong> in <code>nums</code>.</li>\n\t<li><code>operations[i][1]</code> does <strong>not</strong> exist in <code>nums</code>.</li>\n</ul>\n\n<p>Return <em>the array obtained after applying all the operations</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,4,6], operations = [[1,3],[4,7],[6,1]]\n<strong>Output:</strong> [3,2,7,1]\n<strong>Explanation:</strong> We perform the following operations on nums:\n- Replace the number 1 with 3. nums becomes [<u><strong>3</strong></u>,2,4,6].\n- Replace the number 4 with 7. nums becomes [3,2,<u><strong>7</strong></u>,6].\n- Replace the number 6 with 1. nums becomes [3,2,7,<u><strong>1</strong></u>].\nWe return the final array [3,2,7,1].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2], operations = [[1,3],[2,1],[3,2]]\n<strong>Output:</strong> [2,1]\n<strong>Explanation:</strong> We perform the following operations to nums:\n- Replace the number 1 with 3. nums becomes [<u><strong>3</strong></u>,2].\n- Replace the number 2 with 1. nums becomes [3,<u><strong>1</strong></u>].\n- Replace the number 3 with 2. nums becomes [<u><strong>2</strong></u>,1].\nWe return the array [2,1].\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>m == operations.length</code></li>\n\t<li><code>1 &lt;= n, m &lt;= 10<sup>5</sup></code></li>\n\t<li>All the values of <code>nums</code> are <strong>distinct</strong>.</li>\n\t<li><code>operations[i].length == 2</code></li>\n\t<li><code>1 &lt;= nums[i], operations[i][0], operations[i][1] &lt;= 10<sup>6</sup></code></li>\n\t<li><code>operations[i][0]</code> will exist in <code>nums</code> when applying the <code>i<sup>th</sup></code> operation.</li>\n\t<li><code>operations[i][1]</code> will not exist in <code>nums</code> when applying the <code>i<sup>th</sup></code> operation.</li>\n</ul>\n",
       "hints": [
-        "Enumerate all substrings of s with the same length as sub, and compare each substring to sub for equality.",
-        "How can you quickly tell if a character of s can result from replacing the corresponding character in sub?"
+        "Can you think of a data structure that will allow you to store the position of each number?",
+        "Use that data structure to instantly replace a number with its new value."
       ],
       "similarQuestions": [
         {
-          "difficulty": "Medium",
-          "title": "Design Add and Search Words Data Structure",
-          "titleSlug": "design-add-and-search-words-data-structure"
+          "difficulty": "Easy",
+          "title": "Find All Numbers Disappeared in an Array",
+          "titleSlug": "find-all-numbers-disappeared-in-an-array"
         },
         {
-          "difficulty": "Hard",
-          "title": "Number of Subarrays That Match a Pattern II",
-          "titleSlug": "number-of-subarrays-that-match-a-pattern-ii"
+          "difficulty": "Medium",
+          "title": "Maximum Number of Integers to Choose From a Range I",
+          "titleSlug": "maximum-number-of-integers-to-choose-from-a-range-i"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Maximum Number of Integers to Choose From a Range II",
+          "titleSlug": "maximum-number-of-integers-to-choose-from-a-range-ii"
         }
       ],
-      "url": "https://leetcode.com/problems/match-substring-after-replacement/"
+      "url": "https://leetcode.com/problems/replace-elements-in-an-array/"
     }
   ]
 }

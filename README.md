@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-463-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-464-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-215-success)]()
-[![Medium](https://img.shields.io/badge/Medium-173-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-174-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-58-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 463 |
+| Problems Solved | 464 |
 | Easy | 215 |
-| Medium | 173 |
+| Medium | 174 |
 | Hard | 58 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 10 Dec 2026 |
+| Last Sync | 11 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (244)
+## Array (245)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -273,6 +273,7 @@
 | 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
 | 2342 | Minimum Average Difference | 🟡 Medium | [View](./2342-minimum-average-difference/) |
 | 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
+| 2388 | Replace Elements in an Array | 🟡 Medium | [View](./2388-replace-elements-in-an-array/) |
 
 ---
 
@@ -876,7 +877,7 @@
 
 ---
 
-## Hash Table (96)
+## Hash Table (97)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -976,6 +977,7 @@
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
 | 1459 | Apply Discount Every n Orders | 🟡 Medium | [View](./1459-apply-discount-every-n-orders/) |
 | 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
+| 2388 | Replace Elements in an Array | 🟡 Medium | [View](./2388-replace-elements-in-an-array/) |
 
 ---
 
@@ -1565,7 +1567,7 @@
 
 ---
 
-## Simulation (23)
+## Simulation (24)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1592,6 +1594,7 @@
 | 1710 | Find Servers That Handled Most Number of Requests | 🔴 Hard | [View](./1710-find-servers-that-handled-most-number-of-requests/) |
 | 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
 | 0495 | Teemo Attacking | 🟢 Easy | [View](./0495-teemo-attacking/) |
+| 2388 | Replace Elements in an Array | 🟡 Medium | [View](./2388-replace-elements-in-an-array/) |
 
 ---
 
@@ -2024,6 +2027,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 11 Dec 2026 | Replace Elements in an Array | 🟡 Medium | C++ |
 | 10 Dec 2026 | Match Substring After Replacement | 🔴 Hard | C++ |
 | 09 Dec 2026 | Minimum Average Difference | 🟡 Medium | C++ |
 | 01 Dec 2026 | Apply Discount Every n Orders | 🟡 Medium | C++ |
@@ -2033,7 +2037,6 @@
 | 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
 | 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
 | 19 Nov 2026 | Minimum Score by Changing Two Elements | 🟡 Medium | C++ |
-| 18 Nov 2026 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | C++ |
 
 ---
 
