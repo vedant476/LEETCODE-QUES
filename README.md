@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-464-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-465-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-215-success)]()
-[![Medium](https://img.shields.io/badge/Medium-174-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-175-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-58-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 464 |
+| Problems Solved | 465 |
 | Easy | 215 |
-| Medium | 174 |
+| Medium | 175 |
 | Hard | 58 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 11 Dec 2026 |
+| Last Sync | 13 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (245)
+## Array (246)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -274,6 +274,7 @@
 | 2342 | Minimum Average Difference | 🟡 Medium | [View](./2342-minimum-average-difference/) |
 | 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
 | 2388 | Replace Elements in an Array | 🟡 Medium | [View](./2388-replace-elements-in-an-array/) |
+| 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
 
 ---
 
@@ -828,7 +829,7 @@
 
 ---
 
-## Greedy (42)
+## Greedy (43)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -874,6 +875,7 @@
 | 4147 | Minimum Cost to Acquire Required Items | 🟡 Medium | [View](./4147-minimum-cost-to-acquire-required-items/) |
 | 2706 | Minimum Score by Changing Two Elements | 🟡 Medium | [View](./2706-minimum-score-by-changing-two-elements/) |
 | 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
+| 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
 
 ---
 
@@ -1056,7 +1058,7 @@
 
 ---
 
-## Math (153)
+## Math (154)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1213,6 +1215,7 @@
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 4147 | Minimum Cost to Acquire Required Items | 🟡 Medium | [View](./4147-minimum-cost-to-acquire-required-items/) |
 | 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
+| 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
 
 ---
 
@@ -1619,7 +1622,7 @@
 
 ---
 
-## Sorting (78)
+## Sorting (79)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1701,6 +1704,7 @@
 | 2706 | Minimum Score by Changing Two Elements | 🟡 Medium | [View](./2706-minimum-score-by-changing-two-elements/) |
 | 2892 | Check if Array is Good | 🟢 Easy | [View](./2892-check-if-array-is-good/) |
 | 3745 | Maximum Number of Items From Sale II | 🟡 Medium | [View](./3745-maximum-number-of-items-from-sale-ii/) |
+| 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
 
 ---
 
@@ -2027,6 +2031,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 13 Dec 2026 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | C++ |
 | 11 Dec 2026 | Replace Elements in an Array | 🟡 Medium | C++ |
 | 10 Dec 2026 | Match Substring After Replacement | 🔴 Hard | C++ |
 | 09 Dec 2026 | Minimum Average Difference | 🟡 Medium | C++ |
@@ -2036,7 +2041,6 @@
 | 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
 | 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
 | 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
-| 19 Nov 2026 | Minimum Score by Changing Two Elements | 🟡 Medium | C++ |
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 464,
+    "total": 465,
     "easy": 215,
-    "medium": 174,
+    "medium": 175,
     "hard": 58,
     "languages": [
       "Bash",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "11 Dec 2026"
+    "lastSync": "13 Dec 2026"
   },
   "problems": [
     {
@@ -25562,46 +25562,30 @@
       "url": "https://leetcode.com/problems/match-substring-after-replacement/"
     },
     {
-      "title": "Replace Elements in an Array",
-      "slug": "replace-elements-in-an-array",
-      "qid": "2388",
-      "difficulty": "Medium",
-      "tags": [
-        {
-          "name": "Array",
-          "slug": "array"
-        },
-        {
-          "name": "Hash Table",
-          "slug": "hash-table"
-        },
-        {
-          "name": "Simulation",
-          "slug": "simulation"
-        }
-      ],
-      "files": [
-        {
-          "filename": "solution.cpp",
-          "language": "cpp",
-          "code": "class Solution {\npublic:\n    vector<int> arrayChange(vector<int>& nums,\n                            vector<vector<int>>& operations) {\n        unordered_map<int, int> trans;\n        int m = operations.size();\n        for (int i = m - 1; i >= 0; --i) {\n            int x = operations[i][0], y = operations[i][1];\n            trans[x] = trans.count(y) ? trans[y] : y;\n        }\n\n        for (int& x : nums) {\n            if (trans.count(x)) {\n                x = trans[x];\n            }\n        }\n        return nums;\n    }\n};",
-          "runtime": "58 ms",
-          "memory": "124.1 MB",
-          "status": "Accepted",
-          "timestamp": 1796929261,
-          "id": 2214231977
-        }
-      ],
-      "questionId": "2388",
-      "paidOnly": false,
-      "likes": 692,
-      "dislikes": 39,
       "acceptanceRate": "60.0%",
       "content": "<p>You are given a <strong>0-indexed</strong> array <code>nums</code> that consists of <code>n</code> <strong>distinct</strong> positive integers. Apply <code>m</code> operations to this array, where in the <code>i<sup>th</sup></code> operation you replace the number <code>operations[i][0]</code> with <code>operations[i][1]</code>.</p>\n\n<p>It is guaranteed that in the <code>i<sup>th</sup></code> operation:</p>\n\n<ul>\n\t<li><code>operations[i][0]</code> <strong>exists</strong> in <code>nums</code>.</li>\n\t<li><code>operations[i][1]</code> does <strong>not</strong> exist in <code>nums</code>.</li>\n</ul>\n\n<p>Return <em>the array obtained after applying all the operations</em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,4,6], operations = [[1,3],[4,7],[6,1]]\n<strong>Output:</strong> [3,2,7,1]\n<strong>Explanation:</strong> We perform the following operations on nums:\n- Replace the number 1 with 3. nums becomes [<u><strong>3</strong></u>,2,4,6].\n- Replace the number 4 with 7. nums becomes [3,2,<u><strong>7</strong></u>,6].\n- Replace the number 6 with 1. nums becomes [3,2,7,<u><strong>1</strong></u>].\nWe return the final array [3,2,7,1].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2], operations = [[1,3],[2,1],[3,2]]\n<strong>Output:</strong> [2,1]\n<strong>Explanation:</strong> We perform the following operations to nums:\n- Replace the number 1 with 3. nums becomes [<u><strong>3</strong></u>,2].\n- Replace the number 2 with 1. nums becomes [3,<u><strong>1</strong></u>].\n- Replace the number 3 with 2. nums becomes [<u><strong>2</strong></u>,1].\nWe return the array [2,1].\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>n == nums.length</code></li>\n\t<li><code>m == operations.length</code></li>\n\t<li><code>1 &lt;= n, m &lt;= 10<sup>5</sup></code></li>\n\t<li>All the values of <code>nums</code> are <strong>distinct</strong>.</li>\n\t<li><code>operations[i].length == 2</code></li>\n\t<li><code>1 &lt;= nums[i], operations[i][0], operations[i][1] &lt;= 10<sup>6</sup></code></li>\n\t<li><code>operations[i][0]</code> will exist in <code>nums</code> when applying the <code>i<sup>th</sup></code> operation.</li>\n\t<li><code>operations[i][1]</code> will not exist in <code>nums</code> when applying the <code>i<sup>th</sup></code> operation.</li>\n</ul>\n",
+      "difficulty": "Medium",
+      "dislikes": 39,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    vector<int> arrayChange(vector<int>& nums,\n                            vector<vector<int>>& operations) {\n        unordered_map<int, int> trans;\n        int m = operations.size();\n        for (int i = m - 1; i >= 0; --i) {\n            int x = operations[i][0], y = operations[i][1];\n            trans[x] = trans.count(y) ? trans[y] : y;\n        }\n\n        for (int& x : nums) {\n            if (trans.count(x)) {\n                x = trans[x];\n            }\n        }\n        return nums;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2214231977,
+          "language": "cpp",
+          "memory": "124.1 MB",
+          "runtime": "58 ms",
+          "status": "Accepted",
+          "timestamp": 1796929261
+        }
+      ],
       "hints": [
         "Can you think of a data structure that will allow you to store the position of each number?",
         "Use that data structure to instantly replace a number with its new value."
       ],
+      "likes": 692,
+      "paidOnly": false,
+      "qid": "2388",
+      "questionId": "2388",
       "similarQuestions": [
         {
           "difficulty": "Easy",
@@ -25619,7 +25603,76 @@
           "titleSlug": "maximum-number-of-integers-to-choose-from-a-range-ii"
         }
       ],
+      "slug": "replace-elements-in-an-array",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Hash Table",
+          "slug": "hash-table"
+        },
+        {
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ],
+      "title": "Replace Elements in an Array",
       "url": "https://leetcode.com/problems/replace-elements-in-an-array/"
+    },
+    {
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "qid": "4101",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Math",
+          "slug": "math"
+        },
+        {
+          "name": "Greedy",
+          "slug": "greedy"
+        },
+        {
+          "name": "Sorting",
+          "slug": "sorting"
+        }
+      ],
+      "files": [
+        {
+          "filename": "solution.cpp",
+          "language": "cpp",
+          "code": "class Solution {\npublic:\n    long long maxProduct(vector<int>& a) {\n        long long mx1 = 0;\n        long long mx2 = 0;\n        for(int in : a){\n            long long i = abs(in);\n        if(mx1<i){\n            mx2 = mx1;\n            mx1 = i;\n        }\n        else if(mx2<i){\n            mx2 = i;\n        }\n    }\n    return mx1*mx2*100000LL;\n    }\n};",
+          "runtime": "1 ms",
+          "memory": "124.3 MB",
+          "status": "Accepted",
+          "timestamp": 1797101763,
+          "id": 2215643395
+        }
+      ],
+      "questionId": "4101",
+      "paidOnly": false,
+      "likes": 88,
+      "dislikes": 8,
+      "acceptanceRate": "47.8%",
+      "content": "<p>You are given an integer array <code>nums</code>.</p>\n\n<p>You <strong>must</strong> replace <strong>exactly one</strong> element in the array with <strong>any</strong> integer value in the range <code>[-10<sup>5</sup>, 10<sup>5</sup>]</code> (inclusive).</p>\n\n<p>After performing this single replacement, determine the <strong>maximum possible product</strong> of <strong>any three</strong> elements at <strong>distinct indices</strong> from the modified array.</p>\n\n<p>Return an integer denoting the <strong>maximum product</strong> achievable.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [-5,7,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">3500000</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Replacing 0 with -10<sup>5</sup> gives the array <code>[-5, 7, -10<sup>5</sup>]</code>, which has a product <code>(-5) * 7 * (-10<sup>5</sup>) = 3500000</code>. The maximum product is 3500000.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [-4,-2,-1,-3]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1200000</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Two ways to achieve the maximum product include:</p>\n\n<ul>\n\t<li><code>[-4, -2, -3]</code> &rarr; replace -2 with 10<sup>5</sup> &rarr; product = <code>(-4) * 10<sup>5</sup> * (-3) = 1200000</code>.</li>\n\t<li><code>[-4, -1, -3]</code> &rarr; replace -1 with 10<sup>5</sup> &rarr; product = <code>(-4) * 10<sup>5</sup> * (-3) = 1200000</code>.</li>\n</ul>\nThe maximum product is 1200000.</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [0,10,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>There is no way to replace an element with another integer and not have a 0 in the array. Hence, the product of all three elements will always be 0, and the maximum product is 0.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>3 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-10<sup>5</sup> &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>\n</ul>\n",
+      "hints": [
+        "The answer is the product of the two largest values in <code>nums</code> and <code>10<sup>5</sup></code>."
+      ],
+      "similarQuestions": [
+        {
+          "difficulty": "Easy",
+          "title": "Maximum Product of Three Numbers",
+          "titleSlug": "maximum-product-of-three-numbers"
+        }
+      ],
+      "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/"
     }
   ]
 }
