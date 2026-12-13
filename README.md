@@ -2,8 +2,8 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-465-blue)]()
-[![Easy](https://img.shields.io/badge/Easy-215-success)]()
+[![Problems](https://img.shields.io/badge/Problems-466-blue)]()
+[![Easy](https://img.shields.io/badge/Easy-216-success)]()
 [![Medium](https://img.shields.io/badge/Medium-175-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-58-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
@@ -14,12 +14,12 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 465 |
-| Easy | 215 |
+| Problems Solved | 466 |
+| Easy | 216 |
 | Medium | 175 |
 | Hard | 58 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 13 Dec 2026 |
+| Last Sync | 14 Dec 2026 |
 
 ---
 
@@ -1743,7 +1743,7 @@
 
 ---
 
-## String (101)
+## String (102)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1848,6 +1848,7 @@
 | 3174 | Minimum Number of Changes to Make Binary String Beautiful | 🟡 Medium | [View](./3174-minimum-number-of-changes-to-make-binary-string-beautiful/) |
 | 0415 | Add Strings | 🟢 Easy | [View](./0415-add-strings/) |
 | 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
+| 1954 | Replace All Digits with Characters | 🟢 Easy | [View](./1954-replace-all-digits-with-characters/) |
 
 ---
 
@@ -2031,6 +2032,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 14 Dec 2026 | Replace All Digits with Characters | 🟢 Easy | C++ |
 | 13 Dec 2026 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | C++ |
 | 11 Dec 2026 | Replace Elements in an Array | 🟡 Medium | C++ |
 | 10 Dec 2026 | Match Substring After Replacement | 🔴 Hard | C++ |
@@ -2040,7 +2042,6 @@
 | 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
 | 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
 | 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
-| 19 Nov 2026 | Check if Array is Good | 🟢 Easy | C++ |
 
 ---
 
