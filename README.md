@@ -2,10 +2,10 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-466-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-467-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-216-success)]()
 [![Medium](https://img.shields.io/badge/Medium-175-orange)]()
-[![Hard](https://img.shields.io/badge/Hard-58-red)]()
+[![Hard](https://img.shields.io/badge/Hard-59-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
 ---
@@ -14,10 +14,10 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 466 |
+| Problems Solved | 467 |
 | Easy | 216 |
 | Medium | 175 |
-| Hard | 58 |
+| Hard | 59 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
 | Last Sync | 14 Dec 2026 |
 
@@ -25,7 +25,7 @@
 
 # 📂 Browse by Topic
 
-## Array (246)
+## Array (247)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -275,6 +275,7 @@
 | 2393 | Match Substring After Replacement | 🔴 Hard | [View](./2393-match-substring-after-replacement/) |
 | 2388 | Replace Elements in an Array | 🟡 Medium | [View](./2388-replace-elements-in-an-array/) |
 | 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
+| 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
 
 ---
 
@@ -646,7 +647,7 @@
 
 ---
 
-## Dynamic Programming (45)
+## Dynamic Programming (46)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -695,6 +696,7 @@
 | 1086 | Divisor Game | 🟢 Easy | [View](./1086-divisor-game/) |
 | 1362 | Airplane Seat Assignment Probability | 🟡 Medium | [View](./1362-airplane-seat-assignment-probability/) |
 | 1013 | Fibonacci Number | 🟢 Easy | [View](./1013-fibonacci-number/) |
+| 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
 
 ---
 
@@ -1219,7 +1221,7 @@
 
 ---
 
-## Matrix (20)
+## Matrix (21)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1243,6 +1245,7 @@
 | 1476 | Count Negative Numbers in a Sorted Matrix | 🟢 Easy | [View](./1476-count-negative-numbers-in-a-sorted-matrix/) |
 | 1677 | Matrix Diagonal Sum | 🟢 Easy | [View](./1677-matrix-diagonal-sum/) |
 | 0048 | Rotate Image | 🟡 Medium | [View](./0048-rotate-image/) |
+| 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
 
 ---
 
@@ -2032,6 +2035,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 14 Dec 2026 | Count Fertile Pyramids in a Land | 🔴 Hard | C++ |
 | 14 Dec 2026 | Replace All Digits with Characters | 🟢 Easy | C++ |
 | 13 Dec 2026 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | C++ |
 | 11 Dec 2026 | Replace Elements in an Array | 🟡 Medium | C++ |
@@ -2041,7 +2045,6 @@
 | 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
 | 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
 | 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
-| 29 Nov 2026 | Maximum Number of Items From Sale II | 🟡 Medium | C++ |
 
 ---
 
