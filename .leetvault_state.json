@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 467,
+    "total": 468,
     "easy": 216,
-    "medium": 175,
+    "medium": 176,
     "hard": 59,
     "languages": [
       "Bash",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "14 Dec 2026"
+    "lastSync": "16 Dec 2026"
   },
   "problems": [
     {
@@ -25717,10 +25717,45 @@
       "url": "https://leetcode.com/problems/replace-all-digits-with-characters/"
     },
     {
-      "title": "Count Fertile Pyramids in a Land",
-      "slug": "count-fertile-pyramids-in-a-land",
-      "qid": "2193",
+      "acceptanceRate": "66.7%",
+      "content": "<p>A farmer has a <strong>rectangular grid</strong> of land with <code>m</code> rows and <code>n</code> columns that can be divided into unit cells. Each cell is either <strong>fertile</strong> (represented by a <code>1</code>) or <strong>barren</strong> (represented by a <code>0</code>). All cells outside the grid are considered barren.</p>\n\n<p>A <strong>pyramidal plot</strong> of land can be defined as a set of cells with the following criteria:</p>\n\n<ol>\n\t<li>The number of cells in the set has to be <strong>greater than </strong><code>1</code> and all cells must be <strong>fertile</strong>.</li>\n\t<li>The <strong>apex</strong> of a pyramid is the <strong>topmost</strong> cell of the pyramid. The <strong>height</strong> of a pyramid is the number of rows it covers. Let <code>(r, c)</code> be the apex of the pyramid, and its height be <code>h</code>. Then, the plot comprises of cells <code>(i, j)</code> where <code>r &lt;= i &lt;= r + h - 1</code> <strong>and</strong> <code>c - (i - r) &lt;= j &lt;= c + (i - r)</code>.</li>\n</ol>\n\n<p>An <strong>inverse pyramidal plot</strong> of land can be defined as a set of cells with similar criteria:</p>\n\n<ol>\n\t<li>The number of cells in the set has to be <strong>greater than </strong><code>1</code> and all cells must be <strong>fertile</strong>.</li>\n\t<li>The <strong>apex</strong> of an inverse pyramid is the <strong>bottommost</strong> cell of the inverse pyramid. The <strong>height</strong> of an inverse pyramid is the number of rows it covers. Let <code>(r, c)</code> be the apex of the pyramid, and its height be <code>h</code>. Then, the plot comprises of cells <code>(i, j)</code> where <code>r - h + 1 &lt;= i &lt;= r</code> <strong>and</strong> <code>c - (r - i) &lt;= j &lt;= c + (r - i)</code>.</li>\n</ol>\n\n<p>Some examples of valid and invalid pyramidal (and inverse pyramidal) plots are shown below. Black cells indicate fertile cells.</p>\n<img src=\"https://assets.leetcode.com/uploads/2021/11/08/image.png\" style=\"width: 700px; height: 156px;\" />\n<p>Given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>grid</code> representing the farmland, return <em>the <strong>total number</strong> of pyramidal and inverse pyramidal plots that can be found in</em> <code>grid</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/12/22/1.JPG\" style=\"width: 575px; height: 109px;\" />\n<pre>\n<strong>Input:</strong> grid = [[0,1,1,0],[1,1,1,1]]\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> The 2 possible pyramidal plots are shown in blue and red respectively.\nThere are no inverse pyramidal plots in this grid. \nHence total number of pyramidal and inverse pyramidal plots is 2 + 0 = 2.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/12/22/2.JPG\" style=\"width: 502px; height: 120px;\" />\n<pre>\n<strong>Input:</strong> grid = [[1,1,1],[1,1,1]]\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> The pyramidal plot is shown in blue, and the inverse pyramidal plot is shown in red. \nHence the total number of plots is 1 + 1 = 2.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/12/22/3.JPG\" style=\"width: 676px; height: 148px;\" />\n<pre>\n<strong>Input:</strong> grid = [[1,1,1,1,0],[1,1,1,1,1],[1,1,1,1,1],[0,1,0,0,1]]\n<strong>Output:</strong> 13\n<strong>Explanation:</strong> There are 7 pyramidal plots, 3 of which are shown in the 2nd and 3rd figures.\nThere are 6 inverse pyramidal plots, 2 of which are shown in the last figure.\nThe total number of plots is 7 + 6 = 13.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m == grid.length</code></li>\n\t<li><code>n == grid[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 1000</code></li>\n\t<li><code>1 &lt;= m * n &lt;= 10<sup>5</sup></code></li>\n\t<li><code>grid[i][j]</code> is either <code>0</code> or <code>1</code>.</li>\n</ul>\n",
       "difficulty": "Hard",
+      "dislikes": 22,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    int countPyramids(vector<vector<int>>& grid) {\n        int m=grid.size(),n=grid[0].size();\n        vector<vector<int>>down=grid,up=grid;\n        for(int i=1;i<m;i++){\n            for(int j=1;j<n-1;j++){\n                if(down[i][j]==1 and down[i-1][j]!=0){\n                    down[i][j]=min(down[i-1][j-1],down[i-1][j+1])+1;\n                }\n            }\n        }\n        for(int i=m-2;i>=0;i--){\n            for(int j=1;j<n-1;j++){\n                if(up[i][j]==1 and up[i+1][j]!=0){\n                    up[i][j]=min(up[i+1][j-1],up[i+1][j+1])+1;\n                }\n            }\n        }\n        int ans=0;\n        for(int i=0;i<m;i++){\n            for(int j=0;j<n;j++){\n                if(down[i][j]>1)ans+=(down[i][j]-1);\n                if(up[i][j]>1)ans+=(up[i][j]-1);\n            }\n        }\n        return ans;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2217116241,
+          "language": "cpp",
+          "memory": "44 MB",
+          "runtime": "16 ms",
+          "status": "Accepted",
+          "timestamp": 1797271478
+        }
+      ],
+      "hints": [
+        "Think about how dynamic programming can help solve the problem.",
+        "For any fixed cell (r, c), can you calculate the maximum height of the pyramid for which it is the apex? Let us denote this value as dp[r][c].",
+        "How will the values at dp[r+1][c-1] and dp[r+1][c+1] help in determining the value at dp[r][c]?",
+        "For the cell (r, c), is there a relation between the number of pyramids for which it serves as the apex and dp[r][c]? How does it help in calculating the answer?"
+      ],
+      "likes": 399,
+      "paidOnly": false,
+      "qid": "2193",
+      "questionId": "2193",
+      "similarQuestions": [
+        {
+          "difficulty": "Medium",
+          "title": "Count Square Submatrices with All Ones",
+          "titleSlug": "count-square-submatrices-with-all-ones"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Get Biggest Three Rhombus Sums in a Grid",
+          "titleSlug": "get-biggest-three-rhombus-sums-in-a-grid"
+        }
+      ],
+      "slug": "count-fertile-pyramids-in-a-land",
       "tags": [
         {
           "name": "Array",
@@ -25735,43 +25770,68 @@
           "slug": "matrix"
         }
       ],
+      "title": "Count Fertile Pyramids in a Land",
+      "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/"
+    },
+    {
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "qid": "2103",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Depth-First Search",
+          "slug": "depth-first-search"
+        },
+        {
+          "name": "Breadth-First Search",
+          "slug": "breadth-first-search"
+        },
+        {
+          "name": "Matrix",
+          "slug": "matrix"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    int countPyramids(vector<vector<int>>& grid) {\n        int m=grid.size(),n=grid[0].size();\n        vector<vector<int>>down=grid,up=grid;\n        for(int i=1;i<m;i++){\n            for(int j=1;j<n-1;j++){\n                if(down[i][j]==1 and down[i-1][j]!=0){\n                    down[i][j]=min(down[i-1][j-1],down[i-1][j+1])+1;\n                }\n            }\n        }\n        for(int i=m-2;i>=0;i--){\n            for(int j=1;j<n-1;j++){\n                if(up[i][j]==1 and up[i+1][j]!=0){\n                    up[i][j]=min(up[i+1][j-1],up[i+1][j+1])+1;\n                }\n            }\n        }\n        int ans=0;\n        for(int i=0;i<m;i++){\n            for(int j=0;j<n;j++){\n                if(down[i][j]>1)ans+=(down[i][j]-1);\n                if(up[i][j]>1)ans+=(up[i][j]-1);\n            }\n        }\n        return ans;\n    }\n};",
-          "runtime": "16 ms",
-          "memory": "44 MB",
+          "code": "class Solution {\npublic:\n    vector<vector<int>> findFarmland(vector<vector<int>>& land) {\n        int M = land.size(), N = land[0].size();\n        vector<vector<int>> res;\n        \n        for (int row1 = 0; row1 < M; row1++) {\n            for (int col1 = 0; col1 < N; col1++) {\n                if (land[row1][col1]) {\n                    int x = row1, y = col1;\n                    \n                    for (x = row1; x < M && land[x][col1]; x++) {\n                        for (y = col1; y < N && land[x][y]; y++) {\n                            land[x][y] = 0;\n                        }\n                    }\n\n                    res.push_back({row1, col1, x - 1, y - 1});\n                }\n            }\n        }\n        return res;\n    }\n};",
+          "runtime": "19 ms",
+          "memory": "60.8 MB",
           "status": "Accepted",
-          "timestamp": 1797271478,
-          "id": 2217116241
+          "timestamp": 1797364627,
+          "id": 2217951147
         }
       ],
-      "questionId": "2193",
+      "questionId": "2103",
       "paidOnly": false,
-      "likes": 399,
-      "dislikes": 22,
-      "acceptanceRate": "66.7%",
-      "content": "<p>A farmer has a <strong>rectangular grid</strong> of land with <code>m</code> rows and <code>n</code> columns that can be divided into unit cells. Each cell is either <strong>fertile</strong> (represented by a <code>1</code>) or <strong>barren</strong> (represented by a <code>0</code>). All cells outside the grid are considered barren.</p>\n\n<p>A <strong>pyramidal plot</strong> of land can be defined as a set of cells with the following criteria:</p>\n\n<ol>\n\t<li>The number of cells in the set has to be <strong>greater than </strong><code>1</code> and all cells must be <strong>fertile</strong>.</li>\n\t<li>The <strong>apex</strong> of a pyramid is the <strong>topmost</strong> cell of the pyramid. The <strong>height</strong> of a pyramid is the number of rows it covers. Let <code>(r, c)</code> be the apex of the pyramid, and its height be <code>h</code>. Then, the plot comprises of cells <code>(i, j)</code> where <code>r &lt;= i &lt;= r + h - 1</code> <strong>and</strong> <code>c - (i - r) &lt;= j &lt;= c + (i - r)</code>.</li>\n</ol>\n\n<p>An <strong>inverse pyramidal plot</strong> of land can be defined as a set of cells with similar criteria:</p>\n\n<ol>\n\t<li>The number of cells in the set has to be <strong>greater than </strong><code>1</code> and all cells must be <strong>fertile</strong>.</li>\n\t<li>The <strong>apex</strong> of an inverse pyramid is the <strong>bottommost</strong> cell of the inverse pyramid. The <strong>height</strong> of an inverse pyramid is the number of rows it covers. Let <code>(r, c)</code> be the apex of the pyramid, and its height be <code>h</code>. Then, the plot comprises of cells <code>(i, j)</code> where <code>r - h + 1 &lt;= i &lt;= r</code> <strong>and</strong> <code>c - (r - i) &lt;= j &lt;= c + (r - i)</code>.</li>\n</ol>\n\n<p>Some examples of valid and invalid pyramidal (and inverse pyramidal) plots are shown below. Black cells indicate fertile cells.</p>\n<img src=\"https://assets.leetcode.com/uploads/2021/11/08/image.png\" style=\"width: 700px; height: 156px;\" />\n<p>Given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>grid</code> representing the farmland, return <em>the <strong>total number</strong> of pyramidal and inverse pyramidal plots that can be found in</em> <code>grid</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/12/22/1.JPG\" style=\"width: 575px; height: 109px;\" />\n<pre>\n<strong>Input:</strong> grid = [[0,1,1,0],[1,1,1,1]]\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> The 2 possible pyramidal plots are shown in blue and red respectively.\nThere are no inverse pyramidal plots in this grid. \nHence total number of pyramidal and inverse pyramidal plots is 2 + 0 = 2.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/12/22/2.JPG\" style=\"width: 502px; height: 120px;\" />\n<pre>\n<strong>Input:</strong> grid = [[1,1,1],[1,1,1]]\n<strong>Output:</strong> 2\n<strong>Explanation:</strong> The pyramidal plot is shown in blue, and the inverse pyramidal plot is shown in red. \nHence the total number of plots is 1 + 1 = 2.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/12/22/3.JPG\" style=\"width: 676px; height: 148px;\" />\n<pre>\n<strong>Input:</strong> grid = [[1,1,1,1,0],[1,1,1,1,1],[1,1,1,1,1],[0,1,0,0,1]]\n<strong>Output:</strong> 13\n<strong>Explanation:</strong> There are 7 pyramidal plots, 3 of which are shown in the 2nd and 3rd figures.\nThere are 6 inverse pyramidal plots, 2 of which are shown in the last figure.\nThe total number of plots is 7 + 6 = 13.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m == grid.length</code></li>\n\t<li><code>n == grid[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 1000</code></li>\n\t<li><code>1 &lt;= m * n &lt;= 10<sup>5</sup></code></li>\n\t<li><code>grid[i][j]</code> is either <code>0</code> or <code>1</code>.</li>\n</ul>\n",
+      "likes": 1451,
+      "dislikes": 92,
+      "acceptanceRate": "75.5%",
+      "content": "<p>You are given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>land</code> where a <code>0</code> represents a hectare of forested land and a <code>1</code> represents a hectare of farmland.</p>\n\n<p>To keep the land organized, there are designated rectangular areas of hectares that consist <strong>entirely</strong> of farmland. These rectangular areas are called <strong>groups</strong>. No two groups are adjacent, meaning farmland in one group is <strong>not</strong> four-directionally adjacent to another farmland in a different group.</p>\n\n<p><code>land</code> can be represented by a coordinate system where the top left corner of <code>land</code> is <code>(0, 0)</code> and the bottom right corner of <code>land</code> is <code>(m-1, n-1)</code>. Find the coordinates of the top left and bottom right corner of each <strong>group</strong> of farmland. A <strong>group</strong> of farmland with a top left corner at <code>(r<sub>1</sub>, c<sub>1</sub>)</code> and a bottom right corner at <code>(r<sub>2</sub>, c<sub>2</sub>)</code> is represented by the 4-length array <code>[r<sub>1</sub>, c<sub>1</sub>, r<sub>2</sub>, c<sub>2</sub>].</code></p>\n\n<p>Return <em>a 2D array containing the 4-length arrays described above for each <strong>group</strong> of farmland in </em><code>land</code><em>. If there are no groups of farmland, return an empty array. You may return the answer in <strong>any order</strong></em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-23-15-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 300px; height: 300px;\" />\n<pre>\n<strong>Input:</strong> land = [[1,0,0],[0,1,1],[0,1,1]]\n<strong>Output:</strong> [[0,0,0,0],[1,1,2,2]]\n<strong>Explanation:</strong>\nThe first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].\nThe second group has a top left corner at land[1][1] and a bottom right corner at land[2][2].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-30-26-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 200px; height: 200px;\" />\n<pre>\n<strong>Input:</strong> land = [[1,1],[1,1]]\n<strong>Output:</strong> [[0,0,1,1]]\n<strong>Explanation:</strong>\nThe first group has a top left corner at land[0][0] and a bottom right corner at land[1][1].\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-32-24-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 100px; height: 100px;\" />\n<pre>\n<strong>Input:</strong> land = [[0]]\n<strong>Output:</strong> []\n<strong>Explanation:</strong>\nThere are no groups of farmland.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m == land.length</code></li>\n\t<li><code>n == land[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 300</code></li>\n\t<li><code>land</code> consists of only <code>0</code>&#39;s and <code>1</code>&#39;s.</li>\n\t<li>Groups of farmland are <strong>rectangular</strong> in shape.</li>\n</ul>\n",
       "hints": [
-        "Think about how dynamic programming can help solve the problem.",
-        "For any fixed cell (r, c), can you calculate the maximum height of the pyramid for which it is the apex? Let us denote this value as dp[r][c].",
-        "How will the values at dp[r+1][c-1] and dp[r+1][c+1] help in determining the value at dp[r][c]?",
-        "For the cell (r, c), is there a relation between the number of pyramids for which it serves as the apex and dp[r][c]? How does it help in calculating the answer?"
+        "Since every group of farmland is rectangular, the top left corner of each group will have the smallest x-coordinate and y-coordinate of any farmland in the group.",
+        "Similarly, the bottom right corner of each group will have the largest x-coordinate and y-coordinate of any farmland in the group.",
+        "Use DFS to traverse through different groups of farmlands and keep track of the smallest and largest x-coordinate and y-coordinates you have seen in each group."
       ],
       "similarQuestions": [
         {
           "difficulty": "Medium",
-          "title": "Count Square Submatrices with All Ones",
-          "titleSlug": "count-square-submatrices-with-all-ones"
+          "title": "Number of Islands",
+          "titleSlug": "number-of-islands"
         },
         {
           "difficulty": "Medium",
-          "title": "Get Biggest Three Rhombus Sums in a Grid",
-          "titleSlug": "get-biggest-three-rhombus-sums-in-a-grid"
+          "title": "Count Sub Islands",
+          "titleSlug": "count-sub-islands"
         }
       ],
-      "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/"
+      "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
     }
   ]
 }

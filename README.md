@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-467-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-468-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-216-success)]()
-[![Medium](https://img.shields.io/badge/Medium-175-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-176-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-59-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 467 |
+| Problems Solved | 468 |
 | Easy | 216 |
-| Medium | 175 |
+| Medium | 176 |
 | Hard | 59 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 14 Dec 2026 |
+| Last Sync | 16 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (247)
+## Array (248)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -276,6 +276,7 @@
 | 2388 | Replace Elements in an Array | 🟡 Medium | [View](./2388-replace-elements-in-an-array/) |
 | 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
 | 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
+| 2103 | Find All Groups of Farmland | 🟡 Medium | [View](./2103-find-all-groups-of-farmland/) |
 
 ---
 
@@ -474,7 +475,7 @@
 
 ---
 
-## Breadth-First Search (15)
+## Breadth-First Search (16)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -493,6 +494,7 @@
 | 3558 | Find a Safe Walk Through a Grid | 🟡 Medium | [View](./3558-find-a-safe-walk-through-a-grid/) |
 | 2914 | Find the Safest Path in a Grid | 🟡 Medium | [View](./2914-find-the-safest-path-in-a-grid/) |
 | 0100 | Same Tree | 🟢 Easy | [View](./0100-same-tree/) |
+| 2103 | Find All Groups of Farmland | 🟡 Medium | [View](./2103-find-all-groups-of-farmland/) |
 
 ---
 
@@ -596,7 +598,7 @@
 
 ---
 
-## Depth-First Search (15)
+## Depth-First Search (16)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -615,6 +617,7 @@
 | 0145 | Binary Tree Postorder Traversal | 🟢 Easy | [View](./0145-binary-tree-postorder-traversal/) |
 | 0094 | Binary Tree Inorder Traversal | 🟢 Easy | [View](./0094-binary-tree-inorder-traversal/) |
 | 0100 | Same Tree | 🟢 Easy | [View](./0100-same-tree/) |
+| 2103 | Find All Groups of Farmland | 🟡 Medium | [View](./2103-find-all-groups-of-farmland/) |
 
 ---
 
@@ -1221,7 +1224,7 @@
 
 ---
 
-## Matrix (21)
+## Matrix (22)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1246,6 +1249,7 @@
 | 1677 | Matrix Diagonal Sum | 🟢 Easy | [View](./1677-matrix-diagonal-sum/) |
 | 0048 | Rotate Image | 🟡 Medium | [View](./0048-rotate-image/) |
 | 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
+| 2103 | Find All Groups of Farmland | 🟡 Medium | [View](./2103-find-all-groups-of-farmland/) |
 
 ---
 
@@ -2035,6 +2039,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 16 Dec 2026 | Find All Groups of Farmland | 🟡 Medium | C++ |
 | 14 Dec 2026 | Count Fertile Pyramids in a Land | 🔴 Hard | C++ |
 | 14 Dec 2026 | Replace All Digits with Characters | 🟢 Easy | C++ |
 | 13 Dec 2026 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | C++ |
@@ -2044,7 +2049,6 @@
 | 01 Dec 2026 | Apply Discount Every n Orders | 🟡 Medium | C++ |
 | 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
 | 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
-| 29 Nov 2026 | Process Restricted Friend Requests | 🔴 Hard | C++ |
 
 ---
 
