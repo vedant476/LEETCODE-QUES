@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-468-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-469-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-216-success)]()
-[![Medium](https://img.shields.io/badge/Medium-176-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-177-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-59-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,9 +14,9 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 468 |
+| Problems Solved | 469 |
 | Easy | 216 |
-| Medium | 176 |
+| Medium | 177 |
 | Hard | 59 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
 | Last Sync | 16 Dec 2026 |
@@ -25,7 +25,7 @@
 
 # 📂 Browse by Topic
 
-## Array (248)
+## Array (249)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -277,6 +277,7 @@
 | 4101 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [View](./4101-maximum-product-of-three-elements-after-one-replacement/) |
 | 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
 | 2103 | Find All Groups of Farmland | 🟡 Medium | [View](./2103-find-all-groups-of-farmland/) |
+| 4098 | Longest Non-Decreasing Subarray After Replacing at Most One Element | 🟡 Medium | [View](./4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
 
 ---
 
@@ -650,7 +651,7 @@
 
 ---
 
-## Dynamic Programming (46)
+## Dynamic Programming (47)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -700,6 +701,7 @@
 | 1362 | Airplane Seat Assignment Probability | 🟡 Medium | [View](./1362-airplane-seat-assignment-probability/) |
 | 1013 | Fibonacci Number | 🟢 Easy | [View](./1013-fibonacci-number/) |
 | 2193 | Count Fertile Pyramids in a Land | 🔴 Hard | [View](./2193-count-fertile-pyramids-in-a-land/) |
+| 4098 | Longest Non-Decreasing Subarray After Replacing at Most One Element | 🟡 Medium | [View](./4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
 
 ---
 
@@ -2039,6 +2041,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 16 Dec 2026 | Longest Non-Decreasing Subarray After Replacing at Most One Element | 🟡 Medium | C++ |
 | 16 Dec 2026 | Find All Groups of Farmland | 🟡 Medium | C++ |
 | 14 Dec 2026 | Count Fertile Pyramids in a Land | 🔴 Hard | C++ |
 | 14 Dec 2026 | Replace All Digits with Characters | 🟢 Easy | C++ |
@@ -2048,7 +2051,6 @@
 | 09 Dec 2026 | Minimum Average Difference | 🟡 Medium | C++ |
 | 01 Dec 2026 | Apply Discount Every n Orders | 🟡 Medium | C++ |
 | 01 Dec 2026 | Teemo Attacking | 🟢 Easy | C++ |
-| 01 Dec 2026 | Add Strings | 🟢 Easy | C++ |
 
 ---
 

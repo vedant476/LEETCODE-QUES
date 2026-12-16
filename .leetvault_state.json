@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 468,
+    "total": 469,
     "easy": 216,
-    "medium": 176,
+    "medium": 177,
     "hard": 59,
     "languages": [
       "Bash",
@@ -25774,10 +25774,44 @@
       "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/"
     },
     {
-      "title": "Find All Groups of Farmland",
-      "slug": "find-all-groups-of-farmland",
-      "qid": "2103",
+      "acceptanceRate": "75.5%",
+      "content": "<p>You are given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>land</code> where a <code>0</code> represents a hectare of forested land and a <code>1</code> represents a hectare of farmland.</p>\n\n<p>To keep the land organized, there are designated rectangular areas of hectares that consist <strong>entirely</strong> of farmland. These rectangular areas are called <strong>groups</strong>. No two groups are adjacent, meaning farmland in one group is <strong>not</strong> four-directionally adjacent to another farmland in a different group.</p>\n\n<p><code>land</code> can be represented by a coordinate system where the top left corner of <code>land</code> is <code>(0, 0)</code> and the bottom right corner of <code>land</code> is <code>(m-1, n-1)</code>. Find the coordinates of the top left and bottom right corner of each <strong>group</strong> of farmland. A <strong>group</strong> of farmland with a top left corner at <code>(r<sub>1</sub>, c<sub>1</sub>)</code> and a bottom right corner at <code>(r<sub>2</sub>, c<sub>2</sub>)</code> is represented by the 4-length array <code>[r<sub>1</sub>, c<sub>1</sub>, r<sub>2</sub>, c<sub>2</sub>].</code></p>\n\n<p>Return <em>a 2D array containing the 4-length arrays described above for each <strong>group</strong> of farmland in </em><code>land</code><em>. If there are no groups of farmland, return an empty array. You may return the answer in <strong>any order</strong></em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-23-15-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 300px; height: 300px;\" />\n<pre>\n<strong>Input:</strong> land = [[1,0,0],[0,1,1],[0,1,1]]\n<strong>Output:</strong> [[0,0,0,0],[1,1,2,2]]\n<strong>Explanation:</strong>\nThe first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].\nThe second group has a top left corner at land[1][1] and a bottom right corner at land[2][2].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-30-26-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 200px; height: 200px;\" />\n<pre>\n<strong>Input:</strong> land = [[1,1],[1,1]]\n<strong>Output:</strong> [[0,0,1,1]]\n<strong>Explanation:</strong>\nThe first group has a top left corner at land[0][0] and a bottom right corner at land[1][1].\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-32-24-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 100px; height: 100px;\" />\n<pre>\n<strong>Input:</strong> land = [[0]]\n<strong>Output:</strong> []\n<strong>Explanation:</strong>\nThere are no groups of farmland.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m == land.length</code></li>\n\t<li><code>n == land[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 300</code></li>\n\t<li><code>land</code> consists of only <code>0</code>&#39;s and <code>1</code>&#39;s.</li>\n\t<li>Groups of farmland are <strong>rectangular</strong> in shape.</li>\n</ul>\n",
       "difficulty": "Medium",
+      "dislikes": 92,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    vector<vector<int>> findFarmland(vector<vector<int>>& land) {\n        int M = land.size(), N = land[0].size();\n        vector<vector<int>> res;\n        \n        for (int row1 = 0; row1 < M; row1++) {\n            for (int col1 = 0; col1 < N; col1++) {\n                if (land[row1][col1]) {\n                    int x = row1, y = col1;\n                    \n                    for (x = row1; x < M && land[x][col1]; x++) {\n                        for (y = col1; y < N && land[x][y]; y++) {\n                            land[x][y] = 0;\n                        }\n                    }\n\n                    res.push_back({row1, col1, x - 1, y - 1});\n                }\n            }\n        }\n        return res;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2217951147,
+          "language": "cpp",
+          "memory": "60.8 MB",
+          "runtime": "19 ms",
+          "status": "Accepted",
+          "timestamp": 1797364627
+        }
+      ],
+      "hints": [
+        "Since every group of farmland is rectangular, the top left corner of each group will have the smallest x-coordinate and y-coordinate of any farmland in the group.",
+        "Similarly, the bottom right corner of each group will have the largest x-coordinate and y-coordinate of any farmland in the group.",
+        "Use DFS to traverse through different groups of farmlands and keep track of the smallest and largest x-coordinate and y-coordinates you have seen in each group."
+      ],
+      "likes": 1451,
+      "paidOnly": false,
+      "qid": "2103",
+      "questionId": "2103",
+      "similarQuestions": [
+        {
+          "difficulty": "Medium",
+          "title": "Number of Islands",
+          "titleSlug": "number-of-islands"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Count Sub Islands",
+          "titleSlug": "count-sub-islands"
+        }
+      ],
+      "slug": "find-all-groups-of-farmland",
       "tags": [
         {
           "name": "Array",
@@ -25796,42 +25830,51 @@
           "slug": "matrix"
         }
       ],
+      "title": "Find All Groups of Farmland",
+      "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
+    },
+    {
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "qid": "4098",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Dynamic Programming",
+          "slug": "dynamic-programming"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    vector<vector<int>> findFarmland(vector<vector<int>>& land) {\n        int M = land.size(), N = land[0].size();\n        vector<vector<int>> res;\n        \n        for (int row1 = 0; row1 < M; row1++) {\n            for (int col1 = 0; col1 < N; col1++) {\n                if (land[row1][col1]) {\n                    int x = row1, y = col1;\n                    \n                    for (x = row1; x < M && land[x][col1]; x++) {\n                        for (y = col1; y < N && land[x][y]; y++) {\n                            land[x][y] = 0;\n                        }\n                    }\n\n                    res.push_back({row1, col1, x - 1, y - 1});\n                }\n            }\n        }\n        return res;\n    }\n};",
-          "runtime": "19 ms",
-          "memory": "60.8 MB",
+          "code": "class Solution {\npublic:\n    int longestSubarray(vector<int>& nums) {\n        int n = nums.size();\n        int ans = 1, pre = 0;\n        int l = 0;\n        while (l < n) {\n            int r = l;\n            while (r + 1 < n && nums[r] <= nums[r + 1]) {\n                ++r;\n            }\n            int len = r - l + 1;\n            ans = max(ans, min(n, len + 1));\n            if (l > 0 && (pre == 1 || len == 1 || nums[l - 2] <= nums[l] ||\n                          nums[l - 1] <= nums[l + 1])) {\n                ans = max(ans, pre + len);\n            }\n            pre = len;\n            l = r + 1;\n        }\n        return ans;\n    }\n};",
+          "runtime": "5 ms",
+          "memory": "174.2 MB",
           "status": "Accepted",
-          "timestamp": 1797364627,
-          "id": 2217951147
+          "timestamp": 1797443446,
+          "id": 2218630213
         }
       ],
-      "questionId": "2103",
+      "questionId": "4098",
       "paidOnly": false,
-      "likes": 1451,
-      "dislikes": 92,
-      "acceptanceRate": "75.5%",
-      "content": "<p>You are given a <strong>0-indexed</strong> <code>m x n</code> binary matrix <code>land</code> where a <code>0</code> represents a hectare of forested land and a <code>1</code> represents a hectare of farmland.</p>\n\n<p>To keep the land organized, there are designated rectangular areas of hectares that consist <strong>entirely</strong> of farmland. These rectangular areas are called <strong>groups</strong>. No two groups are adjacent, meaning farmland in one group is <strong>not</strong> four-directionally adjacent to another farmland in a different group.</p>\n\n<p><code>land</code> can be represented by a coordinate system where the top left corner of <code>land</code> is <code>(0, 0)</code> and the bottom right corner of <code>land</code> is <code>(m-1, n-1)</code>. Find the coordinates of the top left and bottom right corner of each <strong>group</strong> of farmland. A <strong>group</strong> of farmland with a top left corner at <code>(r<sub>1</sub>, c<sub>1</sub>)</code> and a bottom right corner at <code>(r<sub>2</sub>, c<sub>2</sub>)</code> is represented by the 4-length array <code>[r<sub>1</sub>, c<sub>1</sub>, r<sub>2</sub>, c<sub>2</sub>].</code></p>\n\n<p>Return <em>a 2D array containing the 4-length arrays described above for each <strong>group</strong> of farmland in </em><code>land</code><em>. If there are no groups of farmland, return an empty array. You may return the answer in <strong>any order</strong></em>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-23-15-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 300px; height: 300px;\" />\n<pre>\n<strong>Input:</strong> land = [[1,0,0],[0,1,1],[0,1,1]]\n<strong>Output:</strong> [[0,0,0,0],[1,1,2,2]]\n<strong>Explanation:</strong>\nThe first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].\nThe second group has a top left corner at land[1][1] and a bottom right corner at land[2][2].\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-30-26-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 200px; height: 200px;\" />\n<pre>\n<strong>Input:</strong> land = [[1,1],[1,1]]\n<strong>Output:</strong> [[0,0,1,1]]\n<strong>Explanation:</strong>\nThe first group has a top left corner at land[0][0] and a bottom right corner at land[1][1].\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n<img alt=\"\" src=\"https://assets.leetcode.com/uploads/2021/07/27/screenshot-2021-07-27-at-12-32-24-copy-of-diagram-drawio-diagrams-net.png\" style=\"width: 100px; height: 100px;\" />\n<pre>\n<strong>Input:</strong> land = [[0]]\n<strong>Output:</strong> []\n<strong>Explanation:</strong>\nThere are no groups of farmland.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>m == land.length</code></li>\n\t<li><code>n == land[i].length</code></li>\n\t<li><code>1 &lt;= m, n &lt;= 300</code></li>\n\t<li><code>land</code> consists of only <code>0</code>&#39;s and <code>1</code>&#39;s.</li>\n\t<li>Groups of farmland are <strong>rectangular</strong> in shape.</li>\n</ul>\n",
+      "likes": 109,
+      "dislikes": 8,
+      "acceptanceRate": "22.9%",
+      "content": "<p>You are given an integer array <code>nums</code>.</p>\n\n<p>You are allowed to replace <strong>at most</strong> one element in the array with any other integer value of your choice.</p>\n\n<p>Return the length of the <strong>longest non-decreasing <span data-keyword=\"subarray\">subarray</span></strong> that can be obtained after performing at most one replacement.</p>\n\n<p>An array is said to be <strong>non-decreasing</strong> if each element is greater than or equal to its previous one (if it exists).</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [1,2,3,1,2]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">4</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Replacing <code>nums[3] = 1</code> with 3 gives the array [1, 2, 3, 3, 2].</p>\n\n<p>The longest non-decreasing subarray is [1, 2, 3, 3], which has a length of 4.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">nums = [2,2,2,2,2]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">5</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>All elements in <code>nums</code> are equal, so it is already non-decreasing and the entire <code>nums</code> forms a subarray of length 5.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code>​​​​​​​</li>\n</ul>\n",
       "hints": [
-        "Since every group of farmland is rectangular, the top left corner of each group will have the smallest x-coordinate and y-coordinate of any farmland in the group.",
-        "Similarly, the bottom right corner of each group will have the largest x-coordinate and y-coordinate of any farmland in the group.",
-        "Use DFS to traverse through different groups of farmlands and keep track of the smallest and largest x-coordinate and y-coordinates you have seen in each group."
+        "Use prefix and suffix arrays",
+        "Create a prefix array where <code>pref[i]</code> denotes the maximum-length non-decreasing subarray ending at <code>i</code>",
+        "Create a suffix array where <code>suff[i]</code> denotes the maximum-length non-decreasing subarray starting at <code>i</code>",
+        "Let the initial maximum be <code>max(max(pref), max(suff))</code>",
+        "For each index <code>i</code>, try to combine the prefix ending at <code>i - 1</code> and the suffix starting at <code>i + 1</code> if possible; also consider the maximum without combining them"
       ],
-      "similarQuestions": [
-        {
-          "difficulty": "Medium",
-          "title": "Number of Islands",
-          "titleSlug": "number-of-islands"
-        },
-        {
-          "difficulty": "Medium",
-          "title": "Count Sub Islands",
-          "titleSlug": "count-sub-islands"
-        }
-      ],
-      "url": "https://leetcode.com/problems/find-all-groups-of-farmland/"
+      "similarQuestions": [],
+      "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/"
     }
   ]
 }
