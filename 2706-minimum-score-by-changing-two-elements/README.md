@@ -6,9 +6,9 @@
 | Acceptance Rate | 50.2% |
 | Language | C++ |
 | Status | ✅ Accepted |
-| Runtime | 13 ms |
-| Memory | 37.8 MB |
-| Submission ID | 2199135036 |
+| Runtime | 0 ms |
+| Memory | 37.9 MB |
+| Submission ID | 2199135322 |
 | Solved On | 19 Nov 2026 |
 
 ---
@@ -106,7 +106,7 @@ No notes provided.
 
 | Language | Runtime | Memory | File |
 |----------|---------|--------|------|
-| C++ | 13 ms | 37.8 MB | [solution.cpp](./solution.cpp) |
+| C++ | 0 ms | 37.9 MB | [solution.cpp](./solution.cpp) |
 
 ---
 Generated using [LeetVault](https://github.com/vedant476/LeetVault).
