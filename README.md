@@ -2,10 +2,10 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-499-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-500-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-224-success)]()
 [![Medium](https://img.shields.io/badge/Medium-191-orange)]()
-[![Hard](https://img.shields.io/badge/Hard-67-red)]()
+[![Hard](https://img.shields.io/badge/Hard-68-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
 ---
@@ -14,10 +14,10 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 499 |
+| Problems Solved | 500 |
 | Easy | 224 |
 | Medium | 191 |
-| Hard | 67 |
+| Hard | 68 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
 | Last Sync | 19 Dec 2026 |
 
@@ -2153,7 +2153,7 @@
 
 ---
 
-## Uncategorized (21)
+## Uncategorized (22)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -2178,6 +2178,7 @@
 | 2820 | Return Length of Arguments Passed | 🟢 Easy | [View](./2820-return-length-of-arguments-passed/) |
 | 3067 | Modify Columns | 🟢 Easy | [View](./3067-modify-columns/) |
 | 3065 | Display the First Three Rows | 🟢 Easy | [View](./3065-display-the-first-three-rows/) |
+| 4503 | Sum of Subarray Extremum Ratios II | 🔴 Hard | [View](./4503-sum-of-subarray-extremum-ratios-ii/) |
 
 ---
 
@@ -2227,6 +2228,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
 | 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
 | 19 Dec 2026 | Number of Digit One | 🔴 Hard | C++ |
 | 19 Dec 2026 | Gray Code | 🟡 Medium | C++ |
@@ -2236,7 +2238,6 @@
 | 18 Dec 2026 | Longest Arithmetic Sequence After Changing At Most One Element | 🟡 Medium | C++ |
 | 16 Dec 2026 | Longest Non-Decreasing Subarray After Replacing at Most One Element | 🟡 Medium | C++ |
 | 16 Dec 2026 | Find All Groups of Farmland | 🟡 Medium | C++ |
-| 14 Dec 2026 | Count Fertile Pyramids in a Land | 🔴 Hard | C++ |
 
 ---
 
