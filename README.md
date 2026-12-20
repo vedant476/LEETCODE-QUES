@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-501-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-502-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-224-success)]()
-[![Medium](https://img.shields.io/badge/Medium-192-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-193-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-68-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,9 +14,9 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 501 |
+| Problems Solved | 502 |
 | Easy | 224 |
-| Medium | 192 |
+| Medium | 193 |
 | Hard | 68 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
 | Last Sync | 21 Dec 2026 |
@@ -300,7 +300,7 @@
 
 ---
 
-## Backtracking (8)
+## Backtracking (9)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -312,6 +312,7 @@
 | 0017 | Letter Combinations of a Phone Number | 🟡 Medium | [View](./0017-letter-combinations-of-a-phone-number/) |
 | 0078 | Subsets | 🟡 Medium | [View](./0078-subsets/) |
 | 0046 | Permutations | 🟡 Medium | [View](./0046-permutations/) |
+| 0077 | Combinations | 🟡 Medium | [View](./0077-combinations/) |
 
 ---
 
@@ -2231,6 +2232,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 21 Dec 2026 | Combinations | 🟡 Medium | C++ |
 | 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
 | 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
 | 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
@@ -2240,7 +2242,6 @@
 | 19 Dec 2026 | Check If String Is a Prefix of Array | 🟢 Easy | C++ |
 | 19 Dec 2026 | Minimum Cost to Divide Array Into Subarrays | 🔴 Hard | C++ |
 | 18 Dec 2026 | Longest Arithmetic Sequence After Changing At Most One Element | 🟡 Medium | C++ |
-| 16 Dec 2026 | Longest Non-Decreasing Subarray After Replacing at Most One Element | 🟡 Medium | C++ |
 
 ---
 

@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 501,
+    "total": 502,
     "easy": 224,
-    "medium": 192,
+    "medium": 193,
     "hard": 68,
     "languages": [
       "Bash",
@@ -27514,46 +27514,30 @@
       "url": "https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/"
     },
     {
-      "title": "Sum of Subarray Ranges",
-      "slug": "sum-of-subarray-ranges",
-      "qid": "2227",
-      "difficulty": "Medium",
-      "tags": [
-        {
-          "name": "Array",
-          "slug": "array"
-        },
-        {
-          "name": "Stack",
-          "slug": "stack"
-        },
-        {
-          "name": "Monotonic Stack",
-          "slug": "monotonic-stack"
-        }
-      ],
-      "files": [
-        {
-          "filename": "solution.cpp",
-          "language": "cpp",
-          "code": "class Solution {\npublic:\n    long long subArrayRanges(vector<int>& nums) {\n        int n = nums.size();\n        stack<int> highs, lows;\n        long long ans = 0;\n\n        for (int r = 0; r <= n; ++r) {\n            while (!highs.empty() && (r == n || nums[highs.top()] <= nums[r])) {\n                int i = highs.top();\n                highs.pop();\n                int left = highs.empty() ? -1 : highs.top();\n                ans += 1LL * nums[i] * (i - left) * (r - i);\n            }\n\n            while (!lows.empty() && (r == n || nums[lows.top()] >= nums[r])) {\n                int i = lows.top();\n                lows.pop();\n                int left = lows.empty() ? -1 : lows.top();\n                ans -= 1LL * nums[i] * (i - left) * (r - i);\n            }\n\n            if (r < n) {\n                highs.push(r);\n                lows.push(r);\n            }\n        }\n        return ans;\n    }\n};",
-          "runtime": "0 ms",
-          "memory": "14.1 MB",
-          "status": "Accepted",
-          "timestamp": 1797797143,
-          "id": 2221431180
-        }
-      ],
-      "questionId": "2227",
-      "paidOnly": false,
-      "likes": 3113,
-      "dislikes": 148,
       "acceptanceRate": "61.9%",
       "content": "<p>You are given an integer array <code>nums</code>. The <strong>range</strong> of a subarray of <code>nums</code> is the difference between the largest and smallest element in the subarray.</p>\n\n<p>Return <em>the <strong>sum of all</strong> subarray ranges of </em><code>nums</code><em>.</em></p>\n\n<p>A subarray is a contiguous <strong>non-empty</strong> sequence of elements within an array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,2,3]\n<strong>Output:</strong> 4\n<strong>Explanation:</strong> The 6 subarrays of nums are the following:\n[1], range = largest - smallest = 1 - 1 = 0 \n[2], range = 2 - 2 = 0\n[3], range = 3 - 3 = 0\n[1,2], range = 2 - 1 = 1\n[2,3], range = 3 - 2 = 1\n[1,2,3], range = 3 - 1 = 2\nSo the sum of all ranges is 0 + 0 + 0 + 1 + 1 + 2 = 4.</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [1,3,3]\n<strong>Output:</strong> 4\n<strong>Explanation:</strong> The 6 subarrays of nums are the following:\n[1], range = largest - smallest = 1 - 1 = 0\n[3], range = 3 - 3 = 0\n[3], range = 3 - 3 = 0\n[1,3], range = 3 - 1 = 2\n[3,3], range = 3 - 3 = 0\n[1,3,3], range = 3 - 1 = 2\nSo the sum of all ranges is 0 + 0 + 0 + 2 + 0 + 2 = 4.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> nums = [4,-2,-3,4,1]\n<strong>Output:</strong> 59\n<strong>Explanation:</strong> The sum of all subarray ranges of nums is 59.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= nums.length &lt;= 1000</code></li>\n\t<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>\n</ul>\n\n<p>&nbsp;</p>\n<p><strong>Follow-up:</strong> Could you find a solution with <code>O(n)</code> time complexity?</p>\n",
+      "difficulty": "Medium",
+      "dislikes": 148,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    long long subArrayRanges(vector<int>& nums) {\n        int n = nums.size();\n        stack<int> highs, lows;\n        long long ans = 0;\n\n        for (int r = 0; r <= n; ++r) {\n            while (!highs.empty() && (r == n || nums[highs.top()] <= nums[r])) {\n                int i = highs.top();\n                highs.pop();\n                int left = highs.empty() ? -1 : highs.top();\n                ans += 1LL * nums[i] * (i - left) * (r - i);\n            }\n\n            while (!lows.empty() && (r == n || nums[lows.top()] >= nums[r])) {\n                int i = lows.top();\n                lows.pop();\n                int left = lows.empty() ? -1 : lows.top();\n                ans -= 1LL * nums[i] * (i - left) * (r - i);\n            }\n\n            if (r < n) {\n                highs.push(r);\n                lows.push(r);\n            }\n        }\n        return ans;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2221431180,
+          "language": "cpp",
+          "memory": "14.1 MB",
+          "runtime": "0 ms",
+          "status": "Accepted",
+          "timestamp": 1797797143
+        }
+      ],
       "hints": [
         "Can you get the max/min of a certain subarray by using the max/min of a smaller subarray within it?",
         "Notice that the max of the subarray from index i to j is equal to max of (max of the subarray from index i to j-1) and nums[j]."
       ],
+      "likes": 3113,
+      "paidOnly": false,
+      "qid": "2227",
+      "questionId": "2227",
       "similarQuestions": [
         {
           "difficulty": "Easy",
@@ -27581,7 +27565,67 @@
           "titleSlug": "sum-of-total-strength-of-wizards"
         }
       ],
+      "slug": "sum-of-subarray-ranges",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Stack",
+          "slug": "stack"
+        },
+        {
+          "name": "Monotonic Stack",
+          "slug": "monotonic-stack"
+        }
+      ],
+      "title": "Sum of Subarray Ranges",
       "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
+    },
+    {
+      "title": "Combinations",
+      "slug": "combinations",
+      "qid": "77",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Backtracking",
+          "slug": "backtracking"
+        }
+      ],
+      "files": [
+        {
+          "filename": "solution.cpp",
+          "language": "cpp",
+          "code": "class Solution {\npublic:\n    vector<vector<int>> combine(int n, int k) {\n        vector<vector<int>>ans;\n        for(int i=0;i<(1<<n) ;i++){\n            vector<int>v;\n            int f = __builtin_popcountll(i);\n            if(f!=k)continue;\n            for(int j=0;j<n;j++){\n                if((1<<j) & i){\n                    v.push_back(j+1);\n                }\n            }\n            ans.push_back(v);\n        }\n        return ans;\n    }\n};",
+          "runtime": "254 ms",
+          "memory": "119.5 MB",
+          "status": "Accepted",
+          "timestamp": 1797798118,
+          "id": 2221435612
+        }
+      ],
+      "questionId": "77",
+      "paidOnly": false,
+      "likes": 9036,
+      "dislikes": 256,
+      "acceptanceRate": "75.1%",
+      "content": "<p>Given two integers <code>n</code> and <code>k</code>, return <em>all possible combinations of</em> <code>k</code> <em>numbers chosen from the range</em> <code>[1, n]</code>.</p>\n\n<p>You may return the answer in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 4, k = 2\n<strong>Output:</strong> [[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]\n<strong>Explanation:</strong> There are 4 choose 2 = 6 total combinations.\nNote that combinations are unordered, i.e., [1,2] and [2,1] are considered to be the same combination.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 1, k = 1\n<strong>Output:</strong> [[1]]\n<strong>Explanation:</strong> There is 1 choose 1 = 1 total combination.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 20</code></li>\n\t<li><code>1 &lt;= k &lt;= n</code></li>\n</ul>\n",
+      "hints": [],
+      "similarQuestions": [
+        {
+          "difficulty": "Medium",
+          "title": "Combination Sum",
+          "titleSlug": "combination-sum"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Permutations",
+          "titleSlug": "permutations"
+        }
+      ],
+      "url": "https://leetcode.com/problems/combinations/"
     }
   ]
 }
