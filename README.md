@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-500-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-501-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-224-success)]()
-[![Medium](https://img.shields.io/badge/Medium-191-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-192-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-68-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 500 |
+| Problems Solved | 501 |
 | Easy | 224 |
-| Medium | 191 |
+| Medium | 192 |
 | Hard | 68 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 19 Dec 2026 |
+| Last Sync | 21 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (267)
+## Array (268)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -296,6 +296,7 @@
 | 1626 | Can Make Arithmetic Progression From Sequence | 🟢 Easy | [View](./1626-can-make-arithmetic-progression-from-sequence/) |
 | 0004 | Median of Two Sorted Arrays | 🔴 Hard | [View](./0004-median-of-two-sorted-arrays/) |
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
+| 2227 | Sum of Subarray Ranges | 🟡 Medium | [View](./2227-sum-of-subarray-ranges/) |
 
 ---
 
@@ -1422,7 +1423,7 @@
 
 ---
 
-## Monotonic Stack (4)
+## Monotonic Stack (5)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1430,6 +1431,7 @@
 | 1159 | Smallest Subsequence of Distinct Characters | 🟡 Medium | [View](./1159-smallest-subsequence-of-distinct-characters/) |
 | 0316 | Remove Duplicate Letters | 🟡 Medium | [View](./0316-remove-duplicate-letters/) |
 | 0042 | Trapping Rain Water | 🔴 Hard | [View](./0042-trapping-rain-water/) |
+| 2227 | Sum of Subarray Ranges | 🟡 Medium | [View](./2227-sum-of-subarray-ranges/) |
 
 ---
 
@@ -1884,7 +1886,7 @@
 
 ---
 
-## Stack (22)
+## Stack (23)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1910,6 +1912,7 @@
 | 0094 | Binary Tree Inorder Traversal | 🟢 Easy | [View](./0094-binary-tree-inorder-traversal/) |
 | 0234 | Palindrome Linked List | 🟢 Easy | [View](./0234-palindrome-linked-list/) |
 | 0042 | Trapping Rain Water | 🔴 Hard | [View](./0042-trapping-rain-water/) |
+| 2227 | Sum of Subarray Ranges | 🟡 Medium | [View](./2227-sum-of-subarray-ranges/) |
 
 ---
 
@@ -2228,6 +2231,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
 | 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
 | 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
 | 19 Dec 2026 | Number of Digit One | 🔴 Hard | C++ |
@@ -2237,7 +2241,6 @@
 | 19 Dec 2026 | Minimum Cost to Divide Array Into Subarrays | 🔴 Hard | C++ |
 | 18 Dec 2026 | Longest Arithmetic Sequence After Changing At Most One Element | 🟡 Medium | C++ |
 | 16 Dec 2026 | Longest Non-Decreasing Subarray After Replacing at Most One Element | 🟡 Medium | C++ |
-| 16 Dec 2026 | Find All Groups of Farmland | 🟡 Medium | C++ |
 
 ---
 
