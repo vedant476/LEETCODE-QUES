@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total": 502,
+    "total": 503,
     "easy": 224,
     "medium": 193,
-    "hard": 68,
+    "hard": 69,
     "languages": [
       "Bash",
       "C",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "21 Dec 2026"
+    "lastSync": "22 Dec 2026"
   },
   "problems": [
     {
@@ -27584,35 +27584,27 @@
       "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
     },
     {
-      "title": "Combinations",
-      "slug": "combinations",
-      "qid": "77",
-      "difficulty": "Medium",
-      "tags": [
-        {
-          "name": "Backtracking",
-          "slug": "backtracking"
-        }
-      ],
-      "files": [
-        {
-          "filename": "solution.cpp",
-          "language": "cpp",
-          "code": "class Solution {\npublic:\n    vector<vector<int>> combine(int n, int k) {\n        vector<vector<int>>ans;\n        for(int i=0;i<(1<<n) ;i++){\n            vector<int>v;\n            int f = __builtin_popcountll(i);\n            if(f!=k)continue;\n            for(int j=0;j<n;j++){\n                if((1<<j) & i){\n                    v.push_back(j+1);\n                }\n            }\n            ans.push_back(v);\n        }\n        return ans;\n    }\n};",
-          "runtime": "254 ms",
-          "memory": "119.5 MB",
-          "status": "Accepted",
-          "timestamp": 1797798118,
-          "id": 2221435612
-        }
-      ],
-      "questionId": "77",
-      "paidOnly": false,
-      "likes": 9036,
-      "dislikes": 256,
       "acceptanceRate": "75.1%",
       "content": "<p>Given two integers <code>n</code> and <code>k</code>, return <em>all possible combinations of</em> <code>k</code> <em>numbers chosen from the range</em> <code>[1, n]</code>.</p>\n\n<p>You may return the answer in <strong>any order</strong>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 4, k = 2\n<strong>Output:</strong> [[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]\n<strong>Explanation:</strong> There are 4 choose 2 = 6 total combinations.\nNote that combinations are unordered, i.e., [1,2] and [2,1] are considered to be the same combination.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> n = 1, k = 1\n<strong>Output:</strong> [[1]]\n<strong>Explanation:</strong> There is 1 choose 1 = 1 total combination.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 20</code></li>\n\t<li><code>1 &lt;= k &lt;= n</code></li>\n</ul>\n",
+      "difficulty": "Medium",
+      "dislikes": 256,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    vector<vector<int>> combine(int n, int k) {\n        vector<vector<int>>ans;\n        for(int i=0;i<(1<<n) ;i++){\n            vector<int>v;\n            int f = __builtin_popcountll(i);\n            if(f!=k)continue;\n            for(int j=0;j<n;j++){\n                if((1<<j) & i){\n                    v.push_back(j+1);\n                }\n            }\n            ans.push_back(v);\n        }\n        return ans;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2221435612,
+          "language": "cpp",
+          "memory": "119.5 MB",
+          "runtime": "254 ms",
+          "status": "Accepted",
+          "timestamp": 1797798118
+        }
+      ],
       "hints": [],
+      "likes": 9036,
+      "paidOnly": false,
+      "qid": "77",
+      "questionId": "77",
       "similarQuestions": [
         {
           "difficulty": "Medium",
@@ -27625,7 +27617,68 @@
           "titleSlug": "permutations"
         }
       ],
+      "slug": "combinations",
+      "tags": [
+        {
+          "name": "Backtracking",
+          "slug": "backtracking"
+        }
+      ],
+      "title": "Combinations",
       "url": "https://leetcode.com/problems/combinations/"
+    },
+    {
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "qid": "2184",
+      "difficulty": "Hard",
+      "tags": [
+        {
+          "name": "String",
+          "slug": "string"
+        },
+        {
+          "name": "Dynamic Programming",
+          "slug": "dynamic-programming"
+        }
+      ],
+      "files": [
+        {
+          "filename": "solution.cpp",
+          "language": "cpp",
+          "code": "class Solution {\npublic:\n    bool possiblyEquals(string s1, string s2) {\n        int n = s1.size(), m = s2.size();\n        bool seen[41][41][2001] = {};\n\n        function<bool(int, int, int)> dfs = [&](int i, int j, int d) {\n            if (i == n && j == m)\n                return d == 0;\n\n            if (seen[i][j][d + 1000])\n                return false;\n\n            seen[i][j][d + 1000] = true;\n\n            if (d <= 0 && i < n && isdigit(s1[i])) {\n                int v = 0;\n\n                for (int k = i; k < n && isdigit(s1[k]); k++) {\n                    v = v * 10 + s1[k] - '0';\n\n                    if (dfs(k + 1, j, d + v))\n                        return true;\n                }\n\n                return false;\n            }\n\n            if (d >= 0 && j < m && isdigit(s2[j])) {\n                int v = 0;\n\n                for (int k = j; k < m && isdigit(s2[k]); k++) {\n                    v = v * 10 + s2[k] - '0';\n\n                    if (dfs(i, k + 1, d - v))\n                        return true;\n                }\n\n                return false;\n            }\n\n            if (d > 0)\n                return j < m && dfs(i, j + 1, d - 1);\n\n            if (d < 0)\n                return i < n && dfs(i + 1, j, d + 1);\n\n            return i < n && j < m &&\n                   s1[i] == s2[j] && dfs(i + 1, j + 1, 0);\n        };\n\n        return dfs(0, 0, 0);\n    }\n};",
+          "runtime": "68 ms",
+          "memory": "12.9 MB",
+          "status": "Accepted",
+          "timestamp": 1797884861,
+          "id": 2222139180
+        }
+      ],
+      "questionId": "2184",
+      "paidOnly": false,
+      "likes": 328,
+      "dislikes": 165,
+      "acceptanceRate": "43.5%",
+      "content": "<p>An original string, consisting of lowercase English letters, can be encoded by the following steps:</p>\n\n<ul>\n\t<li>Arbitrarily <strong>split</strong> it into a <strong>sequence</strong> of some number of <strong>non-empty</strong> substrings.</li>\n\t<li>Arbitrarily choose some elements (possibly none) of the sequence, and <strong>replace</strong> each with <strong>its length</strong> (as a numeric string).</li>\n\t<li><strong>Concatenate</strong> the sequence as the encoded string.</li>\n</ul>\n\n<p>For example, <strong>one way</strong> to encode an original string <code>&quot;abcdefghijklmnop&quot;</code> might be:</p>\n\n<ul>\n\t<li>Split it as a sequence: <code>[&quot;ab&quot;, &quot;cdefghijklmn&quot;, &quot;o&quot;, &quot;p&quot;]</code>.</li>\n\t<li>Choose the second and third elements to be replaced by their lengths, respectively. The sequence becomes <code>[&quot;ab&quot;, &quot;12&quot;, &quot;1&quot;, &quot;p&quot;]</code>.</li>\n\t<li>Concatenate the elements of the sequence to get the encoded string: <code>&quot;ab121p&quot;</code>.</li>\n</ul>\n\n<p>Given two encoded strings <code>s1</code> and <code>s2</code>, consisting of lowercase English letters and digits <code>1-9</code> (inclusive), return <code>true</code><em> if there exists an original string that could be encoded as <strong>both</strong> </em><code>s1</code><em> and </em><code>s2</code><em>. Otherwise, return </em><code>false</code>.</p>\n\n<p><strong>Note</strong>: The test cases are generated such that the number of consecutive digits in <code>s1</code> and <code>s2</code> does not exceed <code>3</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s1 = &quot;internationalization&quot;, s2 = &quot;i18n&quot;\n<strong>Output:</strong> true\n<strong>Explanation:</strong> It is possible that &quot;internationalization&quot; was the original string.\n- &quot;internationalization&quot; \n  -&gt; Split:       [&quot;internationalization&quot;]\n  -&gt; Do not replace any element\n  -&gt; Concatenate:  &quot;internationalization&quot;, which is s1.\n- &quot;internationalization&quot;\n  -&gt; Split:       [&quot;i&quot;, &quot;nternationalizatio&quot;, &quot;n&quot;]\n  -&gt; Replace:     [&quot;i&quot;, &quot;18&quot;,                 &quot;n&quot;]\n  -&gt; Concatenate:  &quot;i18n&quot;, which is s2\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s1 = &quot;l123e&quot;, s2 = &quot;44&quot;\n<strong>Output:</strong> true\n<strong>Explanation:</strong> It is possible that &quot;leetcode&quot; was the original string.\n- &quot;leetcode&quot; \n  -&gt; Split:      [&quot;l&quot;, &quot;e&quot;, &quot;et&quot;, &quot;cod&quot;, &quot;e&quot;]\n  -&gt; Replace:    [&quot;l&quot;, &quot;1&quot;, &quot;2&quot;,  &quot;3&quot;,   &quot;e&quot;]\n  -&gt; Concatenate: &quot;l123e&quot;, which is s1.\n- &quot;leetcode&quot; \n  -&gt; Split:      [&quot;leet&quot;, &quot;code&quot;]\n  -&gt; Replace:    [&quot;4&quot;,    &quot;4&quot;]\n  -&gt; Concatenate: &quot;44&quot;, which is s2.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> s1 = &quot;a5b&quot;, s2 = &quot;c5b&quot;\n<strong>Output:</strong> false\n<strong>Explanation:</strong> It is impossible.\n- The original string encoded as s1 must start with the letter &#39;a&#39;.\n- The original string encoded as s2 must start with the letter &#39;c&#39;.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s1.length, s2.length &lt;= 40</code></li>\n\t<li><code>s1</code> and <code>s2</code> consist of digits <code>1-9</code> (inclusive), and lowercase English letters only.</li>\n\t<li>The number of consecutive digits in <code>s1</code> and <code>s2</code> does not exceed <code>3</code>.</li>\n</ul>\n",
+      "hints": [
+        "For s1 and s2, divide each into a sequence of single alphabet strings and digital strings. The problem now becomes comparing if two sequences are equal.",
+        "A single alphabet string has no variation, but a digital string has variations. For example: \"124\" can be interpreted as 1+2+4, 12+4, 1+24, and 124 wildcard characters.",
+        "There are four kinds of comparisons: a single alphabet vs another; a single alphabet vs a number, a number vs a single alphabet, and a number vs another number. In the case of a number vs another (a single alphabet or a number), can you decrease the number by the min length of both?",
+        "There is a recurrence relation in the search which ends when either a single alphabet != another, or one sequence ran out, or both sequences ran out."
+      ],
+      "similarQuestions": [
+        {
+          "difficulty": "Easy",
+          "title": "Valid Word Abbreviation",
+          "titleSlug": "valid-word-abbreviation"
+        },
+        {
+          "difficulty": "Easy",
+          "title": "Check If Two String Arrays are Equivalent",
+          "titleSlug": "check-if-two-string-arrays-are-equivalent"
+        }
+      ],
+      "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/"
     }
   ]
 }

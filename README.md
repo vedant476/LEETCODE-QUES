@@ -2,10 +2,10 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-502-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-503-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-224-success)]()
 [![Medium](https://img.shields.io/badge/Medium-193-orange)]()
-[![Hard](https://img.shields.io/badge/Hard-68-red)]()
+[![Hard](https://img.shields.io/badge/Hard-69-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
 ---
@@ -14,12 +14,12 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 502 |
+| Problems Solved | 503 |
 | Easy | 224 |
 | Medium | 193 |
-| Hard | 68 |
+| Hard | 69 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 21 Dec 2026 |
+| Last Sync | 22 Dec 2026 |
 
 ---
 
@@ -701,7 +701,7 @@
 
 ---
 
-## Dynamic Programming (55)
+## Dynamic Programming (56)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -760,6 +760,7 @@
 | 1086 | Divisor Game | 🟢 Easy | [View](./1086-divisor-game/) |
 | 1362 | Airplane Seat Assignment Probability | 🟡 Medium | [View](./1362-airplane-seat-assignment-probability/) |
 | 1013 | Fibonacci Number | 🟢 Easy | [View](./1013-fibonacci-number/) |
+| 2184 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [View](./2184-check-if-an-original-string-exists-given-two-encoded-strings/) |
 
 ---
 
@@ -1917,7 +1918,7 @@
 
 ---
 
-## String (112)
+## String (113)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -2033,6 +2034,7 @@
 | 0058 | Length of Last Word | 🟢 Easy | [View](./0058-length-of-last-word/) |
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0344 | Reverse String | 🟢 Easy | [View](./0344-reverse-string/) |
+| 2184 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [View](./2184-check-if-an-original-string-exists-given-two-encoded-strings/) |
 
 ---
 
@@ -2232,6 +2234,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 22 Dec 2026 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | C++ |
 | 21 Dec 2026 | Combinations | 🟡 Medium | C++ |
 | 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
 | 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
@@ -2241,7 +2244,6 @@
 | 19 Dec 2026 | Simple Bank System | 🟡 Medium | C++ |
 | 19 Dec 2026 | Check If String Is a Prefix of Array | 🟢 Easy | C++ |
 | 19 Dec 2026 | Minimum Cost to Divide Array Into Subarrays | 🔴 Hard | C++ |
-| 18 Dec 2026 | Longest Arithmetic Sequence After Changing At Most One Element | 🟡 Medium | C++ |
 
 ---
 
