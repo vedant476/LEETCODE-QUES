@@ -2,8 +2,8 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-503-blue)]()
-[![Easy](https://img.shields.io/badge/Easy-224-success)]()
+[![Problems](https://img.shields.io/badge/Problems-504-blue)]()
+[![Easy](https://img.shields.io/badge/Easy-225-success)]()
 [![Medium](https://img.shields.io/badge/Medium-193-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-69-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
@@ -14,8 +14,8 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 503 |
-| Easy | 224 |
+| Problems Solved | 504 |
+| Easy | 225 |
 | Medium | 193 |
 | Hard | 69 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
@@ -563,7 +563,7 @@
 
 ---
 
-## Counting (33)
+## Counting (34)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -600,6 +600,7 @@
 | 1848 | Sum of Unique Elements | 🟢 Easy | [View](./1848-sum-of-unique-elements/) |
 | 1500 | Count Largest Group | 🟢 Easy | [View](./1500-count-largest-group/) |
 | 1510 | Find Lucky Integer in an Array | 🟢 Easy | [View](./1510-find-lucky-integer-in-an-array/) |
+| 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 
 ---
 
@@ -917,7 +918,7 @@
 
 ---
 
-## Greedy (45)
+## Greedy (46)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -966,6 +967,7 @@
 | 0011 | Container With Most Water | 🟡 Medium | [View](./0011-container-with-most-water/) |
 | 0561 | Array Partition | 🟢 Easy | [View](./0561-array-partition/) |
 | 0605 | Can Place Flowers | 🟢 Easy | [View](./0605-can-place-flowers/) |
+| 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 
 ---
 
@@ -977,7 +979,7 @@
 
 ---
 
-## Hash Table (101)
+## Hash Table (102)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1082,6 +1084,7 @@
 | 0268 | Missing Number | 🟢 Easy | [View](./0268-missing-number/) |
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
+| 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 
 ---
 
@@ -1792,7 +1795,7 @@
 
 ---
 
-## Sorting (81)
+## Sorting (82)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1877,6 +1880,7 @@
 | 0075 | Sort Colors | 🟡 Medium | [View](./0075-sort-colors/) |
 | 0268 | Missing Number | 🟢 Easy | [View](./0268-missing-number/) |
 | 1626 | Can Make Arithmetic Progression From Sequence | 🟢 Easy | [View](./1626-can-make-arithmetic-progression-from-sequence/) |
+| 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 
 ---
 
@@ -1918,7 +1922,7 @@
 
 ---
 
-## String (113)
+## String (114)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -2035,6 +2039,7 @@
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0344 | Reverse String | 🟢 Easy | [View](./0344-reverse-string/) |
 | 2184 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [View](./2184-check-if-an-original-string-exists-given-two-encoded-strings/) |
+| 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 
 ---
 
@@ -2234,6 +2239,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 22 Dec 2026 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | C++ |
 | 22 Dec 2026 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | C++ |
 | 21 Dec 2026 | Combinations | 🟡 Medium | C++ |
 | 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
@@ -2243,7 +2249,6 @@
 | 19 Dec 2026 | Gray Code | 🟡 Medium | C++ |
 | 19 Dec 2026 | Simple Bank System | 🟡 Medium | C++ |
 | 19 Dec 2026 | Check If String Is a Prefix of Array | 🟢 Easy | C++ |
-| 19 Dec 2026 | Minimum Cost to Divide Array Into Subarrays | 🔴 Hard | C++ |
 
 ---
 
