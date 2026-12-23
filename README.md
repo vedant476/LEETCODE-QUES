@@ -2,10 +2,10 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-504-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-505-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-225-success)]()
 [![Medium](https://img.shields.io/badge/Medium-193-orange)]()
-[![Hard](https://img.shields.io/badge/Hard-69-red)]()
+[![Hard](https://img.shields.io/badge/Hard-70-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
 ---
@@ -14,12 +14,12 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 504 |
+| Problems Solved | 505 |
 | Easy | 225 |
 | Medium | 193 |
-| Hard | 69 |
+| Hard | 70 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 22 Dec 2026 |
+| Last Sync | 24 Dec 2026 |
 
 ---
 
@@ -702,7 +702,7 @@
 
 ---
 
-## Dynamic Programming (56)
+## Dynamic Programming (57)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -762,6 +762,7 @@
 | 1362 | Airplane Seat Assignment Probability | 🟡 Medium | [View](./1362-airplane-seat-assignment-probability/) |
 | 1013 | Fibonacci Number | 🟢 Easy | [View](./1013-fibonacci-number/) |
 | 2184 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [View](./2184-check-if-an-original-string-exists-given-two-encoded-strings/) |
+| 2340 | Total Appeal of A String | 🔴 Hard | [View](./2340-total-appeal-of-a-string/) |
 
 ---
 
@@ -979,7 +980,7 @@
 
 ---
 
-## Hash Table (102)
+## Hash Table (103)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1085,6 +1086,7 @@
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
 | 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
+| 2340 | Total Appeal of A String | 🔴 Hard | [View](./2340-total-appeal-of-a-string/) |
 
 ---
 
@@ -1922,7 +1924,7 @@
 
 ---
 
-## String (114)
+## String (115)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -2040,6 +2042,7 @@
 | 0344 | Reverse String | 🟢 Easy | [View](./0344-reverse-string/) |
 | 2184 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [View](./2184-check-if-an-original-string-exists-given-two-encoded-strings/) |
 | 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
+| 2340 | Total Appeal of A String | 🔴 Hard | [View](./2340-total-appeal-of-a-string/) |
 
 ---
 
@@ -2239,6 +2242,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 24 Dec 2026 | Total Appeal of A String | 🔴 Hard | C++ |
 | 22 Dec 2026 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | C++ |
 | 22 Dec 2026 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | C++ |
 | 21 Dec 2026 | Combinations | 🟡 Medium | C++ |
@@ -2248,7 +2252,6 @@
 | 19 Dec 2026 | Number of Digit One | 🔴 Hard | C++ |
 | 19 Dec 2026 | Gray Code | 🟡 Medium | C++ |
 | 19 Dec 2026 | Simple Bank System | 🟡 Medium | C++ |
-| 19 Dec 2026 | Check If String Is a Prefix of Array | 🟢 Easy | C++ |
 
 ---
 

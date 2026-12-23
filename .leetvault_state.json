@@ -1,9 +1,9 @@
 {
   "stats": {
-    "total": 504,
+    "total": 505,
     "easy": 225,
     "medium": 193,
-    "hard": 69,
+    "hard": 70,
     "languages": [
       "Bash",
       "C",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "22 Dec 2026"
+    "lastSync": "24 Dec 2026"
   },
   "problems": [
     {
@@ -27681,10 +27681,34 @@
       "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/"
     },
     {
-      "title": "Minimum Deletions for At Most K Distinct Characters",
-      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
-      "qid": "3871",
+      "acceptanceRate": "73.3%",
+      "content": "<p>You are given a string <code>s</code> consisting of lowercase English letters, and an integer <code>k</code>.</p>\n\n<p>Your task is to delete some (possibly none) of the characters in the string so that the number of <strong>distinct</strong> characters in the resulting string is <strong>at most</strong> <code>k</code>.</p>\n\n<p>Return the <strong>minimum</strong> number of deletions required to achieve this.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;abc&quot;, k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>s</code> has three distinct characters: <code>&#39;a&#39;</code>, <code>&#39;b&#39;</code> and <code>&#39;c&#39;</code>, each with a frequency of 1.</li>\n\t<li>Since we can have at most <code>k = 2</code> distinct characters, remove all occurrences of any one character from the string.</li>\n\t<li>For example, removing all occurrences of <code>&#39;c&#39;</code> results in at most <code>k</code> distinct characters. Thus, the answer is 1.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;aabb&quot;, k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>s</code> has two distinct characters (<code>&#39;a&#39;</code> and <code>&#39;b&#39;</code>) with frequencies of 2 and 2, respectively.</li>\n\t<li>Since we can have at most <code>k = 2</code> distinct characters, no deletions are required. Thus, the answer is 0.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;yyyzz&quot;, k = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>s</code> has two distinct characters (<code>&#39;y&#39;</code> and <code>&#39;z&#39;</code>) with frequencies of 3 and 2, respectively.</li>\n\t<li>Since we can have at most <code>k = 1</code> distinct character, remove all occurrences of any one character from the string.</li>\n\t<li>Removing all <code>&#39;z&#39;</code> results in at most <code>k</code> distinct characters. Thus, the answer is 2.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 16</code></li>\n\t<li><code>1 &lt;= k &lt;= 16</code></li>\n\t<li><code>s</code> consists only of lowercase English letters.</li>\n</ul>\n\n<p> </p>\n",
       "difficulty": "Easy",
+      "dislikes": 6,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    int minDeletion(string s, int k) {\n        array<int, 26> counts{};\n        for (char c : s)\n            counts[c - 'a']++;\n        \n        ranges::sort(counts, greater());\n        return accumulate(counts.begin() + k, counts.end(), 0);\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2222815670,
+          "language": "cpp",
+          "memory": "9.2 MB",
+          "runtime": "0 ms",
+          "status": "Accepted",
+          "timestamp": 1797962547
+        }
+      ],
+      "hints": [
+        "Compute the frequency of each character in <code>s</code> and collect these into a list <code>counts</code>.",
+        "Sort <code>counts</code> in ascending order.",
+        "Let <code>d</code> = (number of distinct characters) – <code>k</code>. If <code>d <= 0</code>, return 0.",
+        "Otherwise, the minimum deletions is the sum of the first <code>d</code> entries in <code>counts</code> (removing the <code>d</code> least-frequent characters)."
+      ],
+      "likes": 102,
+      "paidOnly": false,
+      "qid": "3871",
+      "questionId": "3871",
+      "similarQuestions": [],
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
       "tags": [
         {
           "name": "Hash Table",
@@ -27707,32 +27731,75 @@
           "slug": "counting"
         }
       ],
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/"
+    },
+    {
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "qid": "2340",
+      "difficulty": "Hard",
+      "tags": [
+        {
+          "name": "Hash Table",
+          "slug": "hash-table"
+        },
+        {
+          "name": "String",
+          "slug": "string"
+        },
+        {
+          "name": "Dynamic Programming",
+          "slug": "dynamic-programming"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    int minDeletion(string s, int k) {\n        array<int, 26> counts{};\n        for (char c : s)\n            counts[c - 'a']++;\n        \n        ranges::sort(counts, greater());\n        return accumulate(counts.begin() + k, counts.end(), 0);\n    }\n};",
-          "runtime": "0 ms",
-          "memory": "9.2 MB",
+          "code": "class Solution {\npublic:\n    long long appealSum(string s) {\n        int last[26] = {};\n        long long cur = 0;\n        long long ans = 0;\n        for (int i = 0; i < s.size(); i++) {\n            int c = s[i] - 'a';\n            cur += i + 1 - last[c];\n            ans += cur;\n            last[c] = i + 1;\n        }\n        return ans;\n    }\n};",
+          "runtime": "3 ms",
+          "memory": "14 MB",
           "status": "Accepted",
-          "timestamp": 1797962547,
-          "id": 2222815670
+          "timestamp": 1798053879,
+          "id": 2223557510
         }
       ],
-      "questionId": "3871",
+      "questionId": "2340",
       "paidOnly": false,
-      "likes": 102,
-      "dislikes": 6,
-      "acceptanceRate": "73.3%",
-      "content": "<p>You are given a string <code>s</code> consisting of lowercase English letters, and an integer <code>k</code>.</p>\n\n<p>Your task is to delete some (possibly none) of the characters in the string so that the number of <strong>distinct</strong> characters in the resulting string is <strong>at most</strong> <code>k</code>.</p>\n\n<p>Return the <strong>minimum</strong> number of deletions required to achieve this.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;abc&quot;, k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>s</code> has three distinct characters: <code>&#39;a&#39;</code>, <code>&#39;b&#39;</code> and <code>&#39;c&#39;</code>, each with a frequency of 1.</li>\n\t<li>Since we can have at most <code>k = 2</code> distinct characters, remove all occurrences of any one character from the string.</li>\n\t<li>For example, removing all occurrences of <code>&#39;c&#39;</code> results in at most <code>k</code> distinct characters. Thus, the answer is 1.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;aabb&quot;, k = 2</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">0</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>s</code> has two distinct characters (<code>&#39;a&#39;</code> and <code>&#39;b&#39;</code>) with frequencies of 2 and 2, respectively.</li>\n\t<li>Since we can have at most <code>k = 2</code> distinct characters, no deletions are required. Thus, the answer is 0.</li>\n</ul>\n</div>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">s = &quot;yyyzz&quot;, k = 1</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li><code>s</code> has two distinct characters (<code>&#39;y&#39;</code> and <code>&#39;z&#39;</code>) with frequencies of 3 and 2, respectively.</li>\n\t<li>Since we can have at most <code>k = 1</code> distinct character, remove all occurrences of any one character from the string.</li>\n\t<li>Removing all <code>&#39;z&#39;</code> results in at most <code>k</code> distinct characters. Thus, the answer is 2.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 16</code></li>\n\t<li><code>1 &lt;= k &lt;= 16</code></li>\n\t<li><code>s</code> consists only of lowercase English letters.</li>\n</ul>\n\n<p> </p>\n",
+      "likes": 1238,
+      "dislikes": 35,
+      "acceptanceRate": "56.7%",
+      "content": "<p>The <b>appeal</b> of a string is the number of <strong>distinct</strong> characters found in the string.</p>\n\n<ul>\n\t<li>For example, the appeal of <code>&quot;abbca&quot;</code> is <code>3</code> because it has <code>3</code> distinct characters: <code>&#39;a&#39;</code>, <code>&#39;b&#39;</code>, and <code>&#39;c&#39;</code>.</li>\n</ul>\n\n<p>Given a string <code>s</code>, return <em>the <strong>total appeal of all of its <strong>substrings</strong>.</strong></em></p>\n\n<p>A <strong>substring</strong> is a contiguous sequence of characters within a string.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;abbca&quot;\n<strong>Output:</strong> 28\n<strong>Explanation:</strong> The following are the substrings of &quot;abbca&quot;:\n- Substrings of length 1: &quot;a&quot;, &quot;b&quot;, &quot;b&quot;, &quot;c&quot;, &quot;a&quot; have an appeal of 1, 1, 1, 1, and 1 respectively. The sum is 5.\n- Substrings of length 2: &quot;ab&quot;, &quot;bb&quot;, &quot;bc&quot;, &quot;ca&quot; have an appeal of 2, 1, 2, and 2 respectively. The sum is 7.\n- Substrings of length 3: &quot;abb&quot;, &quot;bbc&quot;, &quot;bca&quot; have an appeal of 2, 2, and 3 respectively. The sum is 7.\n- Substrings of length 4: &quot;abbc&quot;, &quot;bbca&quot; have an appeal of 3 and 3 respectively. The sum is 6.\n- Substrings of length 5: &quot;abbca&quot; has an appeal of 3. The sum is 3.\nThe total sum is 5 + 7 + 7 + 6 + 3 = 28.\n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> s = &quot;code&quot;\n<strong>Output:</strong> 20\n<strong>Explanation:</strong> The following are the substrings of &quot;code&quot;:\n- Substrings of length 1: &quot;c&quot;, &quot;o&quot;, &quot;d&quot;, &quot;e&quot; have an appeal of 1, 1, 1, and 1 respectively. The sum is 4.\n- Substrings of length 2: &quot;co&quot;, &quot;od&quot;, &quot;de&quot; have an appeal of 2, 2, and 2 respectively. The sum is 6.\n- Substrings of length 3: &quot;cod&quot;, &quot;ode&quot; have an appeal of 3 and 3 respectively. The sum is 6.\n- Substrings of length 4: &quot;code&quot; has an appeal of 4. The sum is 4.\nThe total sum is 4 + 6 + 6 + 4 = 20.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>s</code> consists of lowercase English letters.</li>\n</ul>\n",
       "hints": [
-        "Compute the frequency of each character in <code>s</code> and collect these into a list <code>counts</code>.",
-        "Sort <code>counts</code> in ascending order.",
-        "Let <code>d</code> = (number of distinct characters) – <code>k</code>. If <code>d <= 0</code>, return 0.",
-        "Otherwise, the minimum deletions is the sum of the first <code>d</code> entries in <code>counts</code> (removing the <code>d</code> least-frequent characters)."
+        "Consider the set of substrings that end at a certain index i. Then, consider a specific alphabetic character. How do you count the number of substrings ending at index i that contain that character?",
+        "The number of substrings that contain the alphabetic character is equivalent to 1 plus the index of the last occurrence of the character before index i + 1.",
+        "The total appeal of all substrings ending at index i is the total sum of the number of substrings that contain each alphabetic character.",
+        "To find the total appeal of all substrings, we simply sum up the total appeal for each index."
       ],
-      "similarQuestions": [],
-      "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/"
+      "similarQuestions": [
+        {
+          "difficulty": "Hard",
+          "title": "Count Unique Characters of All Substrings of a Given String",
+          "titleSlug": "count-unique-characters-of-all-substrings-of-a-given-string"
+        },
+        {
+          "difficulty": "Easy",
+          "title": "Count Vowel Substrings of a String",
+          "titleSlug": "count-vowel-substrings-of-a-string"
+        },
+        {
+          "difficulty": "Medium",
+          "title": "Vowels of All Substrings",
+          "titleSlug": "vowels-of-all-substrings"
+        },
+        {
+          "difficulty": "Hard",
+          "title": "Find the Median of the Uniqueness Array",
+          "titleSlug": "find-the-median-of-the-uniqueness-array"
+        }
+      ],
+      "url": "https://leetcode.com/problems/total-appeal-of-a-string/"
     }
   ]
 }
