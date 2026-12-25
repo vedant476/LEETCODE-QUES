@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-505-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-506-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-225-success)]()
-[![Medium](https://img.shields.io/badge/Medium-193-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-194-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-70-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,12 +14,12 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 505 |
+| Problems Solved | 506 |
 | Easy | 225 |
-| Medium | 193 |
+| Medium | 194 |
 | Hard | 70 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 24 Dec 2026 |
+| Last Sync | 26 Dec 2026 |
 
 ---
 
@@ -395,7 +395,7 @@
 
 ---
 
-## Bit Manipulation (38)
+## Bit Manipulation (39)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -437,6 +437,7 @@
 | 0268 | Missing Number | 🟢 Easy | [View](./0268-missing-number/) |
 | 0029 | Divide Two Integers | 🟡 Medium | [View](./0029-divide-two-integers/) |
 | 0190 | Reverse Bits | 🟢 Easy | [View](./0190-reverse-bits/) |
+| 0672 | Bulb Switcher II | 🟡 Medium | [View](./0672-bulb-switcher-ii/) |
 
 ---
 
@@ -501,7 +502,7 @@
 
 ---
 
-## Breadth-First Search (18)
+## Breadth-First Search (19)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -523,6 +524,7 @@
 | 3558 | Find a Safe Walk Through a Grid | 🟡 Medium | [View](./3558-find-a-safe-walk-through-a-grid/) |
 | 2914 | Find the Safest Path in a Grid | 🟡 Medium | [View](./2914-find-the-safest-path-in-a-grid/) |
 | 0100 | Same Tree | 🟢 Easy | [View](./0100-same-tree/) |
+| 0672 | Bulb Switcher II | 🟡 Medium | [View](./0672-bulb-switcher-ii/) |
 
 ---
 
@@ -636,7 +638,7 @@
 
 ---
 
-## Depth-First Search (20)
+## Depth-First Search (21)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -660,6 +662,7 @@
 | 0145 | Binary Tree Postorder Traversal | 🟢 Easy | [View](./0145-binary-tree-postorder-traversal/) |
 | 0094 | Binary Tree Inorder Traversal | 🟢 Easy | [View](./0094-binary-tree-inorder-traversal/) |
 | 0100 | Same Tree | 🟢 Easy | [View](./0100-same-tree/) |
+| 0672 | Bulb Switcher II | 🟡 Medium | [View](./0672-bulb-switcher-ii/) |
 
 ---
 
@@ -1189,7 +1192,7 @@
 
 ---
 
-## Math (161)
+## Math (162)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1354,6 +1357,7 @@
 | 0066 | Plus One | 🟢 Easy | [View](./0066-plus-one/) |
 | 0029 | Divide Two Integers | 🟡 Medium | [View](./0029-divide-two-integers/) |
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
+| 0672 | Bulb Switcher II | 🟡 Medium | [View](./0672-bulb-switcher-ii/) |
 
 ---
 
@@ -2242,6 +2246,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 26 Dec 2026 | Bulb Switcher II | 🟡 Medium | C++ |
 | 24 Dec 2026 | Total Appeal of A String | 🔴 Hard | C++ |
 | 22 Dec 2026 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | C++ |
 | 22 Dec 2026 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | C++ |
@@ -2251,7 +2256,6 @@
 | 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
 | 19 Dec 2026 | Number of Digit One | 🔴 Hard | C++ |
 | 19 Dec 2026 | Gray Code | 🟡 Medium | C++ |
-| 19 Dec 2026 | Simple Bank System | 🟡 Medium | C++ |
 
 ---
 
