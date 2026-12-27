@@ -2,8 +2,8 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-506-blue)]()
-[![Easy](https://img.shields.io/badge/Easy-225-success)]()
+[![Problems](https://img.shields.io/badge/Problems-507-blue)]()
+[![Easy](https://img.shields.io/badge/Easy-226-success)]()
 [![Medium](https://img.shields.io/badge/Medium-194-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-70-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
@@ -14,12 +14,12 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 506 |
-| Easy | 225 |
+| Problems Solved | 507 |
+| Easy | 226 |
 | Medium | 194 |
 | Hard | 70 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 26 Dec 2026 |
+| Last Sync | 27 Dec 2026 |
 
 ---
 
@@ -1192,7 +1192,7 @@
 
 ---
 
-## Math (162)
+## Math (163)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1358,6 +1358,7 @@
 | 0029 | Divide Two Integers | 🟡 Medium | [View](./0029-divide-two-integers/) |
 | 0013 | Roman to Integer | 🟢 Easy | [View](./0013-roman-to-integer/) |
 | 0672 | Bulb Switcher II | 🟡 Medium | [View](./0672-bulb-switcher-ii/) |
+| 4275 | Traffic Signal Color | 🟢 Easy | [View](./4275-traffic-signal-color/) |
 
 ---
 
@@ -1742,7 +1743,7 @@
 
 ---
 
-## Simulation (28)
+## Simulation (29)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1774,6 +1775,7 @@
 | 1627 | Last Moment Before All Ants Fall Out of a Plank | 🟡 Medium | [View](./1627-last-moment-before-all-ants-fall-out-of-a-plank/) |
 | 0258 | Add Digits | 🟢 Easy | [View](./0258-add-digits/) |
 | 0067 | Add Binary | 🟢 Easy | [View](./0067-add-binary/) |
+| 4275 | Traffic Signal Color | 🟢 Easy | [View](./4275-traffic-signal-color/) |
 
 ---
 
@@ -1928,7 +1930,7 @@
 
 ---
 
-## String (115)
+## String (116)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -2047,6 +2049,7 @@
 | 2184 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | [View](./2184-check-if-an-original-string-exists-given-two-encoded-strings/) |
 | 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 2340 | Total Appeal of A String | 🔴 Hard | [View](./2340-total-appeal-of-a-string/) |
+| 4275 | Traffic Signal Color | 🟢 Easy | [View](./4275-traffic-signal-color/) |
 
 ---
 
@@ -2246,6 +2249,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 27 Dec 2026 | Traffic Signal Color | 🟢 Easy | C++ |
 | 26 Dec 2026 | Bulb Switcher II | 🟡 Medium | C++ |
 | 24 Dec 2026 | Total Appeal of A String | 🔴 Hard | C++ |
 | 22 Dec 2026 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | C++ |
@@ -2255,7 +2259,6 @@
 | 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
 | 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
 | 19 Dec 2026 | Number of Digit One | 🔴 Hard | C++ |
-| 19 Dec 2026 | Gray Code | 🟡 Medium | C++ |
 
 ---
 
