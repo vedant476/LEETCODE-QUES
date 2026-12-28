@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total": 507,
+    "total": 508,
     "easy": 226,
-    "medium": 194,
+    "medium": 195,
     "hard": 70,
     "languages": [
       "Bash",
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "27 Dec 2026"
+    "lastSync": "29 Dec 2026"
   },
   "problems": [
     {
@@ -27858,10 +27858,31 @@
       "url": "https://leetcode.com/problems/bulb-switcher-ii/"
     },
     {
-      "title": "Traffic Signal Color",
-      "slug": "traffic-signal-color",
-      "qid": "4275",
+      "acceptanceRate": "84.0%",
+      "content": "<p>You are given an integer <code>timer</code> representing the remaining time (in seconds) on a traffic signal.</p>\n\n<p>The signal follows these rules:</p>\n\n<ul>\n\t<li>If <code>timer == 0</code>, the signal is <code>&quot;Green&quot;</code></li>\n\t<li>If <code>timer == 30</code>, the signal is <code>&quot;Orange&quot;</code></li>\n\t<li>If <code>30 &lt; timer &lt;= 90</code>, the signal is <code>&quot;Red&quot;</code></li>\n</ul>\n\n<p>Return the current state of the signal. If none of the above conditions are met, return <code>&quot;Invalid&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 60</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Red&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 60</code>, and <code>30 &lt; timer &lt;= 90</code>, the answer is <code>&quot;Red&quot;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 5</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Invalid&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 5</code>, it does not satisfy any of the given conditions, the answer is <code>&quot;Invalid&quot;</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= timer &lt;= 1000</code></li>\n</ul>\n",
       "difficulty": "Easy",
+      "dislikes": 9,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    string trafficSignal(int t) {\n        if(t == 0 ) return \"Green\";\n        if(t == 30 ) return \"Orange\";\n        if(t > 30 && t <= 90 ) return \"Red\";\n        return \"Invalid\";\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2225871256,
+          "language": "cpp",
+          "memory": "8 MB",
+          "runtime": "0 ms",
+          "status": "Accepted",
+          "timestamp": 1798369740
+        }
+      ],
+      "hints": [
+        "Simulate as described"
+      ],
+      "likes": 36,
+      "paidOnly": false,
+      "qid": "4275",
+      "questionId": "4275",
+      "similarQuestions": [],
+      "slug": "traffic-signal-color",
       "tags": [
         {
           "name": "Math",
@@ -27876,29 +27897,49 @@
           "slug": "simulation"
         }
       ],
+      "title": "Traffic Signal Color",
+      "url": "https://leetcode.com/problems/traffic-signal-color/"
+    },
+    {
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "qid": "4330",
+      "difficulty": "Medium",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Prefix Sum",
+          "slug": "prefix-sum"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    string trafficSignal(int t) {\n        if(t == 0 ) return \"Green\";\n        if(t == 30 ) return \"Orange\";\n        if(t > 30 && t <= 90 ) return \"Red\";\n        return \"Invalid\";\n    }\n};",
-          "runtime": "0 ms",
-          "memory": "8 MB",
+          "code": "class Solution {\npublic:\n    int minLights(vector<int>& lights) {\n        int n = lights.size();\n        vector<int> c(n+1,0);\n          for(int i = 0; i < n; i++) {\n            if(lights[i] == 0) continue;\n            int v = lights[i];\n            lights[i] = 0;\n            int tl = min(i,v);\n            int l = i-tl;\n            lights[l] = max(lights[l], v+tl+1);\n        }\n\n        int r = 0;\n        int sum =0;\n        for(int i = 0; i<n;i++){\n            sum = max(sum,lights[i]);\n            if(sum==0){\n                r++;\n                sum = 2;\n                continue;\n            }\n            sum--;\n        }\n        return r;\n    }\n};",
+          "runtime": "15 ms",
+          "memory": "277.5 MB",
           "status": "Accepted",
-          "timestamp": 1798369740,
-          "id": 2225871256
+          "timestamp": 1798486101,
+          "id": 2226926615
         }
       ],
-      "questionId": "4275",
+      "questionId": "4330",
       "paidOnly": false,
-      "likes": 36,
-      "dislikes": 9,
-      "acceptanceRate": "84.0%",
-      "content": "<p>You are given an integer <code>timer</code> representing the remaining time (in seconds) on a traffic signal.</p>\n\n<p>The signal follows these rules:</p>\n\n<ul>\n\t<li>If <code>timer == 0</code>, the signal is <code>&quot;Green&quot;</code></li>\n\t<li>If <code>timer == 30</code>, the signal is <code>&quot;Orange&quot;</code></li>\n\t<li>If <code>30 &lt; timer &lt;= 90</code>, the signal is <code>&quot;Red&quot;</code></li>\n</ul>\n\n<p>Return the current state of the signal. If none of the above conditions are met, return <code>&quot;Invalid&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 60</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Red&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 60</code>, and <code>30 &lt; timer &lt;= 90</code>, the answer is <code>&quot;Red&quot;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">timer = 5</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">&quot;Invalid&quot;</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>timer = 5</code>, it does not satisfy any of the given conditions, the answer is <code>&quot;Invalid&quot;</code>.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= timer &lt;= 1000</code></li>\n</ul>\n",
+      "likes": 74,
+      "dislikes": 1,
+      "acceptanceRate": "38.0%",
+      "content": "<p>You are given an integer array <code>lights</code> of length <code>n</code>, representing positions 0 through <code>n - 1</code> on a road.</p>\n\n<p>For each position <code>i</code>:</p>\n\n<ul>\n\t<li>If <code>lights[i] = v</code>, where <code>v &gt; 0</code>, there is a working bulb at position <code>i</code> that <strong>illuminates</strong> every position from <code>max(0, i - v)</code> to <code>min(n - 1, i + v)</code>, inclusive.</li>\n\t<li>If <code>lights[i] = 0</code>, there is no working bulb at position <code>i</code>.</li>\n</ul>\n\n<p>A position is <strong>visible</strong> if it is illuminated by <strong>at least</strong> one working bulb.</p>\n\n<p>You may install <strong>additional</strong> bulbs at <strong>any</strong> positions. Each additional bulb installed at position <code>j</code> <strong>illuminates</strong> positions from <code>max(0, j - 1)</code> to <code>min(n - 1, j + 1)</code>, inclusive.</p>\n\n<p>Return the minimum number of additional bulbs required to make <strong>every</strong> position on the road visible.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">lights = [0,0,0,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>One optimal placement is:</p>\n\n<ul>\n\t<li>Install an additional bulb at position 1, illuminating positions <code>[0, 1, 2]</code>.</li>\n\t<li>Install an additional bulb at position 3, illuminating positions <code>[2, 3]</code>.</li>\n</ul>\n\n<p>Therefore, the minimum number of additional bulbs required is 2.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">lights = [0,0,0,2,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Since <code>lights[3] = 2</code>, the working bulb at position 3 illuminates positions <code>[1, 2, 3, 4]</code>.</li>\n\t<li>Installing an additional bulb at position 1 illuminates positions <code>[0, 1, 2]</code>, making every position visible.</li>\n\t<li>Therefore, the minimum number of additional bulbs required is 1.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n == lights.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= lights[i] &lt;= n</code></li>\n</ul>\n",
       "hints": [
-        "Simulate as described"
+        "First mark all positions already visible from the existing working bulbs.",
+        "Then scan the road from left to right. Whenever you find the first invisible position <code>i</code>, install a new bulb as far right as possible while still covering <code>i</code>.",
+        "Since each additional bulb covers distance 1, the best position is usually <code>i + 1</code>, unless it goes out of bounds. After placing it, skip all positions it covers."
       ],
       "similarQuestions": [],
-      "url": "https://leetcode.com/problems/traffic-signal-color/"
+      "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
     }
   ]
 }

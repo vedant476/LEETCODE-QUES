@@ -2,9 +2,9 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-507-blue)]()
+[![Problems](https://img.shields.io/badge/Problems-508-blue)]()
 [![Easy](https://img.shields.io/badge/Easy-226-success)]()
-[![Medium](https://img.shields.io/badge/Medium-194-orange)]()
+[![Medium](https://img.shields.io/badge/Medium-195-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-70-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
 
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 507 |
+| Problems Solved | 508 |
 | Easy | 226 |
-| Medium | 194 |
+| Medium | 195 |
 | Hard | 70 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 27 Dec 2026 |
+| Last Sync | 29 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (268)
+## Array (269)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -297,6 +297,7 @@
 | 0004 | Median of Two Sorted Arrays | 🔴 Hard | [View](./0004-median-of-two-sorted-arrays/) |
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
 | 2227 | Sum of Subarray Ranges | 🟡 Medium | [View](./2227-sum-of-subarray-ranges/) |
+| 4330 | Minimum Lights to Illuminate a Road | 🟡 Medium | [View](./4330-minimum-lights-to-illuminate-a-road/) |
 
 ---
 
@@ -1520,7 +1521,7 @@
 
 ---
 
-## Prefix Sum (23)
+## Prefix Sum (24)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1547,6 +1548,7 @@
 | 2571 | Find the Pivot Integer | 🟢 Easy | [View](./2571-find-the-pivot-integer/) |
 | 2787 | Movement of Robots | 🟡 Medium | [View](./2787-movement-of-robots/) |
 | 2001 | Jump Game VII | 🟡 Medium | [View](./2001-jump-game-vii/) |
+| 4330 | Minimum Lights to Illuminate a Road | 🟡 Medium | [View](./4330-minimum-lights-to-illuminate-a-road/) |
 
 ---
 
@@ -2249,6 +2251,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 29 Dec 2026 | Minimum Lights to Illuminate a Road | 🟡 Medium | C++ |
 | 27 Dec 2026 | Traffic Signal Color | 🟢 Easy | C++ |
 | 26 Dec 2026 | Bulb Switcher II | 🟡 Medium | C++ |
 | 24 Dec 2026 | Total Appeal of A String | 🔴 Hard | C++ |
@@ -2258,7 +2261,6 @@
 | 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
 | 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
 | 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
-| 19 Dec 2026 | Number of Digit One | 🔴 Hard | C++ |
 
 ---
 
