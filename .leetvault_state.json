@@ -1,7 +1,7 @@
 {
   "stats": {
-    "total": 508,
-    "easy": 226,
+    "total": 509,
+    "easy": 227,
     "medium": 195,
     "hard": 70,
     "languages": [
@@ -28,7 +28,7 @@
       "TypeScript",
       "pythondata"
     ],
-    "lastSync": "29 Dec 2026"
+    "lastSync": "31 Dec 2026"
   },
   "problems": [
     {
@@ -27901,10 +27901,33 @@
       "url": "https://leetcode.com/problems/traffic-signal-color/"
     },
     {
-      "title": "Minimum Lights to Illuminate a Road",
-      "slug": "minimum-lights-to-illuminate-a-road",
-      "qid": "4330",
+      "acceptanceRate": "38.0%",
+      "content": "<p>You are given an integer array <code>lights</code> of length <code>n</code>, representing positions 0 through <code>n - 1</code> on a road.</p>\n\n<p>For each position <code>i</code>:</p>\n\n<ul>\n\t<li>If <code>lights[i] = v</code>, where <code>v &gt; 0</code>, there is a working bulb at position <code>i</code> that <strong>illuminates</strong> every position from <code>max(0, i - v)</code> to <code>min(n - 1, i + v)</code>, inclusive.</li>\n\t<li>If <code>lights[i] = 0</code>, there is no working bulb at position <code>i</code>.</li>\n</ul>\n\n<p>A position is <strong>visible</strong> if it is illuminated by <strong>at least</strong> one working bulb.</p>\n\n<p>You may install <strong>additional</strong> bulbs at <strong>any</strong> positions. Each additional bulb installed at position <code>j</code> <strong>illuminates</strong> positions from <code>max(0, j - 1)</code> to <code>min(n - 1, j + 1)</code>, inclusive.</p>\n\n<p>Return the minimum number of additional bulbs required to make <strong>every</strong> position on the road visible.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">lights = [0,0,0,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>One optimal placement is:</p>\n\n<ul>\n\t<li>Install an additional bulb at position 1, illuminating positions <code>[0, 1, 2]</code>.</li>\n\t<li>Install an additional bulb at position 3, illuminating positions <code>[2, 3]</code>.</li>\n</ul>\n\n<p>Therefore, the minimum number of additional bulbs required is 2.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">lights = [0,0,0,2,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Since <code>lights[3] = 2</code>, the working bulb at position 3 illuminates positions <code>[1, 2, 3, 4]</code>.</li>\n\t<li>Installing an additional bulb at position 1 illuminates positions <code>[0, 1, 2]</code>, making every position visible.</li>\n\t<li>Therefore, the minimum number of additional bulbs required is 1.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n == lights.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= lights[i] &lt;= n</code></li>\n</ul>\n",
       "difficulty": "Medium",
+      "dislikes": 1,
+      "files": [
+        {
+          "code": "class Solution {\npublic:\n    int minLights(vector<int>& lights) {\n        int n = lights.size();\n        vector<int> c(n+1,0);\n          for(int i = 0; i < n; i++) {\n            if(lights[i] == 0) continue;\n            int v = lights[i];\n            lights[i] = 0;\n            int tl = min(i,v);\n            int l = i-tl;\n            lights[l] = max(lights[l], v+tl+1);\n        }\n\n        int r = 0;\n        int sum =0;\n        for(int i = 0; i<n;i++){\n            sum = max(sum,lights[i]);\n            if(sum==0){\n                r++;\n                sum = 2;\n                continue;\n            }\n            sum--;\n        }\n        return r;\n    }\n};",
+          "filename": "solution.cpp",
+          "id": 2226926615,
+          "language": "cpp",
+          "memory": "277.5 MB",
+          "runtime": "15 ms",
+          "status": "Accepted",
+          "timestamp": 1798486101
+        }
+      ],
+      "hints": [
+        "First mark all positions already visible from the existing working bulbs.",
+        "Then scan the road from left to right. Whenever you find the first invisible position <code>i</code>, install a new bulb as far right as possible while still covering <code>i</code>.",
+        "Since each additional bulb covers distance 1, the best position is usually <code>i + 1</code>, unless it goes out of bounds. After placing it, skip all positions it covers."
+      ],
+      "likes": 74,
+      "paidOnly": false,
+      "qid": "4330",
+      "questionId": "4330",
+      "similarQuestions": [],
+      "slug": "minimum-lights-to-illuminate-a-road",
       "tags": [
         {
           "name": "Array",
@@ -27915,31 +27938,61 @@
           "slug": "prefix-sum"
         }
       ],
+      "title": "Minimum Lights to Illuminate a Road",
+      "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
+    },
+    {
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "qid": "2163",
+      "difficulty": "Easy",
+      "tags": [
+        {
+          "name": "Array",
+          "slug": "array"
+        },
+        {
+          "name": "Hash Table",
+          "slug": "hash-table"
+        },
+        {
+          "name": "String",
+          "slug": "string"
+        },
+        {
+          "name": "Counting",
+          "slug": "counting"
+        }
+      ],
       "files": [
         {
           "filename": "solution.cpp",
           "language": "cpp",
-          "code": "class Solution {\npublic:\n    int minLights(vector<int>& lights) {\n        int n = lights.size();\n        vector<int> c(n+1,0);\n          for(int i = 0; i < n; i++) {\n            if(lights[i] == 0) continue;\n            int v = lights[i];\n            lights[i] = 0;\n            int tl = min(i,v);\n            int l = i-tl;\n            lights[l] = max(lights[l], v+tl+1);\n        }\n\n        int r = 0;\n        int sum =0;\n        for(int i = 0; i<n;i++){\n            sum = max(sum,lights[i]);\n            if(sum==0){\n                r++;\n                sum = 2;\n                continue;\n            }\n            sum--;\n        }\n        return r;\n    }\n};",
-          "runtime": "15 ms",
-          "memory": "277.5 MB",
+          "code": "class Solution {\npublic:\n    string kthDistinct(vector<string>& arr, int k) {\n        unordered_map<string,int> frq;\n        for(auto &ch : arr){\n            frq[ch]++;\n        }\n        for(auto &ch : arr){\n            if(frq[ch] == 1) k--;\n            if(k==0) return ch;\n        }\n        return \"\";\n    }\n};",
+          "runtime": "6 ms",
+          "memory": "18.4 MB",
           "status": "Accepted",
-          "timestamp": 1798486101,
-          "id": 2226926615
+          "timestamp": 1798659154,
+          "id": 2228430873
         }
       ],
-      "questionId": "4330",
+      "questionId": "2163",
       "paidOnly": false,
-      "likes": 74,
-      "dislikes": 1,
-      "acceptanceRate": "38.0%",
-      "content": "<p>You are given an integer array <code>lights</code> of length <code>n</code>, representing positions 0 through <code>n - 1</code> on a road.</p>\n\n<p>For each position <code>i</code>:</p>\n\n<ul>\n\t<li>If <code>lights[i] = v</code>, where <code>v &gt; 0</code>, there is a working bulb at position <code>i</code> that <strong>illuminates</strong> every position from <code>max(0, i - v)</code> to <code>min(n - 1, i + v)</code>, inclusive.</li>\n\t<li>If <code>lights[i] = 0</code>, there is no working bulb at position <code>i</code>.</li>\n</ul>\n\n<p>A position is <strong>visible</strong> if it is illuminated by <strong>at least</strong> one working bulb.</p>\n\n<p>You may install <strong>additional</strong> bulbs at <strong>any</strong> positions. Each additional bulb installed at position <code>j</code> <strong>illuminates</strong> positions from <code>max(0, j - 1)</code> to <code>min(n - 1, j + 1)</code>, inclusive.</p>\n\n<p>Return the minimum number of additional bulbs required to make <strong>every</strong> position on the road visible.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">lights = [0,0,0,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>One optimal placement is:</p>\n\n<ul>\n\t<li>Install an additional bulb at position 1, illuminating positions <code>[0, 1, 2]</code>.</li>\n\t<li>Install an additional bulb at position 3, illuminating positions <code>[2, 3]</code>.</li>\n</ul>\n\n<p>Therefore, the minimum number of additional bulbs required is 2.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">lights = [0,0,0,2,0]</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<ul>\n\t<li>Since <code>lights[3] = 2</code>, the working bulb at position 3 illuminates positions <code>[1, 2, 3, 4]</code>.</li>\n\t<li>Installing an additional bulb at position 1 illuminates positions <code>[0, 1, 2]</code>, making every position visible.</li>\n\t<li>Therefore, the minimum number of additional bulbs required is 1.</li>\n</ul>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n == lights.length &lt;= 10<sup>5</sup></code></li>\n\t<li><code>0 &lt;= lights[i] &lt;= n</code></li>\n</ul>\n",
+      "likes": 1329,
+      "dislikes": 53,
+      "acceptanceRate": "82.2%",
+      "content": "<p>A <strong>distinct string</strong> is a string that is present only <strong>once</strong> in an array.</p>\n\n<p>Given an array of strings <code>arr</code>, and an integer <code>k</code>, return <em>the </em><code>k<sup>th</sup></code><em> <strong>distinct string</strong> present in </em><code>arr</code>. If there are <strong>fewer</strong> than <code>k</code> distinct strings, return <em>an <strong>empty string </strong></em><code>&quot;&quot;</code>.</p>\n\n<p>Note that the strings are considered in the <strong>order in which they appear</strong> in the array.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<pre>\n<strong>Input:</strong> arr = [&quot;d&quot;,&quot;b&quot;,&quot;c&quot;,&quot;b&quot;,&quot;c&quot;,&quot;a&quot;], k = 2\n<strong>Output:</strong> &quot;a&quot;\n<strong>Explanation:</strong>\nThe only distinct strings in arr are &quot;d&quot; and &quot;a&quot;.\n&quot;d&quot; appears 1<sup>st</sup>, so it is the 1<sup>st</sup> distinct string.\n&quot;a&quot; appears 2<sup>nd</sup>, so it is the 2<sup>nd</sup> distinct string.\nSince k == 2, &quot;a&quot; is returned. \n</pre>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<pre>\n<strong>Input:</strong> arr = [&quot;aaa&quot;,&quot;aa&quot;,&quot;a&quot;], k = 1\n<strong>Output:</strong> &quot;aaa&quot;\n<strong>Explanation:</strong>\nAll strings in arr are distinct, so the 1<sup>st</sup> string &quot;aaa&quot; is returned.\n</pre>\n\n<p><strong class=\"example\">Example 3:</strong></p>\n\n<pre>\n<strong>Input:</strong> arr = [&quot;a&quot;,&quot;b&quot;,&quot;a&quot;], k = 3\n<strong>Output:</strong> &quot;&quot;\n<strong>Explanation:</strong>\nThe only distinct string is &quot;b&quot;. Since there are fewer than 3 distinct strings, we return an empty string &quot;&quot;.\n</pre>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= k &lt;= arr.length &lt;= 1000</code></li>\n\t<li><code>1 &lt;= arr[i].length &lt;= 5</code></li>\n\t<li><code>arr[i]</code> consists of lowercase English letters.</li>\n</ul>\n",
       "hints": [
-        "First mark all positions already visible from the existing working bulbs.",
-        "Then scan the road from left to right. Whenever you find the first invisible position <code>i</code>, install a new bulb as far right as possible while still covering <code>i</code>.",
-        "Since each additional bulb covers distance 1, the best position is usually <code>i + 1</code>, unless it goes out of bounds. After placing it, skip all positions it covers."
+        "Try 'mapping' the strings to check if they are unique or not."
       ],
-      "similarQuestions": [],
-      "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/"
+      "similarQuestions": [
+        {
+          "difficulty": "Easy",
+          "title": "Count Common Words With One Occurrence",
+          "titleSlug": "count-common-words-with-one-occurrence"
+        }
+      ],
+      "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/"
     }
   ]
 }

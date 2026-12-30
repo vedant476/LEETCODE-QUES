@@ -2,8 +2,8 @@
 
 > Automatically synchronized using **LeetVault**
 
-[![Problems](https://img.shields.io/badge/Problems-508-blue)]()
-[![Easy](https://img.shields.io/badge/Easy-226-success)]()
+[![Problems](https://img.shields.io/badge/Problems-509-blue)]()
+[![Easy](https://img.shields.io/badge/Easy-227-success)]()
 [![Medium](https://img.shields.io/badge/Medium-195-orange)]()
 [![Hard](https://img.shields.io/badge/Hard-70-red)]()
 [![Languages](https://img.shields.io/badge/Languages-22-blueviolet)]()
@@ -14,18 +14,18 @@
 
 | Metric | Count |
 |---------|------:|
-| Problems Solved | 508 |
-| Easy | 226 |
+| Problems Solved | 509 |
+| Easy | 227 |
 | Medium | 195 |
 | Hard | 70 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 29 Dec 2026 |
+| Last Sync | 31 Dec 2026 |
 
 ---
 
 # 📂 Browse by Topic
 
-## Array (269)
+## Array (270)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -298,6 +298,7 @@
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
 | 2227 | Sum of Subarray Ranges | 🟡 Medium | [View](./2227-sum-of-subarray-ranges/) |
 | 4330 | Minimum Lights to Illuminate a Road | 🟡 Medium | [View](./4330-minimum-lights-to-illuminate-a-road/) |
+| 2163 | Kth Distinct String in an Array | 🟢 Easy | [View](./2163-kth-distinct-string-in-an-array/) |
 
 ---
 
@@ -566,7 +567,7 @@
 
 ---
 
-## Counting (34)
+## Counting (35)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -604,6 +605,7 @@
 | 1500 | Count Largest Group | 🟢 Easy | [View](./1500-count-largest-group/) |
 | 1510 | Find Lucky Integer in an Array | 🟢 Easy | [View](./1510-find-lucky-integer-in-an-array/) |
 | 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
+| 2163 | Kth Distinct String in an Array | 🟢 Easy | [View](./2163-kth-distinct-string-in-an-array/) |
 
 ---
 
@@ -984,7 +986,7 @@
 
 ---
 
-## Hash Table (103)
+## Hash Table (104)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -1091,6 +1093,7 @@
 | 0001 | Two Sum | 🟢 Easy | [View](./0001-two-sum/) |
 | 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 2340 | Total Appeal of A String | 🔴 Hard | [View](./2340-total-appeal-of-a-string/) |
+| 2163 | Kth Distinct String in an Array | 🟢 Easy | [View](./2163-kth-distinct-string-in-an-array/) |
 
 ---
 
@@ -1932,7 +1935,7 @@
 
 ---
 
-## String (116)
+## String (117)
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
@@ -2052,6 +2055,7 @@
 | 3871 | Minimum Deletions for At Most K Distinct Characters | 🟢 Easy | [View](./3871-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 2340 | Total Appeal of A String | 🔴 Hard | [View](./2340-total-appeal-of-a-string/) |
 | 4275 | Traffic Signal Color | 🟢 Easy | [View](./4275-traffic-signal-color/) |
+| 2163 | Kth Distinct String in an Array | 🟢 Easy | [View](./2163-kth-distinct-string-in-an-array/) |
 
 ---
 
@@ -2251,6 +2255,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 31 Dec 2026 | Kth Distinct String in an Array | 🟢 Easy | C++ |
 | 29 Dec 2026 | Minimum Lights to Illuminate a Road | 🟡 Medium | C++ |
 | 27 Dec 2026 | Traffic Signal Color | 🟢 Easy | C++ |
 | 26 Dec 2026 | Bulb Switcher II | 🟡 Medium | C++ |
@@ -2260,7 +2265,6 @@
 | 21 Dec 2026 | Combinations | 🟡 Medium | C++ |
 | 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
 | 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
-| 19 Dec 2026 | Single Number II | 🟡 Medium | C++ |
 
 ---
 
