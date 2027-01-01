@@ -8,8 +8,8 @@
 | Status | ✅ Accepted |
 | Runtime | 0 ms |
 | Memory | 99.1 MB |
-| Submission ID | 2165735164 |
-| Solved On | 08 Oct 2026 |
+| Submission ID | 2229708267 |
+| Solved On | 01 Jan 2027 |
 
 ---
 

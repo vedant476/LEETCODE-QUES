@@ -19,7 +19,7 @@
 | Medium | 195 |
 | Hard | 70 |
 | Languages | Bash, C, C#, C++, Dart, Elixir, Erlang, Go, Java, JavaScript, Kotlin, MySQL, PHP, Python, Python3, Racket, Ruby, Rust, Scala, Swift, TypeScript, pythondata |
-| Last Sync | 31 Dec 2026 |
+| Last Sync | 01 Jan 2027 |
 
 ---
 
@@ -2255,6 +2255,7 @@
 
 | Date | Problem | Difficulty | Language |
 |------|----------|------------|----------|
+| 01 Jan 2027 | Find Center of Star Graph | 🟢 Easy | C++ |
 | 31 Dec 2026 | Kth Distinct String in an Array | 🟢 Easy | C++ |
 | 29 Dec 2026 | Minimum Lights to Illuminate a Road | 🟡 Medium | C++ |
 | 27 Dec 2026 | Traffic Signal Color | 🟢 Easy | C++ |
@@ -2264,7 +2265,6 @@
 | 22 Dec 2026 | Check if an Original String Exists Given Two Encoded Strings | 🔴 Hard | C++ |
 | 21 Dec 2026 | Combinations | 🟡 Medium | C++ |
 | 21 Dec 2026 | Sum of Subarray Ranges | 🟡 Medium | C++ |
-| 19 Dec 2026 | Sum of Subarray Extremum Ratios II | 🔴 Hard | C++ |
 
 ---
 
